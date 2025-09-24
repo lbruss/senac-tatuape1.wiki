@@ -744,7 +744,7 @@ EM RESUMO
 
  AMD – Processadores
 
-### Uso Ideal
+ Uso Ideal
 | Situação          | O que é mais importante?        | Exemplos/Observações |
 |-------------------|---------------------------------|-----------------------|
 | **Trabalho pesado** | Mais **núcleos, threads e GHz** | Renderização, edição de vídeo, multitarefas |
@@ -752,7 +752,7 @@ EM RESUMO
 
 ---
 
-## Cache
+ Cache
 
 | Tipo  | Localização                   | Característica |
 |-------|-------------------------------|----------------|
@@ -762,7 +762,7 @@ EM RESUMO
 
 ---
 
-## Transistor
+Transistor
 
 | Item            | Informação |
 |-----------------|------------|
@@ -775,13 +775,13 @@ EM RESUMO
 
 ---
 
-## TSMC – Taiwan
+ TSMC – Taiwan
 - Principal fabricante mundial de chips.  
 - Produz para **AMD, NVIDIA, Apple, Qualcomm** e muitas outras empresas.  
 
 ---
 
-## TDP (Thermal Design Power)
+TDP (Thermal Design Power)
 
 | Faixa de TDP | Consumo típico | Uso comum |
 |--------------|---------------|-----------|
@@ -791,9 +791,9 @@ EM RESUMO
 
 ---
 
-## Placa-Mãe
+ Placa-Mãe
 
-## Soquetes AMD
+Soquetes AMD
 - **AM4** → Ryzen 1000, 2000, 3000, 4000 e 5000  
 - **AM5** → Ryzen 7000, 8000 e 9000  
   - **A (A620)** → Entrada, mais simples → Pode fazer Overclock
@@ -802,20 +802,19 @@ EM RESUMO
  
 ---
 
-## Soquetes Intel
+Soquetes Intel
   - **H** → Entrada
   - **B** → Intermediaria
   - **Z** → Topo de Linha → Pode fazer Overclock
 
 ---
-
-## Qualidade das Marcas
+ Qualidade das Marcas
 - ★★★★★ → **Asus**, **Gigabyte (Aorus)**, **MSI**, **ASRock**  
 - ★★★☆☆ → **Biostar**, **Colorful**  
 
 ---
 
-## Observações Importantes
+ Observações Importantes
 - **ASUS Prime** → Linha de entrada, mais básica da ASUS.  
 - **Placas-mãe mais caras oferecem mais recursos** (como suporte a overclock, mais slots de RAM, conectividade e fases de energia).  
 - **O desempenho não muda** apenas pela placa-mãe. O que importa é **suporte ao processador e componentes**.  
@@ -826,9 +825,9 @@ EM RESUMO
 
 ---
 
-# Recursos da Placa-Mãe
+ Recursos da Placa-Mãe
 
-## Ventoinhas e Resfriamento
+ Ventoinhas e Resfriamento
 - **PWM (Pulse Width Modulation):** Controla a rotação das ventoinhas.  
   - **CPU_FAN e CPU_OPT:** Ventoinhas do processador.  
   - **CHA_FAN / SYS_FAN (2, 3...):** Ventoinhas do gabinete.  
@@ -838,7 +837,7 @@ EM RESUMO
 
 ---
 
-## Iluminação (LEDs)
+ Iluminação (LEDs)
 - **ARGB (5V – 3 pinos):** Efeitos de cor dinâmicos (arco-íris).  
 - **RGB (12V – 4 pinos):** Apenas cores fixas.  
 
@@ -848,7 +847,7 @@ EM RESUMO
 
 ---
 
-## Diagnóstico
+Diagnóstico
 - **Debug LED:** Mostra erros de inicialização.  
 - **Speaker:** Emite **bipes** para indicar falhas (alternativa ao Debug LED).  
 - **CLRTC (Clear CMOS):** Reseta a BIOS para o padrão de fábrica.  
@@ -856,14 +855,14 @@ EM RESUMO
 
 ---
 
-## Memória e Armazenamento
+ Memória e Armazenamento
 - **DDR5:** Padrão mais recente de memória RAM.  
 - **SATA:** Conector para HDs e SSDs SATA.  
 - **M.2 (NVMe ou SATA):** Conector para SSDs de alta velocidade.  
 
 ---
 
-## Conexões USB
+ Conexões USB
 | Tipo       | Característica |
 |------------|----------------|
 | **USB 2.0** | Entradas pretas, mais simples. |
@@ -872,19 +871,19 @@ EM RESUMO
 
 ---
 
-## Painel Frontal
+ Painel Frontal
 - **JFP (Front Panel):** Conectores para ligar/desligar o PC, reset, LEDs de status e HDD.  
 
 ---
 
-## Componentes Principais
+ Componentes Principais
 - **Chipset:** Gerencia toda a placa-mãe (*o coração do sistema*).  
 - **ATX:** Padrão de tamanho e energia da placa-mãe.  
 - **AAFP (Audio Header / JAUD):** Conector de áudio frontal.  
 
 ---
 
-## Slots PCI Express
+ Slots PCI Express
 | Slot                          | Uso principal |
 |-------------------------------|---------------|
 | **PCIe x16**                  | Placas de vídeo (GPU). |
@@ -893,22 +892,22 @@ EM RESUMO
 
 ---
 
-## Áudio
+ Áudio
 - **JAUD (Audio Header):** Conector para áudio do painel frontal.  
 
 ---
 
-## Bateria CMOS
+Bateria CMOS
 - Modelo padrão: **CR2032**.  
 - Mantém configurações da BIOS (data, hora, boot).  
 - **Dica:** Se o relógio do PC começar a atrasar, é sinal de que a bateria está fraca e precisa ser trocada.  
 
 ---
 
-# A620
+ A620
 ![Placa-Mãe MSI Pro A620M-E-Aula](https://github.com/user-attachments/assets/68254f65-f157-4e34-9887-e43a88526347)
 
-# Recursos (A620)
+ Recursos (A620)
 
 1. Socket
 2. VRM
@@ -929,17 +928,17 @@ EM RESUMO
 17. Cha - Fan
 18. Chipset
 
-# B650
+ B650
 <img width="2400" height="2400" alt="b650m-tuf-asus" src="https://github.com/user-attachments/assets/66a50da6-161f-453b-96ad-7aa54860b33a" />
 
-# Recursos (B650)
+Recursos (B650)
 
 <img width="2400" height="2400" alt="b650m-aula-desenhado-do-LELE" src="https://github.com/user-attachments/assets/1f739690-1213-4f23-be92-9c1514528f44" />
 
-# X670
+ X670
 ![placa-mae-asus-tuf-gaming-x670e-plus-aula](https://github.com/user-attachments/assets/b9320bd4-ad5c-4cf9-ab33-ed15b1328fdf)
 
-# Recursos (X670)
+ Recursos (X670)
 
 1. Conector CPU
 2. VRM
@@ -963,10 +962,10 @@ EM RESUMO
 20. RAM
 21. LED
 
-# Placa-Branca-VRM
+ Placa-Branca-VRM
 ![Placa-Branca-VRM](https://github.com/user-attachments/assets/a03ae10b-c9b2-46f5-bf39-71073262a8ee)
 
-# VRM (Voltage Regulator Module)
+ VRM (Voltage Regulator Module)
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/d27fe91d-a881-4d30-864f-b06045f9901c" />
 
 **OBS:** Quando o VRM não dá conta de alimentar o processador, ele esquenta e o sistema desliga.
@@ -975,38 +974,38 @@ Se o VRM atingir 120 °C a 140 °C, ativa-se uma trava de segurança.
 DrMOS é mais eficiente e esquenta menos.
 MOSFETs são os componentes usados no VRM para regular a energia.
 
-# Resumo do VRM (Voltage Regulator Module):
+Resumo do VRM (Voltage Regulator Module):
 **O VRM é responsável por fornecer a energia correta para o processador e memória.
 Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**
 
 ---
 
-# H810 - Intel
+ H810 - Intel
 
 ![placa-mae-asus-prime-h810m-a-chipset-h810-intel-lga-1851](https://github.com/user-attachments/assets/795a7cbd-210d-4ab1-a30f-dba75e63e621)
 
 ---
 
-# B860
+ B860
 
 <img width="1000" height="1000" alt="placa-mae-msi-mag-b860-tomahawk-wifi-intel-atx-ddr5-udimm-wi-fi-7-preto-b860tomahawkwifi_1742821092_gja feitag" src="https://github.com/user-attachments/assets/a5b96041-f753-497d-b882-931a974c6056" />
 
 ---
 
-# Z890 - Intel
+ Z890 - Intel
 
 ![490235643-00b4b589-d06a-45ef-83fd-5eb0a013f2e0](https://github.com/user-attachments/assets/43be6241-8bf1-486c-aa97-4dc7f82933bd)
 
 ---
 
-# MONITORES
+ MONITORES
 
 O monitor é o periférico responsável por **exibir as imagens** geradas pela placa de vídeo.  
 Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogos** e na **produtividade**.
 
 ---
 
-## Principais Especificações
+Principais Especificações
 
 - **Hz (Hertz):** quantidade de quadros por segundo exibidos.  
   - Ex.: 60Hz, 120Hz, 144Hz, 240Hz.  
@@ -1031,7 +1030,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-## Tipos de Painel
+ Tipos de Painel
 
 - **TN (Twisted Nematic):**  
   - Barato e com menor tempo de resposta.  
@@ -1057,7 +1056,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-## Tamanho e Formato
+Tamanho e Formato
 
 - **27 polegadas + Full HD:** a imagem perde qualidade devido à baixa densidade de pixels.  
 - **32 polegadas:** pouco prático para trabalho se for Full HD, melhor em QHD/4K.  
@@ -1069,7 +1068,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-## Recomendações Práticas
+ Recomendações Práticas
 
 - **LG UltraGear IPS, 24" Full HD, 180Hz, 1ms** → Excelente custo-benefício.  
 - **LG UltraGear VA, 32" QHD, 165Hz** → Boa opção para quem quer mais tela.  
@@ -1082,7 +1081,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-## Dica Final
+ Dica Final
 
 A escolha do monitor depende do seu objetivo:  
 
@@ -1098,24 +1097,24 @@ A escolha do monitor depende do seu objetivo:
 
 ---
 
-# Placas de Vídeo
+ Placas de Vídeo
 
 As **placas de vídeo (GPUs)** são componentes responsáveis pelo **processamento gráfico** de imagens, vídeos e jogos.  
 Possuem memória própria (**VRAM**), processador gráfico (**GPU**) e tecnologias específicas para melhorar a qualidade visual e o desempenho.  
 
 ---
 
-##  Conexão PCI Express (PCIe)
+  Conexão PCI Express (PCIe)
 
 As GPUs utilizam o **PCI Express (PCIe)** para se conectar à placa-mãe.  
 Existem diferentes versões: **1.0, 2.0, 3.0, 4.0 e 5.0**.
 
-### Tipos de encaixe
+ Tipos de encaixe
 - **x4**  
 - **x8**  
 - **x16** (mais comum)  
 
-### Compatibilidade
+ Compatibilidade
 - **Retrocompatível**: versões diferentes funcionam juntas.  
 - O desempenho sempre será limitado pela **versão mais baixa**.  
 - Exemplo prático:  
@@ -1124,7 +1123,7 @@ Existem diferentes versões: **1.0, 2.0, 3.0, 4.0 e 5.0**.
 
 ---
 
-##  Principais Fabricantes
+Principais Fabricantes
 
 Atualmente existem apenas **três fabricantes de GPUs dedicadas**:
 
@@ -1134,7 +1133,7 @@ Atualmente existem apenas **três fabricantes de GPUs dedicadas**:
 
 ---
 
-##  Nomenclatura dos Modelos
+ Nomenclatura dos Modelos
 
 Os números finais do modelo indicam a categoria dentro da mesma geração:
 
@@ -1147,13 +1146,13 @@ Os números finais do modelo indicam a categoria dentro da mesma geração:
 
 ---
 
-##  Tecnologias Gráficas
+ Tecnologias Gráficas
 
-### Ray Tracing  
+ Ray Tracing  
 Simula iluminação, reflexos e sombras de forma realista.  
 Melhora os gráficos, mas reduz o desempenho.  
 
-### Upscaling Inteligente (aumenta FPS mantendo qualidade)  
+Upscaling Inteligente (aumenta FPS mantendo qualidade)  
 Tecnologias que usam algoritmos e inteligência artificial para melhorar desempenho sem perda visual significativa:  
 
 | Tecnologia | Fabricante |
@@ -1164,7 +1163,7 @@ Tecnologias que usam algoritmos e inteligência artificial para melhorar desempe
 
 ---
 
-##  Resumo
+ Resumo
 
 - **Função**: Processar gráficos e melhorar desempenho em jogos e softwares.  
 - **Conexão**: Padrão **PCIe**, com retrocompatibilidade.  
