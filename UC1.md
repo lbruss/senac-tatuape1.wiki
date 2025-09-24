@@ -534,6 +534,7 @@ Tomada e Corrente
 ---
 
  2º Triângulo: Potência 
+
 <img width="587" height="568" alt="2ºTriangulo de Ohm" src="https://github.com/user-attachments/assets/c0333592-1e87-49f0-8821-385440737c5e" />
 
  Fórmula Básica
