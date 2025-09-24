@@ -1,0 +1,561 @@
+# Principais componentes do PC
+- Processador (CPU)
+- Placa-mãe
+- Memória RAM (DDR)
+- Armazenamento (SSD ou HD)
+- Placa de vídeo (GPU)
+- Fonte (PSU)
+- Gabinete
+- Air cooler
+- Fan / Ventoinha
+- Monitor, teclado e mouse
+- Sistema operacional
+
+---
+
+# Processadores Intel e AMD
+
+## Tipos (Intel e AMD)
+
+- i3 / Ryzen 3 → entrada
+- i5 / Ryzen 5 → intermediário
+- i7 / Ryzen 7 → desempenho
+- i9 / Ryzen 9 → trabalho pesado
+
+## Marcas
+
+Intel → i1 ao i14 / Ultra
+
+- **Linha Ultra** → nova geração da Intel 
+
+AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
+
+**Como saber qual é melhor?** 
+
+Intel Core i5 14400 é inferior ao i5 14600
+
+AMD Ryzen 5 7500F é inferior ao Ryzen 5 7600
+
+---
+
+## Intel: Soquetes
+
+  - **10ª e 11ª Geração** → LGA 1200  
+  - **12ª, 13ª e 14ª Geração** → LGA 1700  
+  - **Intel Ultra** → LGA 1851  
+
+---
+
+## AMD: Soquetes
+- **Ryzen (arquiteturas por geração):**
+  - Ryzen **1000–5000** → **Soquete AM4**  
+  - Ryzen **7000–9000** → **Soquete AM5**  
+
+## Sufixos dos Processadores
+
+## AMD
+- G → gráficos integrados (ex: Ryzen 5 8600G)
+- X → maior frequência (ex: Ryzen 5 5600X)
+- F → sem gráficos integrados (ex: Ryzen 5 7600F)
+- 3D → maior cache (ex: Ryzen 7 7800X3D)
+
+## Intel
+- F → sem gráficos integrados
+- K → desbloqueado para overclock
+
+
+---
+
+## Core, Thread e GHz
+- **Core (Núcleo):** o *motor* do processador → quanto mais cores, maior o poder de processamento.  
+- **GHz (Frequência):** “velocidade” do núcleo → pode variar conforme a carga.  
+- **Importante:** Core ≠ GHz.  
+
+### Threads
+- **Threads = Processadores lógicos.**  
+- Exemplos:  
+  - `4 Cores / 4 Threads` → desempenho básico.  
+  - `4 Cores / 8 Threads` → mais eficiente (melhor multitarefa).  
+
+### Diferenças Intel x AMD
+- **Intel (13ª, 14ª e Ultra):** performance-cores (altos) + efficiency-cores (baixos).  
+- **AMD:** multiplica cores em threads (ex.: 6C/12T).  
+- **Intel Ultra (atual):** não dobra cores/threads como o AMD (ainda).  
+
+---
+
+## Consultando Fichas Técnicas
+- **Intel:** basta pesquisar `ark (modelo)` → exemplo: `ark i7-12700K`.  
+- **AMD:** pesquisar `AMD Ryzen (modelo)` → exemplo: `AMD Ryzen 7 5800X`.  
+  - Diferença: a Intel disponibiliza fichas de **todas** as gerações, já a AMD não mantém informações completas dos modelos mais antigos.
+
+---
+
+## AMD – Processadores
+- **Trabalho pesado:** exige mais **núcleos, threads e GHz**.  
+- **Jogos:** demanda mais **cache** → modelos com **X3D / 3D** são ideais.  
+
+**Observação:** Nos consoles, a configuração mais comum é **8 Cores / 16 Threads**.
+
+---
+
+## Cache
+- **L1:** dentro do núcleo (ultrarrápido, mas pequeno).  
+- **L2:** “quintal” exclusivo de cada núcleo.  
+- **L3:** “quintal” compartilhado entre todos os núcleos.  
+
+---
+
+## Transistor
+- Funciona como o **neurônio do processador**.  
+- Antes dele, era usada a **válvula**.  
+- Transistores **esquentam**, mas quanto **menores**, menos calor geram.  
+- Atualmente: fabricação em **5 nm** (nanômetros).  
+- **1 nm = 0,00000001 mm**.  
+
+---
+
+## TSMC – Taiwan
+- Principal fabricante de chips do mundo.  
+- Produz para **diversas empresas** (incluindo AMD, Apple, NVIDIA e outras).  
+
+---
+
+## TDP (Thermal Design Power)
+- Representa o **consumo de energia** do processador.  
+- Medido em **Watts (W)**.  
+- Pode variar conforme o uso.  
+
+### EM RESUMO
+
+# AMD – Processadores
+
+### Uso Ideal
+| Situação          | O que é mais importante?        | Exemplos/Observações |
+|-------------------|---------------------------------|-----------------------|
+| **Trabalho pesado** | Mais **núcleos, threads e GHz** | Renderização, edição de vídeo, multitarefas |
+| **Jogos**          | Mais **cache (X3D/3D)**         | Consoles costumam ter **8C / 16T** |
+
+---
+
+## Cache
+
+| Tipo  | Localização                   | Característica |
+|-------|-------------------------------|----------------|
+| **L1** | Dentro do núcleo              | Muito rápido, mas pequeno |
+| **L2** | Exclusivo de cada núcleo      | “Quintal” individual |
+| **L3** | Compartilhado entre núcleos   | “Quintal” coletivo |
+
+---
+
+## Transistor
+
+| Item            | Informação |
+|-----------------|------------|
+| Função          | “Neurônio” do processador |
+| Antes dele      | Válvulas |
+| Problema        | Esquenta muito |
+| Solução atual   | Quanto **menor**, menos calor |
+| Escala atual    | **5 nm** |
+| Conversão       | **1 nm = 0,00000001 mm** |
+
+---
+
+## TSMC – Taiwan
+- Principal fabricante mundial de chips.  
+- Produz para **AMD, NVIDIA, Apple, Qualcomm** e muitas outras empresas.  
+
+---
+
+## TDP (Thermal Design Power)
+
+| Faixa de TDP | Consumo típico | Uso comum |
+|--------------|---------------|-----------|
+| **15–45 W**  | Baixo         | Notebooks ultrafinos |
+| **65–95 W**  | Médio         | Desktops padrão |
+| **105–170 W**| Alto          | Processadores de alto desempenho / overclock |
+
+---
+
+## Placa-Mãe
+
+## Soquetes AMD
+- **AM4** → Ryzen 1000, 2000, 3000, 4000 e 5000  
+- **AM5** → Ryzen 7000, 8000 e 9000  
+  - **A (A620)** → Entrada, mais simples → Pode fazer Overclock
+  - **B (B650, B840, B850)** → Intermediária  
+  - **X (X670, X870)** → Topo de linha, mais recursos
+ 
+---
+
+## Soquetes Intel
+  - **H** → Entrada
+  - **B** → Intermediaria
+  - **Z** → Topo de Linha → Pode fazer Overclock
+
+---
+
+## Qualidade das Marcas
+- ★★★★★ → **Asus**, **Gigabyte (Aorus)**, **MSI**, **ASRock**  
+- ★★★☆☆ → **Biostar**, **Colorful**  
+
+---
+
+## Observações Importantes
+- **ASUS Prime** → Linha de entrada, mais básica da ASUS.  
+- **Placas-mãe mais caras oferecem mais recursos** (como suporte a overclock, mais slots de RAM, conectividade e fases de energia).  
+- **O desempenho não muda** apenas pela placa-mãe. O que importa é **suporte ao processador e componentes**.  
+- Diferenças principais estão em:
+  - Qualidade de energia e durabilidade  
+  - Quantidade de portas e slots (RAM, M.2, PCIe)  
+  - Recursos extras (Wi-Fi, Bluetooth, USBs de alta velocidade, suporte a overclock)
+
+---
+
+# Recursos da Placa-Mãe
+
+## Ventoinhas e Resfriamento
+- **PWM (Pulse Width Modulation):** Controla a rotação das ventoinhas.  
+  - **CPU_FAN e CPU_OPT:** Ventoinhas do processador.  
+  - **CHA_FAN / SYS_FAN (2, 3...):** Ventoinhas do gabinete.  
+  - **AIO_PUMP / AIRPUMP:** Conector da bomba do **Water Cooler** (funciona a 100%).  
+
+> Caso precise de mais conexões, utilize um **HUB PWM** ou **Splitter**.
+
+---
+
+## Iluminação (LEDs)
+- **ARGB (5V – 3 pinos):** Efeitos de cor dinâmicos (arco-íris).  
+- **RGB (12V – 4 pinos):** Apenas cores fixas.  
+
+> Ambos são usados em **Fans** e **fitas de LED**.  
+> Se a placa-mãe não tiver suporte, é necessário usar uma **controladora ARGB/RGB**.  
+> Também é possível expandir conexões com **HUBs ou Splitters**.
+
+---
+
+## Diagnóstico
+- **Debug LED:** Mostra erros de inicialização.  
+- **Speaker:** Emite **bipes** para indicar falhas (alternativa ao Debug LED).  
+- **CLRTC (Clear CMOS):** Reseta a BIOS para o padrão de fábrica.  
+- **POST (Power-On Self Test):** Auto-teste executado na inicialização.  
+
+---
+
+## Memória e Armazenamento
+- **DDR5:** Padrão mais recente de memória RAM.  
+- **SATA:** Conector para HDs e SSDs SATA.  
+- **M.2 (NVMe ou SATA):** Conector para SSDs de alta velocidade.  
+
+---
+
+## Conexões USB
+| Tipo       | Característica |
+|------------|----------------|
+| **USB 2.0** | Entradas pretas, mais simples. |
+| **USB 3.x** | Entradas azuis, mais rápidas. |
+| **USB-C**   | Novo padrão reversível, compacto e moderno. |
+
+---
+
+## Painel Frontal
+- **JFP (Front Panel):** Conectores para ligar/desligar o PC, reset, LEDs de status e HDD.  
+
+---
+
+## Componentes Principais
+- **Chipset:** Gerencia toda a placa-mãe (*o coração do sistema*).  
+- **ATX:** Padrão de tamanho e energia da placa-mãe.  
+- **AAFP (Audio Header / JAUD):** Conector de áudio frontal.  
+
+---
+
+## Slots PCI Express
+| Slot                          | Uso principal |
+|-------------------------------|---------------|
+| **PCIe x16**                  | Placas de vídeo (GPU). |
+| **PCIe x1**                   | Placas de rede, Wi-Fi, som, etc. |
+| **PCIe x4**                   | Placas de captura, SSDs via adaptadores. (Parece x16, mas entrega apenas x4 de largura.) |
+
+---
+
+## Áudio
+- **JAUD (Audio Header):** Conector para áudio do painel frontal.  
+
+---
+
+## Bateria CMOS
+- Modelo padrão: **CR2032**.  
+- Mantém configurações da BIOS (data, hora, boot).  
+- **Dica:** Se o relógio do PC começar a atrasar, é sinal de que a bateria está fraca e precisa ser trocada.  
+
+---
+
+# A620
+![Placa-Mãe MSI Pro A620M-E-Aula](https://github.com/user-attachments/assets/68254f65-f157-4e34-9887-e43a88526347)
+
+# Recursos (A620)
+
+1. Socket
+2. VRM
+3. PWM-Fans
+4. RAM DDR5
+5. Conector CPU
+6. Debug
+7. ATX
+8. SATA
+9. Painel Frontal
+10. USB
+11. USB 2.0
+12. Conector Áudio
+13. PCI x1 / Rede
+14. Bateria
+15. PCI E 16x
+16. SSD NVME
+17. Cha - Fan
+18. Chipset
+
+# B650
+<img width="2400" height="2400" alt="b650m-tuf-asus" src="https://github.com/user-attachments/assets/66a50da6-161f-453b-96ad-7aa54860b33a" />
+
+# Recursos (B650)
+
+<img width="2400" height="2400" alt="b650m-aula-desenhado-do-LELE" src="https://github.com/user-attachments/assets/1f739690-1213-4f23-be92-9c1514528f44" />
+
+# X670
+![placa-mae-asus-tuf-gaming-x670e-plus-aula](https://github.com/user-attachments/assets/b9320bd4-ad5c-4cf9-ab33-ed15b1328fdf)
+
+# Recursos (X670)
+
+1. Conector CPU
+2. VRM
+3. Socket
+4. PWM / Fans
+5. ARGB 5V 
+6. Debug LED
+7. ATX
+8. USB-C
+9. USB 3.x
+10. CHA Fans
+11. SATA
+12. Painel Frontal
+13. USB 2.0
+14. Conector Áudio
+15. NVME SSD
+16. PCI E x16
+17. PCI E x1
+18. PCI E x4
+19. Bateria
+20. RAM
+21. LED
+
+# Placa-Branca-VRM
+![Placa-Branca-VRM](https://github.com/user-attachments/assets/a03ae10b-c9b2-46f5-bf39-71073262a8ee)
+
+# VRM (Voltage Regulator Module)
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/d27fe91d-a881-4d30-864f-b06045f9901c" />
+
+**OBS:** Quando o VRM não dá conta de alimentar o processador, ele esquenta e o sistema desliga.
+→ Esse fenômeno é chamado de throttling.
+Se o VRM atingir 120 °C a 140 °C, ativa-se uma trava de segurança.
+DrMOS é mais eficiente e esquenta menos.
+MOSFETs são os componentes usados no VRM para regular a energia.
+
+# Resumo do VRM (Voltage Regulator Module):
+**O VRM é responsável por fornecer a energia correta para o processador e memória.
+Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**
+
+---
+
+# H810 - Intel
+
+![placa-mae-asus-prime-h810m-a-chipset-h810-intel-lga-1851](https://github.com/user-attachments/assets/795a7cbd-210d-4ab1-a30f-dba75e63e621)
+
+---
+
+# B860
+
+<img width="1000" height="1000" alt="placa-mae-msi-mag-b860-tomahawk-wifi-intel-atx-ddr5-udimm-wi-fi-7-preto-b860tomahawkwifi_1742821092_gja feitag" src="https://github.com/user-attachments/assets/a5b96041-f753-497d-b882-931a974c6056" />
+
+---
+
+# Z890 - Intel
+
+![490235643-00b4b589-d06a-45ef-83fd-5eb0a013f2e0](https://github.com/user-attachments/assets/43be6241-8bf1-486c-aa97-4dc7f82933bd)
+
+---
+
+# MONITORES
+
+O monitor é o periférico responsável por **exibir as imagens** geradas pela placa de vídeo.  
+Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogos** e na **produtividade**.
+
+---
+
+## Principais Especificações
+
+- **Hz (Hertz):** quantidade de quadros por segundo exibidos.  
+  - Ex.: 60Hz, 120Hz, 144Hz, 240Hz.  
+  - Quanto **maior**, maior fluidez.  
+  - Obs: o olho humano tem limite, mas altas taxas ainda trazem mais conforto.
+
+- **ms (milissegundos):** tempo de resposta dos pixels.  
+  - Quanto **menor**, melhor (ex.: 1ms → ideal para jogos rápidos).  
+  - Importante também ter bons reflexos, não só o tempo de resposta.
+
+- **HDR (High Dynamic Range):** melhora brilho e contraste.  
+  - Monitores baratos não possuem HDR real.  
+  - HDR 400 é o mínimo aceitável.  
+  - Funciona melhor em **TVs** do que em monitores.
+
+- **Resolução:** qualidade da imagem exibida.  
+  - **Full HD (1080p):** bom custo-benefício (~R$ 500).  
+  - **Quad HD (QHD/1440p):** maior nitidez, ideal para jogos modernos.  
+  - **4K:** excelente qualidade, mas exige placa de vídeo muito potente.  
+
+ **Dica:** em monitores muito grandes, se a resolução não acompanhar, os pixels ficam **espalhados** e a imagem perde nitidez.
+
+---
+
+## Tipos de Painel
+
+- **TN (Twisted Nematic):**  
+  - Barato e com menor tempo de resposta.  
+  - Qualidade de cor e ângulos de visão ruins.  
+  - Indicado apenas para jogos competitivos.
+
+- **VA (Vertical Alignment):**  
+  - Ótimo contraste e pretos mais profundos.  
+  - Cores um pouco "lavadas".  
+  - Muito usado em monitores curvos.
+
+- **IPS (In-Plane Switching):**  
+  - Cores vivas e boa fidelidade.  
+  - Bons ângulos de visão.  
+  - Contraste inferior ao VA.  
+  - Muito usado em monitores gamers e profissionais.
+
+- **OLED:**  
+  - Cada pixel emite luz própria → pretos perfeitos e cores intensas.  
+  - Melhor tecnologia em qualidade de imagem.  
+  - Mais caro e com risco de **burn-in** (imagem marcada se ficar estática).  
+  - Excelente para jogos e multimídia, mas menos indicado para uso fixo em escritório.
+
+---
+
+## Tamanho e Formato
+
+- **27 polegadas + Full HD:** a imagem perde qualidade devido à baixa densidade de pixels.  
+- **32 polegadas:** pouco prático para trabalho se for Full HD, melhor em QHD/4K.  
+- **UltraWide:** mais largo e baixo, ideal para produtividade e multitarefas.  
+- **Monitor profissional:**  
+  - Faixa de preço ~R$ 2000.  
+  - Marca referência: **BenQ**.  
+  - Cores calibradas para fidelidade (design, fotografia, edição).  
+
+---
+
+## Recomendações Práticas
+
+- **LG UltraGear IPS, 24" Full HD, 180Hz, 1ms** → Excelente custo-benefício.  
+- **LG UltraGear VA, 32" QHD, 165Hz** → Boa opção para quem quer mais tela.  
+- **Marcas confiáveis:** Acer, AOC, LG, BenQ.  
+
+ **Dica Extra:**  
+- Sempre que possível, compre um **suporte para monitor**.  
+- É possível **calibrar as cores** para chegar mais perto da cor real.  
+- Se limitar o **FPS** nos jogos, o monitor trabalha mais estável e ajuda a evitar quedas bruscas de desempenho.
+
+---
+
+## Dica Final
+
+A escolha do monitor depende do seu objetivo:  
+
+- **Jogos competitivos:**  
+  - Alta taxa de atualização (144Hz ou mais).  
+  - Painel TN ou IPS.  
+
+- **Qualidade de imagem e uso geral:**  
+  - IPS ou VA.  
+
+- **Experiência premium:**  
+  - OLED, se couber no orçamento.  
+
+---
+
+# Placas de Vídeo
+
+As **placas de vídeo (GPUs)** são componentes responsáveis pelo **processamento gráfico** de imagens, vídeos e jogos.  
+Possuem memória própria (**VRAM**), processador gráfico (**GPU**) e tecnologias específicas para melhorar a qualidade visual e o desempenho.  
+
+---
+
+##  Conexão PCI Express (PCIe)
+
+As GPUs utilizam o **PCI Express (PCIe)** para se conectar à placa-mãe.  
+Existem diferentes versões: **1.0, 2.0, 3.0, 4.0 e 5.0**.
+
+### Tipos de encaixe
+- **x4**  
+- **x8**  
+- **x16** (mais comum)  
+
+### Compatibilidade
+- **Retrocompatível**: versões diferentes funcionam juntas.  
+- O desempenho sempre será limitado pela **versão mais baixa**.  
+- Exemplo prático:  
+  - Placa de vídeo **PCIe 3.0** em placa-mãe **2.0** → funciona, mas com **perda de desempenho**.  
+  - Placa de vídeo **PCIe 3.0** em placa-mãe **4.0 ou 5.0** → funciona, mas **limitada ao 3.0**.  
+
+---
+
+##  Principais Fabricantes
+
+Atualmente existem apenas **três fabricantes de GPUs dedicadas**:
+
+- **NVIDIA GeForce**  
+- **AMD Radeon**  
+- **Intel Arc** (novata, com apenas 2 gerações lançadas até agora)  
+
+---
+
+##  Nomenclatura dos Modelos
+
+Os números finais do modelo indicam a categoria dentro da mesma geração:
+
+| Final do modelo | Categoria                         | Exemplos                  |
+|-----------------|-----------------------------------|---------------------------|
+| **50**          | Básica (entrada, jogos leves)     | GTX 1050, RTX 3050        |
+| **60**          | Intermediária (Full HD)           | GTX 1060, RTX 2060, 3060  |
+| **70**          | Intermediária-avançada (até 1440p)| GTX 1070, RTX 2070, 4070  |
+| **80/90**       | Topo de linha (4K, profissional)  | RTX 3080, RTX 4090        |
+
+---
+
+##  Tecnologias Gráficas
+
+### Ray Tracing  
+Simula iluminação, reflexos e sombras de forma realista.  
+Melhora os gráficos, mas reduz o desempenho.  
+
+### Upscaling Inteligente (aumenta FPS mantendo qualidade)  
+Tecnologias que usam algoritmos e inteligência artificial para melhorar desempenho sem perda visual significativa:  
+
+| Tecnologia | Fabricante |
+|------------|------------|
+| **DLSS**   | NVIDIA     |
+| **FSR**    | AMD        |
+| **XeSS**   | Intel      |
+
+---
+
+##  Resumo
+
+- **Função**: Processar gráficos e melhorar desempenho em jogos e softwares.  
+- **Conexão**: Padrão **PCIe**, com retrocompatibilidade.  
+- **Classificação**: Terminação do modelo indica potência (50 → básica, 60 → intermediária, 70 → avançada, 80/90 → topo).  
+- **Fabricantes**: Apenas **NVIDIA, AMD e Intel**.  
+- **Tecnologias**: Ray Tracing e upscaling (DLSS, FSR, XeSS).
+
+---
