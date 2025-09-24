@@ -592,7 +592,7 @@ Tomada e Corrente
 - 1º Triângulo
 <img width="660" height="571" alt="1ºTriangulo de Ohm" src="https://github.com/user-attachments/assets/167601f5-b7f9-404f-85b5-745fdf7844d4" />
 
-### Triângulo da Potência (2º Triângulo)
+ Triângulo da Potência (2º Triângulo)
 <img width="587" height="568" alt="2ºTriangulo de Ohm" src="https://github.com/user-attachments/assets/3ff826b9-f44a-4813-b9e5-052ffd8d24fe" />
 
 ---
