@@ -624,7 +624,7 @@ f) UC - Unidade Curricular: 16
 	Exemplo: UC-1: 84hs 21hs - 5 dias
 g) Intervalo: 15hs - 15/20m - 17:30hs
 h) Refeitório / Lanchonete
--------------------------------------
+
 UC-1: Básico de Hardware
 	  Básico de Elétrica
 	  Básico de Eletrônica (Arduino)
@@ -643,7 +643,7 @@ j) Estágio: UC-1 até UC-4
 	UC-4	PI - Projeto Integrador
 	UC-8	PI - Projeto Integrador
 	UC-16 	PI - Projeto Integrador
---------------------------------------
+
 K) Nome da Turma: TEI-04-2025
 
 02_ Cronograma do mês de Agosto/2025
