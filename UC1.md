@@ -113,7 +113,7 @@ Exemplo de ligação do LED no pino 13:
 
 ---
 
-# Resumo:
+Resumo:
 
 pinMode → define entrada/saída
 
