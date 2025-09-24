@@ -1,8 +1,8 @@
-# Aula 01
+Aula 01
 
 Objetivo da aula de hoje: 25/08/2025
 
-#01_ Técnico em Informática Tarde
+01_ Técnico em Informática Tarde
 a) 1200hs +- 2 anos de curso;
 b) 100% Presencial
 c) Seg, Ter, Qua, Qui e Sex: 
@@ -34,9 +34,9 @@ j) Estágio: UC-1 até UC-4
 --------------------------------------
 K) Nome da Turma: TEI-04-2025
 
-#02_ Cronograma do mês de Agosto/2025
+02_ Cronograma do mês de Agosto/2025
 
-#03_ Cadastro nos Sites (Ferramentas)
+03_ Cadastro nos Sites (Ferramentas)
 a) Site do SENAC São Paulo - OK
 	Site: https://www.sp.senac.br/
 	Usuário / senha: 
@@ -76,7 +76,7 @@ Aula 02
 Objetivo da aula de hoje: 27/08/2025
 
 18/09 - Quinta - Festa!!!!!!!!!!!
-#01_ Apresentação da Turma
+01_ Apresentação da Turma
 a) Nome
 b) Idade
 c) Cursando/Terminou: Ensino Médio
@@ -84,9 +84,9 @@ c) Trabalha: (sim ou não)
 d) Tem conhecimento em TI:
 e) Qual a expectativa do curso Técnico em Informática?
 
-#02_ Apresentação da Secretaria Educacional
+02_ Apresentação da Secretaria Educacional
 
-#03_ Utilização básica do Github
+03_ Utilização básica do Github
 
 ---
 
@@ -94,20 +94,20 @@ Aula 03
 
 Objetivo da aula de hoje: 29/08/2025
 
-#01_ Finalização do Cadastro de Email e Username
+01_ Finalização do Cadastro de Email e Username
 	A) QUEM JÁ FEZ O CADASTRO PODE FICAR AVONTADE PARA PARTICIPAR DO CASA ABERTA SENAC 2025
 
-#02_ Acesso e Utilização Básica do Github
+02_ Acesso e Utilização Básica do Github
 	a) Criação e Personalização do Primeiro Repositório
 	b) Criação do Repositório Pessoal
 
-#03_ Acesso e Utilização Básica do ChatGPT
+03_ Acesso e Utilização Básica do ChatGPT
 	a) Utilizar a IA (AI) ao seu favor para criar texto, documentação e personalização nos repositórios do Github
 
-#04_ Acesso e Utilização Básica do Tinkercad
+04_ Acesso e Utilização Básica do Tinkercad
 	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
 
-#05_ Envio de toda a documentação para a o Github
+05_ Envio de toda a documentação para a o Github
 	a) Enviar as documentações da aula para o respositório do curso
 
 ---
@@ -116,14 +116,14 @@ Aula 04
 
 Objetivo da aula de hoje: 01/09/2025 - CONTINUAÇÃO CASA ABERTA
 
-#01_ Finalização do Cadastro de Email e Username - OK
+01_ Finalização do Cadastro de Email e Username - OK
 	A) QUEM JÁ FEZ O CADASTRO PODE FICAR AVONTADE PARA PARTICIPAR DO CASA ABERTA SENAC 2025
 
-#02_ Cronograma do mês de Setembro 2025 - OK
+02_ Cronograma do mês de Setembro 2025 - OK
 
-#03_ Criar uma conta no LinkedIn https://br.linkedin.com/
+03_ Criar uma conta no LinkedIn https://br.linkedin.com/
 
-#04_ Acesso e Utilização Básica do Github
+04_ Acesso e Utilização Básica do Github
 	a) Criação e Personalização do Primeiro Repositório
 	b) Criação do Repositório Pessoal
 
@@ -133,13 +133,13 @@ https://www.youtube.com/watch?v=JDCYyjbrJu0&t
 Vídeo02: 🤩 Configuração e Integração do Git e Github com o VSCode no GNU/Linux (Linux Mint 22) e Windows 10 
 https://www.youtube.com/watch?v=VBxmsmPK60s
 
-#05_ Acesso e Utilização Básica do ChatGPT
+05_ Acesso e Utilização Básica do ChatGPT
 	a) Utilizar a IA (AI) ao seu favor para criar texto, documentação e personalização nos repositórios do Github
 
-#06_ Acesso e Utilização Básica do Tinkercad
+06_ Acesso e Utilização Básica do Tinkercad
 	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
 
-#07_ Envio de toda a documentação para a o Github
+07_ Envio de toda a documentação para a o Github
 	a) Enviar as documentações da aula para o respositório do curso
 
 ---
@@ -148,14 +148,14 @@ Aula 05
 
 Objetivo da aula de hoje: 03/09/2025
 
-#01_ Criar uma conta no LinkedIn (Não é OBRIGATÓRIO)
+01_ Criar uma conta no LinkedIn (Não é OBRIGATÓRIO)
 Link: https://br.linkedin.com/
 
-#03_ Acessar o Github (Criar o Repositório ESPECIAL)
+03_ Acessar o Github (Criar o Repositório ESPECIAL)
 	a) DESAFIO: Utilizar a IA (AI) para personalizar o seu repositório
 	
-#04_ Acessar o Tinkercad (Conhecer a criar Circuitos Básicos)
+04_ Acessar o Tinkercad (Conhecer a criar Circuitos Básicos)
 	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
 
-#06_ Envio da documentação para a o Github
+06_ Envio da documentação para a o Github
 	a) Enviar as documentações da aula para o respositório do curso, no diretório da aula criado anteriormente.
