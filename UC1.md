@@ -1263,39 +1263,35 @@ A escolha do monitor depende do seu objetivo:
 
 ---
 
- Placas de Vídeo
+Placas de Vídeo (GPUs)
 
 As **placas de vídeo (GPUs)** são componentes responsáveis pelo **processamento gráfico** de imagens, vídeos e jogos.  
-Possuem memória própria (**VRAM**), processador gráfico (**GPU**) e tecnologias específicas para melhorar a qualidade visual e o desempenho.  
+Possuem memória própria (**VRAM**), processador gráfico (**GPU**) e tecnologias específicas para melhorar a qualidade visual e o desempenho. 
 
 ---
 
-  Conexão PCI Express (PCIe)
+ Conexão com a Placa-mãe
 
-As GPUs utilizam o **PCI Express (PCIe)** para se conectar à placa-mãe.  
-Existem diferentes versões: **1.0, 2.0, 3.0, 4.0 e 5.0**.
+As GPUs usam o **PCI Express (PCIe)** para se conectar.  
 
- Tipos de encaixe
-- **x4**  
-- **x8**  
-- **x16** (mais comum)  
-
- Compatibilidade
-- **Retrocompatível**: versões diferentes funcionam juntas.  
-- O desempenho sempre será limitado pela **versão mais baixa**.  
-- Exemplo prático:  
+- **Versões:** PCIe 1.0, 2.0, 3.0, 4.0 e 5.0.  
+- **Encaixes comuns:** x4, x8 e x16 (mais usado).  
+- **Compatibilidade:**  
+  - Sempre **retrocompatível** (funciona em versões diferentes).  
+  - O desempenho fica limitado pela **versão mais baixa**.  
+  - Exemplo prático:  
   - Placa de vídeo **PCIe 3.0** em placa-mãe **2.0** → funciona, mas com **perda de desempenho**.  
   - Placa de vídeo **PCIe 3.0** em placa-mãe **4.0 ou 5.0** → funciona, mas **limitada ao 3.0**.  
 
 ---
 
-Principais Fabricantes
+ Principais Fabricantes
 
-Atualmente existem apenas **três fabricantes de GPUs dedicadas**:
+Atualmente, existem apenas **três fabricantes de GPUs dedicadas**:
 
 - **NVIDIA GeForce**  
 - **AMD Radeon**  
-- **Intel Arc** (novata, com apenas 2 gerações lançadas até agora)  
+- **Intel Arc** (mais recente, ainda em poucas gerações)
 
 ---
 
@@ -1310,16 +1306,32 @@ Os números finais do modelo indicam a categoria dentro da mesma geração:
 | **70**          | Intermediária-avançada (até 1440p)| GTX 1070, RTX 2070, 4070  |
 | **80/90**       | Topo de linha (4K, profissional)  | RTX 3080, RTX 4090        |
 
+
+ Classificação
+
+Os sufixos dos modelos indicam sua categoria:
+
+NVIDIA (exemplo: RTX 4060, 4060 Super, 4060 Ti)
+
+- **Super** → versão melhorada da placa normal.  
+- **Ti (Titanium)** → mais potente que a Super.  
+- **Super Ti** → ainda mais forte, mas rara.  
+- **FE (Founders Edition):** versão de fábrica da NVIDIA (normalmente menos eficiente que modelos customizados).
+
+ AMD (exemplo: RX 7600, RX 7600 XT, RX 7600 XTX)
+- **XT** → versão melhorada.  
+- **XTX** → versão ainda mais potente.
+
 ---
 
  Tecnologias Gráficas
 
- Ray Tracing  
-Simula iluminação, reflexos e sombras de forma realista.  
-Melhora os gráficos, mas reduz o desempenho.  
+ Ray Tracing
+- Simula iluminação, reflexos e sombras de forma realista.  
+- Melhora os gráficos, mas reduz o desempenho.  
 
-Upscaling Inteligente (aumenta FPS mantendo qualidade)  
-Tecnologias que usam algoritmos e inteligência artificial para melhorar desempenho sem perda visual significativa:  
+ Upscaling Inteligente
+Aumenta o FPS renderizando em menor resolução e ampliando com IA:  
 
 | Tecnologia | Fabricante |
 |------------|------------|
@@ -1327,16 +1339,45 @@ Tecnologias que usam algoritmos e inteligência artificial para melhorar desempe
 | **FSR**    | AMD        |
 | **XeSS**   | Intel      |
 
+ DLSS utiliza **Tensor Cores** exclusivos das placas NVIDIA RTX.  
+ FSR e XeSS funcionam em placas diferentes, mas são menos eficientes que DLSS.
+
+ Frame Generation
+- Gera **quadros extras artificiais** usando IA.  
+- Melhora fluidez visual, mas **aumenta o input lag**.  
+- Recomendado usar apenas se o FPS base já for **≥ 60 FPS reais**.  
+- Presente em **NVIDIA RTX Série 40 (DLSS 3)** e **AMD FSR 3/4**.  
+
 ---
 
- Resumo
+ Problemas e Soluções
 
-- **Função**: Processar gráficos e melhorar desempenho em jogos e softwares.  
-- **Conexão**: Padrão **PCIe**, com retrocompatibilidade.  
-- **Classificação**: Terminação do modelo indica potência (50 → básica, 60 → intermediária, 70 → avançada, 80/90 → topo).  
-- **Fabricantes**: Apenas **NVIDIA, AMD e Intel**.  
-- **Tecnologias**: Ray Tracing e upscaling (DLSS, FSR, XeSS).
+- **Tearing (rasgos na tela):** acontece quando a taxa de quadros da GPU e do monitor não estão sincronizadas.  
+  - Soluções: **V-Sync, FreeSync (AMD)** e **G-Sync (NVIDIA)**.  
 
 ---
 
+ Resumo Final
 
+- **Função:** Processar gráficos e garantir desempenho em jogos e softwares.  
+- **Conexão:** PCIe (retrocompatível, mas limitada pela versão mais baixa).  
+- **Classificação:**  
+  - 50 → básica, 60 → intermediária, 70 → avançada, 80/90 → topo.  
+- **Fabricantes:** NVIDIA, AMD e Intel.  
+- **Tecnologias:**  
+  - **Ray Tracing** → gráficos realistas.  
+  - **Upscaling (DLSS, FSR, XeSS)** → mais FPS sem perder qualidade.  
+  - **Frame Generation** → quadros extras (com input lag).  
+  - **Sincronização (FreeSync/G-Sync)** → evita tearing.  
+
+---
+
+ Comparativo de Fabricantes de GPUs
+
+| Fabricante | Pontos Fortes  | Pontos Fracos  |
+|------------|-----------------|-----------------|
+| **NVIDIA GeForce** | - Melhor desempenho geral em jogos AAA   <br> - **DLSS** (Upscaling por IA, mais eficiente) <br> - **Ray Tracing** mais otimizado <br> - **G-Sync** para monitores <br> - Maior variedade de modelos e suporte em softwares profissionais | - Preço mais alto  <br> - Consumo de energia elevado em modelos topo de linha <br> - Modelos de entrada menos custo-benefício |
+| **AMD Radeon** | - Melhor **custo-benefício**  <br> - **FSR** (Upscaling aberto, funciona em qualquer GPU) <br> - Boas opções em placas intermediárias <br> - Suporte a **FreeSync** (monitores mais baratos) | - Ray Tracing mais fraco que NVIDIA <br> - Menor eficiência em IA/upscaling <br> - Menor variedade de softwares otimizados |
+| **Intel Arc** | - Preço competitivo  <br> - **XeSS** (Upscaling que roda em placas de outras marcas) <br> - Suporte a novas tecnologias mesmo em modelos básicos <br> - Boa evolução nas gerações recentes | - Linha ainda recente (poucas opções) <br> - Drivers menos estáveis  <br> - Desempenho abaixo de NVIDIA/AMD em jogos competitivos <br> - Menor compatibilidade com alguns softwares antigos |
+
+---
