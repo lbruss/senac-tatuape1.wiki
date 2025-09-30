@@ -1381,3 +1381,80 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 | **Intel Arc** | - Preço competitivo  <br> - **XeSS** (Upscaling que roda em placas de outras marcas) <br> - Suporte a novas tecnologias mesmo em modelos básicos <br> - Boa evolução nas gerações recentes | - Linha ainda recente (poucas opções) <br> - Drivers menos estáveis  <br> - Desempenho abaixo de NVIDIA/AMD em jogos competitivos <br> - Menor compatibilidade com alguns softwares antigos |
 
 ---
+
+Tecnologias de Redução de Latência
+
+ NVIDIA Reflex
+- Tecnologia da **NVIDIA**.  
+- Serve para **reduzir a latência** entre o clique do jogador e a resposta na tela.  
+- Muito usada em **jogos competitivos (eSports)**.  
+
+ AMD Anti-Lag
+- Equivalente ao **Reflex**, mas desenvolvido pela **AMD**.  
+- Também reduz a latência, melhorando a resposta nos jogos.  
+
+Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
+
+---
+
+ Tecnologias de Codificação e Streaming
+
+ AV1 (AMD e NVIDIA nas gerações mais novas)
+- Codec de vídeo mais moderno e eficiente.  
+- Usado principalmente para **streaming e transmissões ao vivo**.  
+- Vantagens:  
+  - Melhor **compressão** de vídeo.  
+  - Menor uso de banda de internet.  
+  - Qualidade superior em comparação com H.264.  
+
+ NVENC (NVIDIA)
+- Encoder exclusivo da **NVIDIA**.  
+- Faz a mesma função do AV1 (codificação de vídeo para streaming).  
+- Reconhecido como **um dos melhores encoders atuais** para transmissões ao vivo, gravações e criação de conteúdo.  
+
+ Em resumo:  
+- **AV1** → novo padrão, mais eficiente.  
+- **NVENC** → encoder consolidado da NVIDIA, qualidade superior em muitos cenários.
+
+---
+
+ Gargalo no PC (Bottleneck)
+
+- O **gargalo** acontece quando **um componente do PC limita o desempenho** dos outros.  
+- Pode ser causado por:  
+  - **Placa de vídeo (GPU)**.  
+  - **Processador (CPU)**.  
+  - Ou até memória e armazenamento em casos específicos.  
+
+ Equilíbrio entre CPU e GPU
+- Sempre haverá algum nível de gargalo, mas ele deve ser **aceitável**.  
+- **Regra prática:** usar a **placa de vídeo ao máximo** e deixar uma **folga para o processador**.  
+- Em **1080p**, o **processador deve ser mais forte**, pois a placa de vídeo gera imagens mais rápido.  
+- Em **4K**, a carga de trabalho é maior para a **GPU**, reduzindo o impacto do CPU.  
+
+ Relação Resolução x Uso de CPU e GPU
+- **Diminuir a resolução** → aumenta a carga no **CPU**.  
+- **Aumentar a resolução** → aumenta a carga na **GPU**.  
+
+ Em resumo:  
+- **CPU** → cuida de aplicativos, arquivos, lógica de jogo e exibe informações na tela.  
+- **GPU** → processa imagens e tenta entregar **maior taxa de quadros por segundo (FPS)**.  
+- Alguns jogos são mais **CPU-bound** (dependem mais do processador).  
+- Outros são mais **GPU-bound** (dependem mais da placa de vídeo).  
+
+ Nível Aceitável de Gargalo
+- Até **10% de uso extra no CPU** em relação à GPU é considerado **normal e aceitável**.  
+- O problema é quando há um **gargalo muito grande**, que reduz drasticamente o desempenho geral do sistema.
+
+---
+
+ Resumo Final
+- **Reflex (NVIDIA)** e **Anti-Lag (AMD)** → reduzem latência em jogos.  
+- **AV1** e **NVENC** → tecnologias de **streaming e codificação de vídeo**.  
+- **Gargalo** → sempre existe, mas deve ser **controlado e equilibrado**.  
+- **Resolução**:  
+  - Baixa (1080p) → CPU é mais exigido.  
+  - Alta (1440p/4K) → GPU assume maior carga.  
+- **CPU** → gerencia tarefas gerais, lógica e aplicativos.  
+- **GPU** → gera gráficos e quadros por segundo (FPS).  
+- Até **10% de gargalo no CPU** é aceitável.  
