@@ -1,4 +1,4 @@
-# PRINCIPAIS COMPONENTES DO PC
+# Principais componentes do PC
 
 - Processador (CPU)
 - Placa-mãe
@@ -14,7 +14,7 @@
 
 ---
 
-# PROCESSADORES - INTEL E AMD
+# Processadores Intel e AMD
 
 **Tipos (Intel e AMD)**
 
@@ -25,13 +25,13 @@
 
 **Marcas**
 
-## Intel
+# Intel
 
 Intel → i1 ao i14 / Ultra
 
 - **Linha Ultra** → nova geração da Intel 
 
-## AMD
+# AMD
 
 AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
@@ -135,7 +135,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 - Medido em **Watts (W)**.  
 - Pode variar conforme o uso.  
 
-# Em resumo
+# EM RESUMO
 
 **AMD – Processadores**
 
@@ -187,7 +187,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# PLACA-MÃE
+# Placa-Mãe
 
 # Soquetes AMD
 
@@ -420,7 +420,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-Principais Especificações
+# Principais Especificações
 
 - **Hz (Hertz):** quantidade de quadros por segundo exibidos.  
   - Ex.: 60Hz, 120Hz, 144Hz, 240Hz.  
@@ -445,7 +445,7 @@ Principais Especificações
 
 ---
 
- Tipos de Painel
+# Tipos de Painel
 
 - **TN (Twisted Nematic):**  
   - Barato e com menor tempo de resposta.  
@@ -471,7 +471,7 @@ Principais Especificações
 
 ---
 
-Tamanho e Formato
+# Tamanho e Formato
 
 - **27 polegadas + Full HD:** a imagem perde qualidade devido à baixa densidade de pixels.  
 - **32 polegadas:** pouco prático para trabalho se for Full HD, melhor em QHD/4K.  
@@ -483,7 +483,7 @@ Tamanho e Formato
 
 ---
 
- Recomendações Práticas
+# Recomendações Práticas
 
 - **LG UltraGear IPS, 24" Full HD, 180Hz, 1ms** → Excelente custo-benefício.  
 - **LG UltraGear VA, 32" QHD, 165Hz** → Boa opção para quem quer mais tela.  
@@ -496,7 +496,7 @@ Tamanho e Formato
 
 ---
 
- Dica Final
+# Dica Final
 
 A escolha do monitor depende do seu objetivo:  
 
@@ -512,14 +512,14 @@ A escolha do monitor depende do seu objetivo:
 
 ---
 
-Placas de Vídeo (GPUs)
+# PLACAS DE VÍDEO (GPU)
 
 As **placas de vídeo (GPUs)** são componentes responsáveis pelo **processamento gráfico** de imagens, vídeos e jogos.  
 Possuem memória própria (**VRAM**), processador gráfico (**GPU**) e tecnologias específicas para melhorar a qualidade visual e o desempenho. 
 
 ---
 
- Conexão com a Placa-mãe
+# Conexão com a Placa-mãe
 
 As GPUs usam o **PCI Express (PCIe)** para se conectar.  
 
@@ -534,7 +534,7 @@ As GPUs usam o **PCI Express (PCIe)** para se conectar.
 
 ---
 
- Principais Fabricantes
+# Principais Fabricantes
 
 Atualmente, existem apenas **três fabricantes de GPUs dedicadas**:
 
@@ -544,7 +544,7 @@ Atualmente, existem apenas **três fabricantes de GPUs dedicadas**:
 
 ---
 
- Nomenclatura dos Modelos
+# Nomenclatura dos Modelos
 
 Os números finais do modelo indicam a categoria dentro da mesma geração:
 
@@ -556,30 +556,31 @@ Os números finais do modelo indicam a categoria dentro da mesma geração:
 | **80/90**       | Topo de linha (4K, profissional)  | RTX 3080, RTX 4090        |
 
 
- Classificação
+# Sufixos
 
-Os sufixos dos modelos indicam sua categoria:
-
-NVIDIA (exemplo: RTX 4060, 4060 Super, 4060 Ti)
+**NVIDIA** (exemplo: RTX 4060, 4060 Super, 4060 Ti)
 
 - **Super** → versão melhorada da placa normal.  
 - **Ti (Titanium)** → mais potente que a Super.  
 - **Super Ti** → ainda mais forte, mas rara.  
 - **FE (Founders Edition):** versão de fábrica da NVIDIA (normalmente menos eficiente que modelos customizados).
 
- AMD (exemplo: RX 7600, RX 7600 XT, RX 7600 XTX)
+ **AMD** (exemplo: RX 7600, RX 7600 XT, RX 7600 XTX)
+ 
 - **XT** → versão melhorada.  
 - **XTX** → versão ainda mais potente.
 
 ---
 
- Tecnologias Gráficas
+# Tecnologias Gráficas
 
- Ray Tracing
+**Ray Tracing**
+
 - Simula iluminação, reflexos e sombras de forma realista.  
 - Melhora os gráficos, mas reduz o desempenho.  
 
- Upscaling Inteligente
+## Upscaling Inteligente
+
 Aumenta o FPS renderizando em menor resolução e ampliando com IA:  
 
 | Tecnologia | Fabricante |
@@ -588,10 +589,11 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 | **FSR**    | AMD        |
 | **XeSS**   | Intel      |
 
- DLSS utiliza **Tensor Cores** exclusivos das placas NVIDIA RTX.  
- FSR e XeSS funcionam em placas diferentes, mas são menos eficientes que DLSS.
+- DLSS utiliza **Tensor Cores** exclusivos das placas NVIDIA RTX.  
+- FSR e XeSS funcionam em placas diferentes, mas são menos eficientes que DLSS.
 
- Frame Generation
+# Frame Generation
+
 - Gera **quadros extras artificiais** usando IA.  
 - Melhora fluidez visual, mas **aumenta o input lag**.  
 - Recomendado usar apenas se o FPS base já for **≥ 60 FPS reais**.  
@@ -599,14 +601,14 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 
 ---
 
- Problemas e Soluções
+# Problemas e Soluções
 
 - **Tearing (rasgos na tela):** acontece quando a taxa de quadros da GPU e do monitor não estão sincronizadas.  
   - Soluções: **V-Sync, FreeSync (AMD)** e **G-Sync (NVIDIA)**.  
 
 ---
 
- Resumo Final
+# Resumo Final
 
 - **Função:** Processar gráficos e garantir desempenho em jogos e softwares.  
 - **Conexão:** PCIe (retrocompatível, mas limitada pela versão mais baixa).  
@@ -621,7 +623,7 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 
 ---
 
- Comparativo de Fabricantes de GPUs
+# Comparativo de Fabricantes de GPUs
 
 | Fabricante | Pontos Fortes  | Pontos Fracos  |
 |------------|-----------------|-----------------|
@@ -631,7 +633,7 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 
 ---
 
-Tecnologias de Redução de Latência
+# Tecnologias de Redução de Latência
 
  NVIDIA Reflex
 - Tecnologia da **NVIDIA**.  
@@ -646,9 +648,10 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
 
 ---
 
- Tecnologias de Codificação e Streaming
+# Tecnologias de Codificação e Streaming
 
- AV1 (AMD e NVIDIA nas gerações mais novas)
+**AV1 (AMD e NVIDIA nas gerações mais novas)**
+
 - Codec de vídeo mais moderno e eficiente.  
 - Usado principalmente para **streaming e transmissões ao vivo**.  
 - Vantagens:  
@@ -656,18 +659,19 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
   - Menor uso de banda de internet.  
   - Qualidade superior em comparação com H.264.  
 
- NVENC (NVIDIA)
+**NVENC (NVIDIA)**
+
 - Encoder exclusivo da **NVIDIA**.  
 - Faz a mesma função do AV1 (codificação de vídeo para streaming).  
 - Reconhecido como **um dos melhores encoders atuais** para transmissões ao vivo, gravações e criação de conteúdo.  
 
- Em resumo:  
+# Em resumo:  
 - **AV1** → novo padrão, mais eficiente.  
 - **NVENC** → encoder consolidado da NVIDIA, qualidade superior em muitos cenários.
 
 ---
 
- Gargalo no PC (Bottleneck)
+# Gargalo no PC (Bottleneck)
 
 - O **gargalo** acontece quando **um componente do PC limita o desempenho** dos outros.  
 - Pode ser causado por:  
@@ -675,29 +679,30 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
   - **Processador (CPU)**.  
   - Ou até memória e armazenamento em casos específicos.  
 
- Equilíbrio entre CPU e GPU
+**Equilíbrio entre CPU e GPU**
+
 - Sempre haverá algum nível de gargalo, mas ele deve ser **aceitável**.  
 - **Regra prática:** usar a **placa de vídeo ao máximo** e deixar uma **folga para o processador**.  
 - Em **1080p**, o **processador deve ser mais forte**, pois a placa de vídeo gera imagens mais rápido.  
 - Em **4K**, a carga de trabalho é maior para a **GPU**, reduzindo o impacto do CPU.  
 
- Relação Resolução x Uso de CPU e GPU
+# Relação Resolução x Uso de CPU e GPU
 - **Diminuir a resolução** → aumenta a carga no **CPU**.  
 - **Aumentar a resolução** → aumenta a carga na **GPU**.  
 
- Em resumo:  
+# Em resumo:  
 - **CPU** → cuida de aplicativos, arquivos, lógica de jogo e exibe informações na tela.  
 - **GPU** → processa imagens e tenta entregar **maior taxa de quadros por segundo (FPS)**.  
 - Alguns jogos são mais **CPU-bound** (dependem mais do processador).  
 - Outros são mais **GPU-bound** (dependem mais da placa de vídeo).  
 
- Nível Aceitável de Gargalo
+# Nível Aceitável de Gargalo
 - Até **10% de uso extra no CPU** em relação à GPU é considerado **normal e aceitável**.  
 - O problema é quando há um **gargalo muito grande**, que reduz drasticamente o desempenho geral do sistema.
 
 ---
 
- Resumo Final
+# Resumo Final
 - **Reflex (NVIDIA)** e **Anti-Lag (AMD)** → reduzem latência em jogos.  
 - **AV1** e **NVENC** → tecnologias de **streaming e codificação de vídeo**.  
 - **Gargalo** → sempre existe, mas deve ser **controlado e equilibrado**.  
