@@ -5,7 +5,7 @@ Com ela, é possível criar projetos interativos que envolvem sensores, atuadore
 
 A placa Arduino possui um **microcontrolador** (ex: ATmega328), que pode ser programado via **USB** usando a linguagem **C/C++** através da **IDE Arduino**.
 
-## Principais áreas de uso:
+# Principais áreas de uso:
 - Automação
 - Robótica
 - IoT (Internet das Coisas)
