@@ -1,4 +1,3 @@
-# Git GitHub Básico
 # Aula 01
 
 Objetivo da aula de hoje: 25/08/2025
