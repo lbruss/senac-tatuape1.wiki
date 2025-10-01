@@ -1,5 +1,3 @@
-# Elétrica Básica
-
 # Fontes de Alimentação
 
 As **fontes de energia** dos computadores possuem fios (cabos) de diferentes cores.  
