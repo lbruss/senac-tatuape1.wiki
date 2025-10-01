@@ -1,4 +1,4 @@
-# Principais componentes do PC
+# PRINCIPAIS COMPONENTES DO PC
 
 - Processador (CPU)
 - Placa-mãe
@@ -14,7 +14,7 @@
 
 ---
 
-# Processadores Intel e AMD
+# PROCESSADORES - INTEL E AMD
 
 **Tipos (Intel e AMD)**
 
@@ -25,13 +25,13 @@
 
 **Marcas**
 
-# Intel
+## Intel
 
 Intel → i1 ao i14 / Ultra
 
 - **Linha Ultra** → nova geração da Intel 
 
-# AMD
+## AMD
 
 AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
@@ -135,7 +135,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 - Medido em **Watts (W)**.  
 - Pode variar conforme o uso.  
 
-# EM RESUMO
+# Em resumo
 
 **AMD – Processadores**
 
@@ -187,7 +187,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Placa-Mãe
+# PLACA-MÃE
 
 # Soquetes AMD
 
