@@ -1,4 +1,4 @@
-# Principais componentes do PC
+# PPINCIPAIS COMPONETES DO PC
 
 - Processador (CPU)
 - Placa-mãe
@@ -14,7 +14,7 @@
 
 ---
 
-# Processadores Intel e AMD
+# PROCESSADORES - AMD E INTEL
 
 **Tipos (Intel e AMD)**
 
@@ -187,7 +187,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Placa-Mãe
+# PLACA-MÃE
 
 # Soquetes AMD
 
