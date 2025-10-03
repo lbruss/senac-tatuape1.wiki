@@ -1,4 +1,4 @@
-# PPINCIPAIS COMPONETES DO PC
+# PRINCIPAIS COMPONETES DO PC
 
 - Processador (CPU)
 - Placa-mãe
