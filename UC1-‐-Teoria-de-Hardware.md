@@ -14,7 +14,7 @@
 
 ---
 
-# PROCESSADORES - AMD E INTEL
+## PROCESSADORES - AMD E INTEL
 
 **Tipos (Intel e AMD)**
 
@@ -25,13 +25,13 @@
 
 **Marcas**
 
-# Intel
+## Intel
 
 Intel → i1 ao i14 / Ultra
 
 - **Linha Ultra** → nova geração da Intel 
 
-# AMD
+## AMD
 
 AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
@@ -43,7 +43,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Intel: Soquetes
+## Intel: Soquetes
 
   - **10ª e 11ª Geração** → LGA 1200  
   - **12ª, 13ª e 14ª Geração** → LGA 1700  
@@ -51,13 +51,13 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# AMD: Soquetes
+## AMD: Soquetes
 
 - **Ryzen (arquiteturas por geração):**
   - Ryzen **1000–5000** → **Soquete AM4**  
   - Ryzen **7000–9000** → **Soquete AM5**  
 
-# Sufixos dos Processadores
+## Sufixos dos Processadores
 
 **AMD**
 
@@ -74,7 +74,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Core, Thread e GHz
+## Core, Thread e GHz
 
 - **Core (Núcleo):** o *motor* do processador → quanto mais cores, maior o poder de processamento.  
 - **GHz (Frequência):** “velocidade” do núcleo → pode variar conforme a carga.   
@@ -86,21 +86,21 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
   
 - **Importante:** Core ≠ GHz.
 
-# Diferenças Intel x AMD
+## Diferenças Intel x AMD
 - **Intel (13ª, 14ª e Ultra):** performance-cores (altos) + efficiency-cores (baixos).  
 - **AMD:** multiplica cores em threads (ex.: 6C/12T).  
 - **Intel Ultra (atual):** não dobra cores/threads como o AMD (ainda).  
 
 ---
 
-# Consultando Fichas Técnicas
+## Consultando Fichas Técnicas
 - **Intel:** basta pesquisar `ark (modelo)` → exemplo: `ark i7-12700K`.  
 - **AMD:** pesquisar `AMD Ryzen (modelo)` → exemplo: `AMD Ryzen 7 5800X`.  
   - Diferença: a Intel disponibiliza fichas de **todas** as gerações, já a AMD não mantém informações completas dos modelos mais antigos.
 
 ---
 
-# AMD – Processadores
+## AMD – Processadores
 - **Trabalho pesado:** exige mais **núcleos, threads e GHz**.  
 - **Jogos:** demanda mais **cache** → modelos com **X3D / 3D** são ideais.  
 
@@ -108,14 +108,14 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Cache
+## Cache
 - **L1:** dentro do núcleo (ultrarrápido, mas pequeno).  
 - **L2:** “quintal” exclusivo de cada núcleo.  
 - **L3:** “quintal” compartilhado entre todos os núcleos.  
 
 ---
 
-# Transistor
+## Transistor
 - Funciona como o **neurônio do processador**.  
 - Antes dele, era usada a **válvula**.  
 - Transistores **esquentam**, mas quanto **menores**, menos calor geram.  
@@ -124,13 +124,13 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# TSMC – Taiwan
+## TSMC – Taiwan
 - Principal fabricante de chips do mundo.  
 - Produz para **diversas empresas** (incluindo AMD, Apple, NVIDIA e outras).  
 
 ---
 
-# TDP (Thermal Design Power)
+## TDP (Thermal Design Power)
 - Representa o **consumo de energia** do processador.  
 - Medido em **Watts (W)**.  
 - Pode variar conforme o uso.  
@@ -189,7 +189,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 # PLACA-MÃE
 
-# Soquetes AMD
+## Soquetes AMD
 
 - **AM4** → Ryzen 1000, 2000, 3000, 4000 e 5000  
 - **AM5** → Ryzen 7000, 8000 e 9000  
@@ -199,21 +199,21 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
  
 ---
 
-# Soquetes Intel
+## Soquetes Intel
 
   - **H** → Entrada
   - **B** → Intermediaria
   - **Z** → Topo de Linha → Pode fazer Overclock
 
 ---
-# Qualidade das Marcas
+## Qualidade das Marcas
 
 - ★★★★★ → **Asus**, **Gigabyte (Aorus)**, **MSI**, **ASRock**  
 - ★★★☆☆ → **Biostar**, **Colorful**  
 
 ---
 
-# Observações Importantes
+## Observações Importantes
 
 - **ASUS Prime** → Linha de entrada, mais básica da ASUS.  
 - **Placas-mãe mais caras oferecem mais recursos** (como suporte a overclock, mais slots de RAM, conectividade e fases de energia).  
@@ -225,7 +225,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Recursos da Placa-Mãe
+## Recursos da Placa-Mãe
 
 **Ventoinhas e Resfriamento**
 - **PWM (Pulse Width Modulation):** Controla a rotação das ventoinhas.  
@@ -237,7 +237,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Iluminação (LEDs)
+## Iluminação (LEDs)
 
 - **ARGB (5V – 3 pinos):** Efeitos de cor dinâmicos (arco-íris).  
 - **RGB (12V – 4 pinos):** Apenas cores fixas.  
@@ -248,7 +248,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Diagnóstico
+## Diagnóstico
 
 - **Debug LED:** Mostra erros de inicialização.  
 - **Speaker:** Emite **bipes** para indicar falhas (alternativa ao Debug LED).  
@@ -257,14 +257,14 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Memória e Armazenamento
+## Memória e Armazenamento
 - **DDR5:** Padrão mais recente de memória RAM.  
 - **SATA:** Conector para HDs e SSDs SATA.  
 - **M.2 (NVMe ou SATA):** Conector para SSDs de alta velocidade.  
 
 ---
 
-# Conexões USB
+## Conexões USB
 
 | Tipo       | Característica |
 |------------|----------------|
@@ -274,13 +274,13 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Painel Frontal
+## Painel Frontal
 
 - **JFP (Front Panel):** Conectores para ligar/desligar o PC, reset, LEDs de status e HDD.  
 
 ---
 
-# Componentes Principais
+## Componentes Principais
 
 - **Chipset:** Gerencia toda a placa-mãe (*o coração do sistema*).  
 - **ATX:** Padrão de tamanho e energia da placa-mãe.  
@@ -288,7 +288,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Slots PCI Express
+## Slots PCI Express
 
 | Slot                          | Uso principal |
 |-------------------------------|---------------|
@@ -298,20 +298,20 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 ---
 
-# Áudio
+## Áudio
 
 - **JAUD (Audio Header):** Conector para áudio do painel frontal.  
 
 ---
 
-# Bateria CMOS
+## Bateria CMOS
 
 - Modelo padrão: **CR2032**.  
 - Mantém configurações da BIOS (data, hora, boot).  
 - **Dica:** Se o relógio do PC começar a atrasar, é sinal de que a bateria está fraca e precisa ser trocada.  
 
 ---
-# VRM (Voltage Regulator Module)
+## VRM (Voltage Regulator Module)
 
 **O VRM é responsável por fornecer a energia correta para o processador e memória.
 Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprometer a estabilidade do sistema.**
@@ -420,7 +420,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-# Principais Especificações
+## Principais Especificações
 
 - **Hz (Hertz):** quantidade de quadros por segundo exibidos.  
   - Ex.: 60Hz, 120Hz, 144Hz, 240Hz.  
@@ -445,7 +445,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-# Tipos de Painel
+## Tipos de Painel
 
 - **TN (Twisted Nematic):**  
   - Barato e com menor tempo de resposta.  
@@ -471,7 +471,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-# Tamanho e Formato
+## Tamanho e Formato
 
 - **27 polegadas + Full HD:** a imagem perde qualidade devido à baixa densidade de pixels.  
 - **32 polegadas:** pouco prático para trabalho se for Full HD, melhor em QHD/4K.  
@@ -483,7 +483,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-# Recomendações Práticas
+## Recomendações Práticas
 
 - **LG UltraGear IPS, 24" Full HD, 180Hz, 1ms** → Excelente custo-benefício.  
 - **LG UltraGear VA, 32" QHD, 165Hz** → Boa opção para quem quer mais tela.  
@@ -496,7 +496,7 @@ Sua escolha influencia diretamente na **qualidade visual**, **desempenho em jogo
 
 ---
 
-# Dica Final
+## Dica Final
 
 A escolha do monitor depende do seu objetivo:  
 
@@ -519,7 +519,7 @@ Possuem memória própria (**VRAM**), processador gráfico (**GPU**) e tecnologi
 
 ---
 
-# Conexão com a Placa-mãe
+## Conexão com a Placa-mãe
 
 As GPUs usam o **PCI Express (PCIe)** para se conectar.  
 
@@ -534,7 +534,7 @@ As GPUs usam o **PCI Express (PCIe)** para se conectar.
 
 ---
 
-# Principais Fabricantes
+## Principais Fabricantes
 
 Atualmente, existem apenas **três fabricantes de GPUs dedicadas**:
 
@@ -544,7 +544,7 @@ Atualmente, existem apenas **três fabricantes de GPUs dedicadas**:
 
 ---
 
-# Nomenclatura dos Modelos
+## Nomenclatura dos Modelos
 
 Os números finais do modelo indicam a categoria dentro da mesma geração:
 
@@ -556,7 +556,7 @@ Os números finais do modelo indicam a categoria dentro da mesma geração:
 | **80/90**       | Topo de linha (4K, profissional)  | RTX 3080, RTX 4090        |
 
 
-# Sufixos
+## Sufixos
 
 **NVIDIA** (exemplo: RTX 4060, 4060 Super, 4060 Ti)
 
@@ -572,7 +572,7 @@ Os números finais do modelo indicam a categoria dentro da mesma geração:
 
 ---
 
-# Tecnologias Gráficas
+## Tecnologias Gráficas
 
 **Ray Tracing**
 
@@ -592,7 +592,7 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 - DLSS utiliza **Tensor Cores** exclusivos das placas NVIDIA RTX.  
 - FSR e XeSS funcionam em placas diferentes, mas são menos eficientes que DLSS.
 
-# Frame Generation
+## Frame Generation
 
 - Gera **quadros extras artificiais** usando IA.  
 - Melhora fluidez visual, mas **aumenta o input lag**.  
@@ -601,7 +601,7 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 
 ---
 
-# Problemas e Soluções
+## Problemas e Soluções
 
 - **Tearing (rasgos na tela):** acontece quando a taxa de quadros da GPU e do monitor não estão sincronizadas.  
   - Soluções: **V-Sync, FreeSync (AMD)** e **G-Sync (NVIDIA)**.  
@@ -633,7 +633,7 @@ Aumenta o FPS renderizando em menor resolução e ampliando com IA:
 
 ---
 
-# Tecnologias de Redução de Latência
+## Tecnologias de Redução de Latência
 
  NVIDIA Reflex
 - Tecnologia da **NVIDIA**.  
@@ -648,7 +648,7 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
 
 ---
 
-# Tecnologias de Codificação e Streaming
+## Tecnologias de Codificação e Streaming
 
 **AV1 (AMD e NVIDIA nas gerações mais novas)**
 
@@ -671,7 +671,7 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
 
 ---
 
-# Gargalo no PC (Bottleneck)
+## Gargalo no PC (Bottleneck)
 
 - O **gargalo** acontece quando **um componente do PC limita o desempenho** dos outros.  
 - Pode ser causado por:  
@@ -686,7 +686,7 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
 - Em **1080p**, o **processador deve ser mais forte**, pois a placa de vídeo gera imagens mais rápido.  
 - Em **4K**, a carga de trabalho é maior para a **GPU**, reduzindo o impacto do CPU.  
 
-# Relação Resolução x Uso de CPU e GPU
+## Relação Resolução x Uso de CPU e GPU
 - **Diminuir a resolução** → aumenta a carga no **CPU**.  
 - **Aumentar a resolução** → aumenta a carga na **GPU**.  
 
@@ -696,7 +696,7 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
 - Alguns jogos são mais **CPU-bound** (dependem mais do processador).  
 - Outros são mais **GPU-bound** (dependem mais da placa de vídeo).  
 
-# Nível Aceitável de Gargalo
+## Nível Aceitável de Gargalo
 - Até **10% de uso extra no CPU** em relação à GPU é considerado **normal e aceitável**.  
 - O problema é quando há um **gargalo muito grande**, que reduz drasticamente o desempenho geral do sistema.
 
@@ -722,7 +722,7 @@ Ela é **muito mais rápida** que o HD ou SSD, e por isso é essencial para o de
 
 ---
 
-# Como Funciona
+## Como Funciona
 - Quando você **abre um programa**, os dados são transferidos do **armazenamento (HD/SSD)** para a **RAM**.  
 - Quando você **salva ou fecha**, ocorre o processo inverso: da **RAM para o armazenamento**.  
 - Tudo que está sendo **executado** no momento está dentro da RAM.
@@ -771,7 +771,7 @@ Fórmula prática: Frequência (MHz) + CL = **tempo real de resposta** (ns).
 
 - Se instalar módulos com frequências diferentes, o sistema sempre usará a **menor frequência**.
 
-🔗 [Planilha de Latência Inicial - Peperaio Hardware](https://docs.google.com/spreadsheets/d/1l-BxyAA6l6RHYf9BQf5-X5FML7PBmtrZ/edit?gid=186526545#gid=186526545)
+ [Planilha de Latência Inicial - Peperaio Hardware](https://docs.google.com/spreadsheets/d/1l-BxyAA6l6RHYf9BQf5-X5FML7PBmtrZ/edit?gid=186526545#gid=186526545)
 
 **De acordo com planilha, maior que 10 nanosegundos é o pior e menor que 10 nanosegunos é bom**
 
