@@ -712,3 +712,123 @@ Ambas têm o mesmo objetivo: **deixar o jogo mais rápido e responsivo**.
 - **CPU** → gerencia tarefas gerais, lógica e aplicativos.  
 - **GPU** → gera gráficos e quadros por segundo (FPS).  
 - Até **10% de gargalo no CPU** é aceitável.  
+
+---
+
+# MEMORIA RAM
+
+A **Memória RAM** é responsável por armazenar temporariamente tudo o que está sendo **executado no PC**: programas, jogos e processos em segundo plano.  
+Ela é **muito mais rápida** que o HD ou SSD, e por isso é essencial para o desempenho do sistema.
+
+---
+
+# Como Funciona
+- Quando você **abre um programa**, os dados são transferidos do **armazenamento (HD/SSD)** para a **RAM**.  
+- Quando você **salva ou fecha**, ocorre o processo inverso: da **RAM para o armazenamento**.  
+- Tudo que está sendo **executado** no momento está dentro da RAM.
+
+---
+
+## Memória Virtual (Swap)
+Quando a RAM atinge seu limite, o sistema utiliza parte do **HD/SSD** como se fosse memória (chamado de **swap** ou **arquivo de paginação**).  
+Isso causa lentidão, pois o SSD/HD é muito mais lento que a RAM.  
+- SSD ajuda a minimizar a perda de desempenho.  
+- O ideal é **não depender de swap**.  
+
+---
+
+## RAM e Placa de Vídeo
+- **Placas dedicadas (com VRAM):** usam sua própria memória.  
+- **Gráficos integrados (sem VRAM):** usam parte da memória RAM, diminuindo a quantidade disponível para o sistema.  
+  - Exemplo: se você tem **16 GB de RAM**, pode acabar usando apenas **12–14 GB reais**.  
+- Se a **VRAM da placa de vídeo acabar**, parte da RAM é usada para suprir a demanda, mas isso também causa lentidão.
+
+---
+
+## Capacidade Recomendada
+| Capacidade | Desempenho |
+|------------|------------|
+| **4 GB**   | Muito ruim, ultrapassado. |
+| **8 GB**   | Básico, mas ainda limitado. |
+| **16 GB**  | Bom para jogos e uso geral. |
+| **32 GB**  | Ótimo para jogos pesados e edição leve de vídeo. |
+| **64 GB**  | Essencial para profissionais de edição de vídeo e trabalhos pesados. |
+
+---
+
+## Frequência e Latência
+- **MHz** → indica a frequência da RAM. Quanto maior, mais rápida a transferência de dados.  
+  - DDR4 → **3200 MHz para cima é bom**.  
+  - DDR5 → **5200 MHz para cima é bom**.  
+- **CL (CAS Latency)** → tempo que a RAM leva para responder a uma solicitação.  
+  - **Menor = melhor.**  
+  - Exemplos:  
+    - DDR4: CL16 e CL18 são bons.  
+    - DDR5: CL26 é aceitável.
+
+Fórmula prática: Frequência (MHz) + CL = **tempo real de resposta** (ns).  
+> Exemplo: DDR4 3200 CL16 → mais rápida que DDR5 5200 CL40.
+
+- Se instalar módulos com frequências diferentes, o sistema sempre usará a **menor frequência**.
+
+🔗 [Planilha de Latência Inicial - Peperaio Hardware](https://docs.google.com/spreadsheets/d/1l-BxyAA6l6RHYf9BQf5-X5FML7PBmtrZ/edit?gid=186526545#gid=186526545)
+
+**De acordo com planilha, maior que 10 nanosegundos é o pior e menor que 10 nanosegunos é bom**
+
+---
+
+## Rank (Organização dos Chips)
+- **Single Rank (Rank 1):** chips em apenas um lado do módulo. Melhor desempenho.  
+- **Dual Rank (Rank 2):** chips nos dois lados. Pode ser um pouco mais lento.  
+- Em sistemas comuns, a diferença não é muito significativa.
+
+---
+
+## Single Channel x Dual Channel
+- **Single Channel:** apenas 1 pente de memória. Funciona, mas desempenho limitado.  
+- **Dual Channel:** dois pentes iguais trabalhando em paralelo.  
+  - **Dobra a largura de banda**, aumentando a velocidade.  
+  - Regras:
+  - Sempre usar **pentes idênticos** (mesma frequência, tamanho e modelo).
+  - Em placas com 4 slots: instale nos canais alternados (normalmente 2º e 4º slot). 
+  - Sempre usar **pentes idênticos** (mesma frequência, tamanho e modelo).  
+  - Se usar memórias diferentes, o PC ajusta para a **frequência da menor**.  
+
+---
+
+## Compatibilidade
+| Plataforma | Compatibilidade |
+|------------|-----------------|
+| **AM4**    | DDR4 |
+| **AM5**    | DDR5 |
+| **LGA 1200** | DDR4 |
+| **LGA 1700** | Pode ser DDR4 ou DDR5 (verificar no anúncio: D4 ou DDR5) |
+| **LGA 1851** | DDR5 |
+
+
+---
+
+## Recomendações Gerais
+- Prefira **2x 8 GB** ao invés de **1x 16 GB**, para aproveitar o **Dual Channel**.  
+- Sempre compre **módulos idênticos**.  
+- Se o orçamento for limitado, é possível começar com **1 pente** e fazer upgrade depois.  
+- Evite misturar memórias de frequências muito diferentes.  
+- Frequências mais altas e CL baixo garantem melhor desempenho.  
+
+---
+
+## Workstations (Threadripper e similares)
+- Possuem **4, 6 ou até 8 slots de memória**.  
+- Não são feitas para jogos ou uso comum.  
+- Indicadas para **trabalhos extremamente pesados** (servidores, edição profissional, renderização 3D).  
+
+---
+
+# Resumo Final
+- **Função:** carregar programas e dados em uso, garantindo agilidade.  
+- **Memória Virtual:** evita travamentos, mas reduz muito o desempenho.  
+- **Dual Channel:** recomendado sempre que possível.  
+- **Frequência e Latência:** ambos influenciam na velocidade real.  
+- **Compatibilidade:** depende da plataforma (AM4, AM5, LGA, etc).  
+- **Gráficos integrados:** usam parte da RAM, diminuindo a disponível para o sistema.
+
