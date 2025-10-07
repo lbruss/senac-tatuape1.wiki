@@ -832,3 +832,4 @@ Fórmula prática: Frequência (MHz) + CL = **tempo real de resposta** (ns).
 - **Compatibilidade:** depende da plataforma (AM4, AM5, LGA, etc).  
 - **Gráficos integrados:** usam parte da RAM, diminuindo a disponível para o sistema.
 
+# ARMAZENAMENTO
