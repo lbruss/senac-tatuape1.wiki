@@ -959,3 +959,7 @@ Existem dois principais tipos: **HD (mecânico)** e **SSD (eletrônico)** — ca
 
 **Conclusão:**  
 Para um PC rápido e confiável, use um **SSD (preferencialmente NVMe)** para o sistema e programas, e um **HD de 1 TB ou mais** apenas para **backup e arquivos grandes**.
+
+---
+
+# FONTE DE ALIMENTAÇÃO
