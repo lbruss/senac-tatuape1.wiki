@@ -833,3 +833,129 @@ Fórmula prática: Frequência (MHz) + CL = **tempo real de resposta** (ns).
 - **Gráficos integrados:** usam parte da RAM, diminuindo a disponível para o sistema.
 
 # ARMAZENAMENTO
+
+O **armazenamento** é o componente responsável por **guardar todos os dados do computador**, como o **sistema operacional, programas, jogos e arquivos pessoais**.  
+Existem dois principais tipos: **HD (mecânico)** e **SSD (eletrônico)** — cada um com vantagens e usos diferentes.
+
+---
+
+## Tipos de Armazenamento
+
+## **SSD (Solid State Drive)**
+- **Sem partes mecânicas**, composto apenas por **chips de memória NAND**.  
+- Funciona como um **pen drive gigante**, porém muito mais rápido e durável.  
+- Ideal para o **sistema operacional**, **jogos** e **programas de uso diário**.  
+- **Silencioso** e **resistente a impactos**.
+
+## Tipos de SSD
+| Tipo | Interface | Velocidade Média | Uso Recomendado |
+|------|------------|------------------|-----------------|
+| **SATA** | SATA III |  ~500 MB/s | Upgrade em PCs antigos |
+| **NVMe PCIe 3.0** | PCI Express |  ~3.500 MB/s | Desempenho intermediário |
+| **NVMe PCIe 4.0** | PCI Express |  ~7.500 MB/s | PCs gamers e profissionais |
+| **NVMe PCIe 5.0** | PCI Express |  ~14.000 MB/s | Alto desempenho (raro no Brasil) |
+
+**Tamanho físico:** SSDs NVMe geralmente seguem o padrão **M.2 2280** (22 mm x 80 mm).
+
+---
+
+## **HDD (Hard Disk Drive)**
+- Último tipo de **armazenamento mecânico** usado em PCs.  
+- Contém **discos giratórios** e um **braço magnético** que lê e grava dados em código binário (0 e 1).  
+- É **mais lento**, **barulhento** e **sensível a vibrações**, mas oferece **maior capacidade por menor preço**.  
+- Ideal para **armazenar grandes arquivos ou backups**.
+
+## Velocidade
+- **7200 RPM:** ideal  
+- **5400 RPM ou menos:** muito lento
+
+## Cuidados
+- Não balance o HD em funcionamento — pode **arranhar o disco** e **corromper dados**.  
+- Com o tempo, os **arquivos se fragmentam**, tornando o sistema mais lento.  
+  - Use o **Desfragmentador de Disco** apenas em HDs, **nunca em SSDs**.
+
+---
+
+## Marcas e Classificações
+
+**Western Digital (WD)**
+| Cor | Uso | Observações |
+|------|------|-------------|
+| **Blue** | Computadores | Focado em leitura, ideal para PCs comuns |
+| **Purple** | Vigilância | Focado em gravação contínua (NVR/DVR) |
+| **Red** | NAS | Projetado para servidores e armazenamento em rede |
+
+**Seagate**
+| Símbolo | Equivalente WD | Uso |
+|----------|----------------|-----|
+|  Peixe | Blue | Computadores |
+|  Águia | Purple | Vigilância |
+|  Lobo | Red | NAS e redes |
+
+---
+
+## Comparativo Geral
+
+| Tipo | Velocidade | Durabilidade | Preço | Ideal Para |
+|------|-------------|--------------|--------|-------------|
+| **SSD** |  Muito alta | Alta |  Mais caro | Jogos, SO e desempenho |
+| **HDD** |  Baixa | Média |  Mais barato | Backup e grandes arquivos |
+
+
+---
+
+## Tecnologias e Conceitos Importantes
+
+## **MTBF (Mean Time Between Failures)**
+- Mede o **tempo médio entre falhas** de um dispositivo.  
+- Quanto **maior o valor**, **mais confiável** é o armazenamento.  
+- Exemplo: SSDs com **1 a 2 milhões de horas de MTBF** são muito confiáveis.
+
+##  **TBW (Terabytes Written)**
+- Indica a **quantidade total de dados que podem ser gravados** durante a vida útil do SSD.  
+- Quando o limite é atingido, o SSD **não explode nem para imediatamente**, mas **pode apresentar falhas** com o tempo.  
+- **Para gamers**, um TBW baixo **não é problema**;  
+  **para profissionais**, quanto **maior o TBW, melhor**.
+
+## **NAND Flash**
+- Tipo de memória **não volátil** usada nos SSDs (mantém dados mesmo sem energia).  
+- Pode ser classificada conforme a **quantidade de bits por célula**:
+  | Tipo | Bits por Célula | Velocidade | Durabilidade |
+  |-------|-----------------|-------------|---------------|
+  | **SLC** | 1 |  Muito alta |  Muito alta |
+  | **MLC** | 2 | Alta | Alta |
+  | **TLC** | 3 | Boa | Média |
+  | **QLC** | 4 | Média | Menor |
+
+- E também pela **estrutura física**:
+  - **2D Planar:** tradicional, mais barata e menos densa.  
+  - **3D NAND:** empilhada em camadas, mais moderna e eficiente.
+
+---
+
+## Dicas e Cuidados
+
+- **Nunca desfragmente SSDs** — isso **reduz a vida útil** do dispositivo.  
+- **HDs podem ser desfragmentados** para melhorar o desempenho.  
+- Para **verificar a saúde do SSD ou HD**, use o programa gratuito **CrystalDiskInfo**.  
+- **Evite quedas e vibrações** em HDs — eles são sensíveis.  
+- Para **melhor desempenho e segurança**, mantenha **1 TB de armazenamento total** como referência ideal.
+
+---
+
+# Resumo Final
+
+| Conceito | O que é | Observação |
+|-----------|----------|-------------|
+| **MTBF** | Tempo médio entre falhas | Quanto maior, mais confiável |
+| **TBW** | Total de dados graváveis | Gamer = ok, Profissional = quanto mais, melhor |
+| **Desfragmentar** | Reorganiza arquivos | Somente em HDs |
+| **NAND** | Tecnologia de memória dos SSDs | Mantém dados sem energia |
+| **RPM** | Velocidade de rotação do HD | Quanto maior, melhor |
+| **SSD SATA/NVMe** | Tipos de SSD | NVMe é mais rápido |
+| **CrystalDiskInfo** | Software de diagnóstico | Mede saúde e temperatura do armazenamento |
+
+---
+
+**Conclusão:**  
+Para um PC rápido e confiável, use um **SSD (preferencialmente NVMe)** para o sistema e programas, e um **HD de 1 TB ou mais** apenas para **backup e arquivos grandes**.
