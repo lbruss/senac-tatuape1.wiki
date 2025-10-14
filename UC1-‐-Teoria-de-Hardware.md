@@ -1136,7 +1136,7 @@ Resistências maiores significam **vida útil maior** do componente.
 
 ---
 
-## Resumo Final
+# Resumo Final
 
 -  Prefira **fontes com certificação 80 Plus Bronze ou superior**.  
 -  Dê preferência para **fontes Full Range (automáticas)**.  
