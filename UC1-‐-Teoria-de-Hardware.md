@@ -1147,7 +1147,7 @@ Resistências maiores significam **vida útil maior** do componente.
 
 ---
 
-# Gabinete
+# GABINETE
 
 O **gabinete** é a estrutura que abriga todos os componentes do computador, como placa-mãe, fonte, HDs, SSDs e placa de vídeo. A escolha correta é essencial tanto para a **organização interna** quanto para a **circulação de ar e refrigeração**.
 
