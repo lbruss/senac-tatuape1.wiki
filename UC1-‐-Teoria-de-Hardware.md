@@ -189,6 +189,52 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 # PLACA-MÃE
 
+# Tamanho das Placas-Mãe
+
+As **placas-mãe** (ou *motherboards*) vêm em diferentes tamanhos e formatos, conhecidos como **fatores de forma** (*form factors*).  
+O tamanho da placa influencia diretamente o **espaço disponível para componentes**, **número de conexões** e o **tipo de gabinete** compatível.
+
+---
+
+## Tipos de Placas-Mãe
+
+## **Mini-ITX**
+-  **Tamanho:** muito pequena (17 x 17 cm).  
+-  Ideal para **computadores compactos** e **PCs de escritório**.  
+-  Possui **poucos slots** de expansão.  
+-  Ótima opção para quem busca **baixo consumo de energia** e **design minimalista**.
+
+---
+
+## **Micro-ATX (mATX)**
+-  **Tamanho médio** (24,4 x 24,4 cm).  
+-  Boa escolha para **usuários comuns e gamers** que querem equilíbrio entre tamanho e desempenho.  
+-  Suporta **até 4 slots de RAM** e **várias placas de expansão**.  
+-  Cabe em gabinetes médios ou grandes.
+
+---
+
+## **ATX**
+-  **Tamanho grande** (30,5 x 24,4 cm).  
+-  Voltada para **PCs de alto desempenho** e **gamers entusiastas**.  
+-  Possui **mais portas SATA, PCIe e RAM**, além de melhor **dissipação de calor**.  
+-  Necessita de **gabinete full tower** ou **mid tower compatível**.
+
+---
+
+# Resumo Comparativo
+
+| Tipo | Tamanho (cm) | Slots de Expansão | Indicação |
+|------|----------------|--------------------|-------------|
+| Mini-ITX | 17 × 17 | 1 | PCs compactos, escritório |
+| Micro-ATX | 24.4 × 24.4 | 2–4 | Uso geral, gamers intermediários |
+| ATX | 30.5 × 24.4 | 4+ | Alto desempenho, entusiastas |
+
+---
+
+**Dica:**  
+Antes de comprar, verifique se o **gabinete** e a **fonte de alimentação** são compatíveis com o tamanho da placa-mãe.
+
 ## Soquetes AMD
 
 - **AM4** → Ryzen 1000, 2000, 3000, 4000 e 5000  
