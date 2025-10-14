@@ -189,7 +189,7 @@ AMD → Ryzen 1000, 2000, 3000/4000, 5000, 7000/8000, 9000
 
 # PLACA-MÃE
 
-# Tamanho das Placas-Mãe
+## Tamanho das Placas-Mãe
 
 As **placas-mãe** (ou *motherboards*) vêm em diferentes tamanhos e formatos, conhecidos como **fatores de forma** (*form factors*).  
 O tamanho da placa influencia diretamente o **espaço disponível para componentes**, **número de conexões** e o **tipo de gabinete** compatível.
