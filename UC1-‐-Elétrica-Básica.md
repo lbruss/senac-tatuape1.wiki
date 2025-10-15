@@ -170,7 +170,7 @@ Este documento traz conceitos básicos sobre **tensão, corrente, resistência e
 
 ---
 
-# CABEAMENTO DE REDE
+# INFRAESTRUTURA DE CABEAMENTO DE REDE
 
 ## Velocidade de Internet
 
