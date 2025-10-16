@@ -1190,3 +1190,78 @@ O número de **slots de expansão** (as aberturas na parte de trás do gabinete)
 
 Um gabinete bem escolhido **melhora a refrigeração, facilita upgrades e aumenta a vida útil dos componentes**.  
 Priorize sempre **qualidade, espaço interno e ventilação** ao invés de apenas aparência.
+
+---
+
+# ARREFECIMENTO (FANS E COOLERS)
+
+O **sistema de arrefecimento** é responsável por manter o computador em uma temperatura segura, evitando o superaquecimento e garantindo **estabilidade, desempenho e durabilidade** dos componentes — especialmente do processador (**CPU**).
+
+---
+
+## Cooler Box
+
+Alguns processadores vêm com o **cooler box**, um modelo simples que acompanha o produto.  
+Apesar de funcional, **não é a melhor opção**, pois oferece **resfriamento limitado** e **maior nível de ruído**.  
+É indicado apenas para **usos leves** ou computadores de escritório.
+
+---
+
+## Air Cooler (Refrigeração a Ar)
+
+O **air cooler** utiliza **ventoinhas (fans)** e **dissipadores de alumínio ou cobre** para remover o calor do processador.  
+É o tipo mais comum e acessível.
+
+**Vantagens:**
+- Instalação simples.  
+- Boa durabilidade.  
+- Ótimo custo-benefício.  
+- Requer pouca manutenção.
+
+**Desvantagens:**
+- Pode gerar mais ruído.  
+- Ocupa espaço próximo à memória RAM.  
+- Eficiência limitada em CPUs muito potentes.
+
+**Dica:** quanto **mais tubos de dissipação (heat pipes)** o air cooler tiver, **melhor será sua eficiência térmica**.
+
+---
+
+## Water Cooler (Refrigeração a Líquido)
+
+O **water cooler** utiliza um **líquido refrigerante e uma bomba d’água** para transferir o calor do processador para um radiador, que é resfriado por ventoinhas.
+
+**Vantagens:**
+- **Maior eficiência térmica**, ideal para processadores de alto desempenho.  
+- **Mais silencioso**, especialmente em modelos de qualidade.  
+- Visual **limpo e moderno**.
+
+**Desvantagens:**
+- Preço mais alto.  
+- Instalação mais complexa.  
+- Ocupa mais espaço no gabinete.  
+- Pequeno risco de **vazamento** (em raros casos).
+
+**Dica:** quanto **maior o radiador**, **melhor será o desempenho térmico**.
+
+---
+
+## Dicas Gerais
+
+- Entre **air cooler** e **water cooler**, ambos são eficientes — a escolha depende da **preferência pessoal**, **orçamento** e **necessidade de desempenho**.  
+- Mantenha os **fans e coolers sempre limpos**, pois o acúmulo de poeira reduz a eficiência.  
+- Monitore regularmente a **temperatura da CPU** usando programas como **HWMonitor** ou **MSI Afterburner**.  
+- Certifique-se de que o gabinete tenha **bom fluxo de ar** para auxiliar na refrigeração geral.
+
+---
+
+# Conclusão
+
+Um bom sistema de arrefecimento garante:
+- Desempenho constante;  
+- Maior vida útil dos componentes;  
+- Menos ruído e superaquecimento.
+
+Escolha com base no **uso do PC**:  
+*Air Cooler* para custo-benefício e simplicidade.  
+*Water Cooler* para desempenho e silêncio máximo.
