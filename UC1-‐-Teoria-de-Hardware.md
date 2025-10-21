@@ -1356,7 +1356,7 @@ Após o conserto:
 
 ---
 
-## Resumo Final
+# Resumo Final
 
 | Etapa | Ação Principal | Observação |
 |:------|:----------------|:-----------|
