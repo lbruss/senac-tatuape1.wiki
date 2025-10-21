@@ -1370,3 +1370,7 @@ Após o conserto:
 
 **Dica Extra:**  
 Um técnico organizado inspira **confiança**, evita **problemas legais** e fideliza seus clientes.
+
+**Um diagrama do processo**:
+
+![SIM](https://github.com/user-attachments/assets/f863983a-9fd7-48ad-92b4-88230c47bcdd)
