@@ -1265,3 +1265,108 @@ Um bom sistema de arrefecimento garante:
 Escolha com base no **uso do PC**:  
 *Air Cooler* para custo-benefício e simplicidade.  
 *Water Cooler* para desempenho e silêncio máximo.
+
+---
+
+# PROCEDIMENTOS EM ASSISTÊNCIA TÉCNICA DE PC
+
+Trabalhar em uma **assistência técnica**, seja ela grande ou pequena, exige **organização, atenção aos detalhes e responsabilidade** com o equipamento do cliente. A seguir, veja o passo a passo completo — desde o recebimento do PC até a entrega final.
+
+---
+
+## Ordem de Serviço (OS)
+
+A **Ordem de Serviço (OS)** é o **documento principal** da assistência técnica.  
+Ela serve para **registrar todas as informações** sobre o computador, o problema relatado e as ações realizadas.
+
+## Funções da OS
+
+- Registrar o **estado do equipamento** no momento da entrega.  
+- Descrever os **defeitos relatados pelo cliente**.  
+- Especificar os **procedimentos realizados** e **peças trocadas**.  
+- Servir como **comprovante de serviço** e **proteção legal** para o técnico e o cliente.
+
+**Importância**
+
+- Evita mal-entendidos sobre **danos ou componentes**.  
+- Garante **transparência e confiança** no serviço prestado.  
+- Facilita o **controle e histórico de manutenção**.
+
+---
+
+## Antes de Começar o Serviço
+
+1. **Preencha a OS corretamente.**  
+   O cliente fica com uma **cópia**, e a **original** deve ser **colada no PC** para evitar confusões.  
+
+2. **Pergunte sobre backups.**  
+   Antes de mexer no computador, confirme com o cliente se ele deseja **fazer backup dos dados** — este serviço pode ser **cobrado à parte**.
+
+3. **Anote tudo!**  
+   Registre **qualquer detalhe ou dano físico** que o PC apresente ao ser entregue.  
+   Isso evita problemas futuros e demonstra profissionalismo.
+
+---
+
+## Check List (Diagnóstico)
+
+O **check list** é uma etapa essencial da OS.  
+Ele serve para **organizar o diagnóstico** do equipamento antes de iniciar o reparo.
+
+**Como montar o check list:**
+
+- Liste **todas as possíveis causas do defeito**.  
+- Comece pelos **erros mais simples** e avance para os mais complexos.  
+- Baseie-se em sua **experiência e conhecimento técnico**.
+
+Essa etapa ajuda a estruturar o processo de **Tentativa e Erro (TE)**, utilizado para descobrir a origem real do problema.
+
+---
+
+## Fila de Atendimento
+
+Após o registro da OS, o equipamento entra na **fila de manutenção**.  
+A ordem padrão é **“o primeiro que entra é o primeiro que sai”**.
+
+Quando chegar a vez do PC do cliente:
+1. Siga o check list.  
+2. Faça os testes necessários.  
+3. Utilize o método **Tentativa e Erro (TE)** para encontrar a falha.
+
+---
+
+## Orçamento e Reparo
+
+Assim que o problema for identificado:
+
+- Elabore o **orçamento** com **peças e mão de obra separados**.  
+- Informe o **valor total** e o **prazo estimado** (sempre com uma folga, como “x dias úteis após a chegada das peças”).  
+- **Aguarde a aprovação do cliente** antes de iniciar o reparo.
+
+Após o conserto:
+- Realize **testes completos** para garantir o funcionamento.  
+- **Feche a OS**, **emita a nota fiscal** e entregue o PC ao cliente.
+
+---
+
+## Dica Técnica
+
+- **BOOT**: é o processo de **inicialização do sistema operacional** (Windows, Linux etc.).  
+- Mantenha sempre **organização, comunicação clara e documentação detalhada** — isso é o que diferencia um **técnico profissional** de um **curioso**.
+
+---
+
+## Resumo Final
+
+| Etapa | Ação Principal | Observação |
+|:------|:----------------|:-----------|
+| Recebimento | Criar OS e registrar tudo | Inclui estado físico e pedido de backup |
+|  Diagnóstico | Fazer check list e testes | Usar método de Tentativa e Erro |
+|  Orçamento | Informar custo e prazo | Esperar aprovação do cliente |
+|  Conserto | Executar reparo e testar | Garantir estabilidade e desempenho |
+|  Entrega | Fechar OS e emitir NF | Cliente assina o recebimento |
+
+---
+
+**Dica Extra:**  
+Um técnico organizado inspira **confiança**, evita **problemas legais** e fideliza seus clientes.
