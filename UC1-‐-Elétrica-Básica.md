@@ -343,14 +343,14 @@ No **cabo crossover**, os fios de **TX e RX** são invertidos entre as pontas, p
 
 ---
 
-# 🔄 Cabo Rollover (Console)
+# Cabo Rollover
 
 O **cabo Rollover** é um tipo especial de cabo de rede usado, principalmente, para **conexões de console** em roteadores, switches e outros equipamentos de rede.  
 Ele é diferente do cabo padrão, pois suas conexões são **invertidas (em espelho)**.
 
 ---
 
-## 🧩 Estrutura do Cabo
+## Estrutura do Cabo
 
 - **Norma:** Utiliza a **mesma norma 568B** em ambos os lados.  
 - **Diferença:** Em um dos conectores, os fios seguem a **ordem espelhada** da norma 568B.
@@ -359,7 +359,7 @@ Ou seja, os pinos são invertidos de ponta a ponta — o **pino 1** de um lado s
 
 ---
 
-## 🔌 Conectores
+## Conectores
 
 O cabo pode utilizar:
 
@@ -371,7 +371,7 @@ O cabo pode utilizar:
 
 ---
 
-## ⚙️ Dica Técnica
+## Dica Técnica
 
 - O **Rollover** é **diferente do Crossover**:  
   - *Rollover* → fios completamente invertidos (espelhados).  
@@ -380,7 +380,7 @@ O cabo pode utilizar:
 
 ---
 
-✅ **Resumo**
+# Resumo
 
 | Tipo de Cabo | Norma | Conexão | Uso Comum |
 |:--------------|:--------|:------------|:-------------|
