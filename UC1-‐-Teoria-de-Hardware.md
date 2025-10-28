@@ -1374,3 +1374,71 @@ Um técnico organizado inspira **confiança**, evita **problemas legais** e fide
 **Um diagrama do processo**:
 
 ![SIM](https://github.com/user-attachments/assets/f863983a-9fd7-48ad-92b4-88230c47bcdd)
+
+---
+
+# SISTEMA OPERACIONAL
+
+## Sistema Operacional (SO)
+
+O **sistema operacional** é o software principal que gerencia todo o funcionamento do computador, permitindo que o hardware e os programas trabalhem em conjunto.
+
+---
+
+## Instalação do Windows
+
+Ao instalar o **Windows** no PC do cliente, **não utilize o arquivo ISO diretamente**.  
+O método mais indicado é o **"Criar Mídia"** (Media Creation Tool), fornecido pela própria Microsoft.
+
+## Passos básicos:
+
+1. Baixe o **Criador de Mídia do Windows** no site oficial da Microsoft.  
+2. Insira um **pendrive com espaço suficiente** (mínimo 8 GB).  
+3. Utilize o criador de mídia para gravar o instalador no pendrive.  
+4. Configure a BIOS/UEFI para dar **boot pelo pendrive** e instale o sistema.
+
+---
+
+## Tipos de Arquitetura
+
+- **32 Bits:**  
+  Indicado para **computadores antigos** com pouca memória (até 4 GB de RAM).
+
+- **64 Bits:**  
+  Recomendado para **PCs modernos**, pois reconhece mais memória RAM e oferece melhor desempenho.
+
+---
+
+## Sistemas Operacionais Populares
+
+- **Windows:** O mais usado, ideal para jogos, aplicativos e uso geral.  
+- **Linux:** Gratuito, leve e indicado para servidores, programadores e usuários avançados.
+
+---
+
+## Drivers
+
+Os **drivers** são programas que permitem ao sistema operacional **reconhecer e se comunicar** corretamente com o hardware, como:
+
+- Placa de vídeo  
+- Processador  
+- Teclado e mouse  
+- Placa de rede  
+- Impressora  
+
+## Como verificar os drivers
+
+1. Acesse o **Gerenciador de Dispositivos** (clique com o botão direito no menu Iniciar → “Gerenciador de Dispositivos”).  
+2. Se houver **ícones de exclamação amarela (!)**, significa que o driver **não está instalado** ou **está incompleto**.  
+3. Baixe e instale o driver correto no **site oficial do fabricante**.
+
+---
+
+# Resumo
+
+| Categoria | Função | Observação |
+|:-----------|:---------|:-------------|
+| Sistema Operacional | Controla o computador | Windows e Linux são os mais comuns |
+| Drivers | Fazem o hardware funcionar corretamente | Verifique sempre no Gerenciador de Dispositivos |
+| 32 Bits | PCs antigos | Suporte limitado de RAM |
+| 64 Bits | PCs modernos | Melhor desempenho |
