@@ -1479,7 +1479,7 @@ O Linux não é um único sistema, mas sim uma **família de distribuições (di
 
 ---
 
-## Resumo
+# Resumo
 
 | Tema | Descrição |
 |:------|:------------|
