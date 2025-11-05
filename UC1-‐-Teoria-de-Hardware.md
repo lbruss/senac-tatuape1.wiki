@@ -1442,3 +1442,48 @@ Os **drivers** são programas que permitem ao sistema operacional **reconhecer e
 | Drivers | Fazem o hardware funcionar corretamente | Verifique sempre no Gerenciador de Dispositivos |
 | 32 Bits | PCs antigos | Suporte limitado de RAM |
 | 64 Bits | PCs modernos | Melhor desempenho |
+
+---
+
+# LINUX
+
+## Mundo Open Source
+
+O **Linux** faz parte do **mundo open source**, ou seja, é um sistema operacional de **código aberto**.  
+Isso significa que qualquer pessoa pode **estudar, modificar e distribuir** o sistema livremente.
+
+A maioria das grandes empresas e tecnologias modernas utiliza o Linux em seus sistemas e servidores.  
+Ele é reconhecido pela **estabilidade, segurança e desempenho**.
+
+***Exemplos de onde o Linux é usado:***
+
+- **Facebook** – servidores baseados em Linux.  
+- **Android** – sistema operacional móvel baseado em Linux.  
+- **CPTM (Companhia Paulista de Trens Metropolitanos)** – sistemas embarcados e de controle.  
+- **Empresas e corporações** – infraestrutura de TI e servidores.  
+- **GPS e dispositivos inteligentes** – utilizam sistemas Linux personalizados.  
+- **GitHub** – roda em servidores Linux.
+
+---
+
+## Distribuições Linux
+
+O Linux não é um único sistema, mas sim uma **família de distribuições (distros)**, adaptadas para diferentes perfis de usuários.
+
+***Exemplo: Linux Mint 22.2***
+
+- Visual semelhante ao **Windows 7** — ideal para quem está migrando do Windows.  
+- Fácil de usar, leve e estável.  
+- Possui interface amigável e suporte a diversos programas populares.  
+- Ótima opção para **usuários iniciantes** no Linux.
+
+---
+
+## Resumo
+
+| Tema | Descrição |
+|:------|:------------|
+| Filosofia | Código aberto e colaborativo |
+| Vantagens | Seguro, estável e gratuito |
+| Usos | Servidores, dispositivos, empresas e sistemas embarcados |
+| Distro recomendada | Linux Mint 22.2 – ideal para iniciantes |
