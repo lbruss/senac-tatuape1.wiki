@@ -1445,7 +1445,7 @@ Os **drivers** são programas que permitem ao sistema operacional **reconhecer e
 
 ---
 
-# LINUX
+## Linux
 
 ## Mundo Open Source
 
