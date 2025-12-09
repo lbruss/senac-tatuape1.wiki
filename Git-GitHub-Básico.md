@@ -1,8 +1,8 @@
-# **Resumo das Aulas – Técnico em Informática (SENAC)**
+# **Resumo das Aulas – Técnico em Informática (SENAC) Aula 01 até 05**
 
 ---
 
-# **Aula 01 – 25/08/2025**
+**Aula 01 – 25/08/2025**
 
 **1. Informações Gerais do Curso**
 - **Carga horária total:** 1200 horas (aprox. 2 anos).
@@ -49,7 +49,7 @@
 
 ---
 
-# **Aula 02 – 27/08/2025**
+**Aula 02 – 27/08/2025**
 
 **1. Apresentação da Turma**
 - Nome
@@ -69,7 +69,7 @@
 
 ---
 
-# **Aula 03 – 29/08/2025**
+**Aula 03 – 29/08/2025**
 
 **1. Finalização de Cadastro**
 - Conclusão de e-mail institucional e username do GitHub.
@@ -90,7 +90,7 @@
 
 ---
 
-# **Aula 04 – 01/09/2025**
+**Aula 04 – 01/09/2025**
 **1. Finalização de Cadastros – OK**
 - E-mail e username concluídos.
 
@@ -120,7 +120,7 @@ Link: https://br.linkedin.com/
 
 ---
 
-# **Aula 05 – 03/09/2025**
+**Aula 05 – 03/09/2025**
 
 **1. Criar Conta no LinkedIn (Opcional)**
 Link: https://br.linkedin.com/
