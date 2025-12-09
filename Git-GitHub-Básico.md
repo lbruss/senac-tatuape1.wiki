@@ -1,163 +1,139 @@
-# Aula 01
-
-Objetivo da aula de hoje: 25/08/2025
-
-01_ Técnico em Informática Tarde
-a) 1200hs +- 2 anos de curso;
-b) 100% Presencial
-c) Seg, Ter, Qua, Qui e Sex: 
-d) 13:30hs até 17:30hs - 4hs
-e) 25% Faltas - 300hs - 75 dias
-f) UC - Unidade Curricular: 16
-	Exemplo: UC-1: 84hs 21hs - 5 dias
-g) Intervalo: 15hs - 15/20m - 17:30hs
-h) Refeitório / Lanchonete
-
-UC-1: Básico de Hardware
-	  Básico de Elétrica
-	  Básico de Eletrônica (Arduino)
-	  
-	  Robson Vaamonde: Básico Elétrica / Básico Eletrônica
-	  (Seg, Qua e Sex) até 05/09
-	  
-	  Leandro Ramos: Básico Hardware
-	  (Ter e Quin)
-	  
-	  José de Assis: Básico Elétrica e Eletrônica (Arduino)
-	  (Seg, Qua e Sex) 08/09 - 08/10
-
-i) Turma Dividida: A=15 - B=14: - Lab18
-j) Estágio: UC-1 até UC-4
-	UC-4	PI - Projeto Integrador
-	UC-8	PI - Projeto Integrador
-	UC-16 	PI - Projeto Integrador
-
-K) Nome da Turma: TEI-04-2025
-
-02_ Cronograma do mês de Agosto/2025
-
-03_ Cadastro nos Sites (Ferramentas)
-a) Site do SENAC São Paulo - OK
-	Site: https://www.sp.senac.br/
-	Usuário / senha: 
-
-b) Site do Github - FAZER EM CASA
-	Site: https://github.com/
-	Username: CUIDADO!!!!!!!
-
-c) Github Vaamonde (Vava)
-	Site: github.com/vaamonde
-
-d) Site Tinkercad (Autodesk)
-	Site: https://www.tinkercad.com/
-	Criar uma conta pessoal
-
-e) Site Netacad (Cisco)
-	Site: https://www.netacad.com/
-	Criar uma conta pessoal
-
-f) IA (AI):
-	#01_ https://chatgpt.com/
-	Quem é Robson Vaamonde
-	(dica sempre se logar)
-	
-	#02_ https://gemini.google.com/
-	Quem é Robson Vaamonde
-	(dica sempre se logar)
-
-	#03_ https://copilot.microsoft.com/
-	Quem é Robson Vaamonde
-	(dica sempre se logar @senacsp.edu.br)
+# **Resumo das Aulas – Técnico em Informática (SENAC)**
 
 ---
 
-# Aula 02
+# **Aula 01 – 25/08/2025**
 
-Objetivo da aula de hoje: 27/08/2025
+## **1. Informações Gerais do Curso**
+- **Carga horária total:** 1200 horas (aprox. 2 anos).
+- **Modalidade:** 100% presencial.
+- **Dias:** Segunda a sexta.
+- **Horário:** 13h30 às 17h30 (4 horas por dia).
+- **Limite de faltas:** 25% → 300 horas → aprox. 75 dias.
+- **Unidades Curriculares (UCs):** 16 ao total.  
+  Exemplo: UC-1 = 84 horas divididas em 21 encontros (5 semanas).
 
-18/09 - Quinta - Festa!!!!!!!!!!!
-01_ Apresentação da Turma
-a) Nome
-b) Idade
-c) Cursando/Terminou: Ensino Médio
-c) Trabalha: (sim ou não)
-d) Tem conhecimento em TI:
-e) Qual a expectativa do curso Técnico em Informática?
+### **Intervalos**
+- Intervalo diário às **15h**, com duração aproximada de **15 a 20 minutos**.
+- Estrutura de apoio: **Refeitório / Lanchonete**.
 
-02_ Apresentação da Secretaria Educacional
+## **2. Conteúdos Iniciais**
+### **UC-1 – Introdução a Hardware, Elétrica e Eletrônica**
+- **Básico de Hardware**
+- **Básico de Elétrica**
+- **Básico de Eletrônica (Arduino)**
 
-03_ Utilização básica do Github
+### **Professores**
+- **Robson Vaamonde:** Elétrica e Eletrônica  
+  (Seg, Qua e Sex) até **05/09**
+- **Leandro Ramos:** Hardware  
+  (Ter e Qui)
+- **José de Assis:** Elétrica e Eletrônica (Arduino)  
+  (Seg, Qua e Sex) de **08/09 a 08/10**
 
----
+## **3. Organização da Turma**
+- Divisão:  
+  - **Turma A:** 15 alunos  
+  - **Turma B:** 14 alunos  
+- Laboratório utilizado: **Lab18**.
 
-# Aula 03
+## **4. Estágio**
+- Início após UC-1 até UC-4.
+- Projetos Integradores:
+  - **UC-4 – PI**
+  - **UC-8 – PI**
+  - **UC-16 – PI**
 
-Objetivo da aula de hoje: 29/08/2025
-
-01_ Finalização do Cadastro de Email e Username
-	A) QUEM JÁ FEZ O CADASTRO PODE FICAR AVONTADE PARA PARTICIPAR DO CASA ABERTA SENAC 2025
-
-02_ Acesso e Utilização Básica do Github
-	a) Criação e Personalização do Primeiro Repositório
-	b) Criação do Repositório Pessoal
-
-03_ Acesso e Utilização Básica do ChatGPT
-	a) Utilizar a IA (AI) ao seu favor para criar texto, documentação e personalização nos repositórios do Github
-
-04_ Acesso e Utilização Básica do Tinkercad
-	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
-
-05_ Envio de toda a documentação para a o Github
-	a) Enviar as documentações da aula para o respositório do curso
-
----
-
-# Aula 04
-
-Objetivo da aula de hoje: 01/09/2025 - CONTINUAÇÃO CASA ABERTA
-
-01_ Finalização do Cadastro de Email e Username - OK
-	A) QUEM JÁ FEZ O CADASTRO PODE FICAR AVONTADE PARA PARTICIPAR DO CASA ABERTA SENAC 2025
-
-02_ Cronograma do mês de Setembro 2025 - OK
-
-03_ Criar uma conta no LinkedIn https://br.linkedin.com/
-
-04_ Acesso e Utilização Básica do Github
-	a) Criação e Personalização do Primeiro Repositório
-	b) Criação do Repositório Pessoal
-
-Vídeo01: 💻 BÁSICO do BÁSICO de Git e Github utilizando o Linux Mint 20.3 Una x64 🐧🐧
-https://www.youtube.com/watch?v=JDCYyjbrJu0&t
-
-Vídeo02: 🤩 Configuração e Integração do Git e Github com o VSCode no GNU/Linux (Linux Mint 22) e Windows 10 
-https://www.youtube.com/watch?v=VBxmsmPK60s
-
-05_ Acesso e Utilização Básica do ChatGPT
-	a) Utilizar a IA (AI) ao seu favor para criar texto, documentação e personalização nos repositórios do Github
-
-06_ Acesso e Utilização Básica do Tinkercad
-	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
-
-07_ Envio de toda a documentação para a o Github
-	a) Enviar as documentações da aula para o respositório do curso
+## **5. Identidade da Turma**
+- **Nome da Turma:** TEI-04-2025
 
 ---
 
-# Aula 05
+# **Aula 02 – 27/08/2025**
 
-Objetivo da aula de hoje: 03/09/2025
+## **1. Apresentação da Turma**
+- Nome
+- Idade
+- Situação no Ensino Médio
+- Trabalha? (Sim/Não)
+- Nível de conhecimento em TI
+- Expectativas sobre o curso
 
-01_ Criar uma conta no LinkedIn (Não é OBRIGATÓRIO)
+## **2. Secretaria Educacional**
+- Orientações gerais, processos acadêmicos e comunicados.
+
+## **3. Github – Uso Inicial**
+- Criação de conta
+- Entendimento dos recursos básicos
+- Primeiros passos no controle de versões
+
+---
+
+# **Aula 03 – 29/08/2025**
+
+## **1. Finalização de Cadastro**
+- Conclusão de e-mail institucional e username do GitHub.
+
+## **2. Github – Uso Prático**
+- Criar e personalizar o primeiro repositório.
+- Criar repositório pessoal para estudos.
+
+## **3. ChatGPT – Utilização Básica**
+- Criar textos, documentações e materiais para o GitHub usando IA.
+
+## **4. Tinkercad – Introdução**
+- Exploração inicial da plataforma.
+- Criação de circuitos elétricos e eletrônicos simples.
+
+## **5. Envio de Documentos**
+- Enviar tudo para o repositório da turma no GitHub.
+
+---
+
+# **Aula 04 – 01/09/2025 (Casa Aberta SENAC)**
+
+## **1. Finalização de Cadastros – OK**
+- E-mail e username concluídos.
+
+## **2. Cronograma – Setembro/2025**
+- Entregue e revisado.
+
+## **3. Criar Conta no LinkedIn**
 Link: https://br.linkedin.com/
 
-03_ Acessar o Github (Criar o Repositório ESPECIAL)
-	a) DESAFIO: Utilizar a IA (AI) para personalizar o seu repositório
-	
-04_ Acessar o Tinkercad (Conhecer a criar Circuitos Básicos)
-	a) Acessar a plataformar e conhecer os recursos de criação de Circuitos Elétricos e Eletrônicos
+## **4. Github – Avançando**
+- Criação e personalização de repositórios.
+  
+### **Vídeos de Apoio**
+- **Vídeo 1:** Básico de Git e GitHub no Linux Mint  
+  https://www.youtube.com/watch?v=JDCYyjbrJu0&t  
+- **Vídeo 2:** Integração Git + GitHub + VSCode  
+  https://www.youtube.com/watch?v=VBxmsmPK60s
 
-06_ Envio da documentação para a o Github
-	a) Enviar as documentações da aula para o respositório do curso, no diretório da aula criado anteriormente.
+## **5. ChatGPT – Aplicações Práticas**
+- Usar IA para melhorar documentação de projetos.
+
+## **6. Tinkercad – Exploração**
+- Introdução à criação de circuitos.
+
+## **7. Envio de Documentação**
+- Atualizar tudo no repositório do curso.
+
+---
+
+# **Aula 05 – 03/09/2025**
+
+## **1. Criar Conta no LinkedIn (Opcional)**
+Link: https://br.linkedin.com/
+
+## **2. Github – Repositório Especial**
+- Criar repositório especial para atividades.
+- **Desafio:** usar IA para personalizar o repositório.
+
+## **3. Tinkercad – Circuitos Básicos**
+- Acessar plataforma e conhecer ferramentas.
+
+## **4. Envio de Documentação**
+- Enviar todos os arquivos da aula para o diretório correspondente no GitHub.
 
 ---
