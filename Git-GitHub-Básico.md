@@ -85,7 +85,7 @@
 - Exploração inicial da plataforma.
 - Criação de circuitos elétricos e eletrônicos simples.
 
-## **5. Envio de Documentos**
+**5. Envio de Documentos**
 - Enviar tudo para o repositório da turma no GitHub.
 
 ---
