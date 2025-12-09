@@ -90,8 +90,7 @@
 
 ---
 
-# **Aula 04 – 01/09/2025 (Casa Aberta SENAC)**
-
+# **Aula 04 – 01/09/2025**
 **1. Finalização de Cadastros – OK**
 - E-mail e username concluídos.
 
