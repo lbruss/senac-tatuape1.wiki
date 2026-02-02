@@ -4,7 +4,7 @@ A **internet funciona como uma grande cidade**, onde cada computador é uma casa
 
 ---
 
-## Protocolos de Comunicação
+# Protocolos de Comunicação
 
 **ICMP (PING)**
 - **Função:** Testar a conectividade entre máquinas.
@@ -97,7 +97,7 @@ A **internet funciona como uma grande cidade**, onde cada computador é uma casa
 
 ---
 
-## Endereçamento IP (Fixo, dinâmico e conflitos)
+# Endereçamento IP (Fixo, dinâmico e conflitos)
 
 **IP Fixo (Estático)**
 - Configurado manualmente.
@@ -153,7 +153,7 @@ O modelo OSI divide a comunicação de rede em **camadas**, como uma linha de pr
 
 ---
 
-## Dica Prática de Diagnóstico
+**Dica Prática de Diagnóstico**
 
 > **Sempre faça um PING primeiro.**
 
