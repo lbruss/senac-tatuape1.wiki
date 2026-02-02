@@ -4,7 +4,7 @@ A **internet funciona como uma grande cidade**, onde cada computador é uma casa
 
 ---
 
-### Protocolos de Comunicação
+## Protocolos de Comunicação
 
 **ICMP (PING)**
 - **Função:** Testar a conectividade entre máquinas.
