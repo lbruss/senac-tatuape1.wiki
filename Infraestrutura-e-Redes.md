@@ -4,23 +4,23 @@ A **internet funciona como uma grande cidade**, onde cada computador é uma casa
 
 ---
 
-## Protocolos de Comunicação
+### Protocolos de Comunicação
 
-### **ICMP (PING)**
+**ICMP (PING)**
 - **Função:** Testar a conectividade entre máquinas.
 - **Analogia:** É como bater na porta de uma casa para ver se alguém responde.
 - **Uso prático:** Verificar se um computador ou servidor está acessível na rede.
 
 ---
 
-### **HTTP (HyperText Transfer Protocol)**
+**HTTP (HyperText Transfer Protocol)**
 - **Função:** Transferir páginas da web.
 - **Característica:** Não é seguro (dados vão em texto aberto).
 - **Analogia:** Uma carta sem envelope — qualquer um no caminho pode ler.
 
 ---
 
-### **HTTPS (HyperText Transfer Protocol Secure)**
+**HTTPS (HyperText Transfer Protocol Secure)**
 - **Função:** Transferir páginas da web de forma segura.
 - **Característica:** Usa criptografia.
 - **Analogia:** Uma carta dentro de um envelope trancado com cadeado.
@@ -28,99 +28,99 @@ A **internet funciona como uma grande cidade**, onde cada computador é uma casa
 
 ---
 
-### **TCP (Transmission Control Protocol)**
+**TCP (Transmission Control Protocol)**
 - **Função:** Garantir que os dados cheguem completos e na ordem correta.
 - **Analogia:** Uma entrega com recibo — se algo faltar, ele pede novamente.
 - **Uso comum:** Sites, e-mails e downloads.
 
 ---
 
-### **UDP (User Datagram Protocol)**
+**UDP (User Datagram Protocol)**
 - **Função:** Enviar dados rapidamente, sem garantir entrega.
 - **Analogia:** Uma conversa ao vivo — se perder uma palavra, a conversa continua.
 - **Uso comum:** Jogos online, chamadas de voz e vídeo, transmissões ao vivo.
 
 ---
 
-### **SMTP (Simple Mail Transfer Protocol)**
+**SMTP (Simple Mail Transfer Protocol)**
 - **Função:** Enviar e-mails.
 - **Analogia:** O carteiro que leva a carta até o correio.
 
 ---
 
-### **IMAP (Internet Message Access Protocol)**
+**IMAP (Internet Message Access Protocol)**
 - **Função:** Receber e sincronizar e-mails.
 - **Analogia:** Acesso à sua caixa de correio em tempo real, de qualquer lugar.
 - **Vantagem:** O e-mail fica salvo no servidor.
 
 ---
 
-### **POP3 (Post Office Protocol 3)**
+**POP3 (Post Office Protocol 3)**
 - **Função:** Receber e-mails.
 - **Analogia:** Retirar as cartas do correio e levar para casa.
 - **Diferença:** Normalmente remove o e-mail do servidor após o download.
 
 ---
 
-### **DHCP (Dynamic Host Configuration Protocol)**
+**DHCP (Dynamic Host Configuration Protocol)**
 - **Função:** Distribuir IP automaticamente.
 - **Analogia:** Um atendente que entrega senhas automaticamente para quem entra.
 - **Vantagem:** Evita erros de configuração manual.
 
 ---
 
-### **DNS (Domain Name System)**
+**DNS (Domain Name System)**
 - **Função:** Converter nomes de sites em endereços IP (e vice-versa).
 - **Analogia:** Uma agenda telefônica da internet.
 - **Exemplo:** `google.com → 142.250.x.x`
 
 ---
 
-### **TFTP (Trivial File Transfer Protocol)**
+**TFTP (Trivial File Transfer Protocol)**
 - **Função:** Transferência simples de arquivos.
 - **Analogia:** Passar um arquivo rápido, sem confirmação.
 - **Uso comum:** Equipamentos de rede e boot remoto.
 
 ---
 
-### **NTP (Network Time Protocol)**
+**NTP (Network Time Protocol)**
 - **Função:** Sincronizar o horário dos computadores.
 - **Analogia:** Um relógio oficial que todos usam como referência.
 - **Importância:** Logs, segurança e sistemas dependem do horário correto.
 
 ---
 
-### **SSH (Secure Shell)**
+**SSH (Secure Shell)**
 - **Função:** Acesso remoto seguro a outro computador.
 - **Analogia:** Entrar em uma casa com chave e alarme.
 - **Uso comum:** Administração de servidores.
 
 ---
 
-## Endereçamento IP
+## Endereçamento IP (Fixo, dinâmico e conflitos)
 
-### **IP Fixo (Estático)**
+**IP Fixo (Estático)**
 - Configurado manualmente.
 - Não muda.
 - **Analogia:** Endereço fixo de uma casa.
 
 ---
 
-### **IP Dinâmico**
+**IP Dinâmico**
 - Configurado automaticamente pelo DHCP.
 - Pode mudar.
 - **Analogia:** Um quarto de hotel — o número pode mudar a cada estadia.
 
 ---
 
-### **Conflito de IP**
+**Conflito de IP**
 - Ocorre quando dois dispositivos usam o mesmo IP.
 - **Resultado:** Falha de comunicação na rede.
 - **Analogia:** Duas casas com o mesmo endereço — a encomenda se perde.
 
 ---
 
-## Portas e Protocolos
+# Portas e Protocolos
 
 | Protocolo           | Porta | Tipo |
 |--------------------|-------|------|
@@ -137,7 +137,7 @@ A **internet funciona como uma grande cidade**, onde cada computador é uma casa
 
 ---
 
-## Modelo OSI (7 Camadas)
+# Modelo OSI (7 Camadas)
 
 O modelo OSI divide a comunicação de rede em **camadas**, como uma linha de produção:
 
@@ -164,6 +164,6 @@ O modelo OSI divide a comunicação de rede em **camadas**, como uma linha de pr
 
 ---
 
-## Conclusão
+Conclusão
 
 Os protocolos são as **regras que mantêm a internet organizada**, garantindo que dados cheguem rápido, seguros e ao destino certo. Entender isso facilita muito a identificação de problemas e o uso correto das redes.
