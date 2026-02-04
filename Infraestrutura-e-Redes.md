@@ -388,7 +388,7 @@ Router>
 Router>enable
 Router#configure terminal
 Enter configuration commands, one per lin. End with CNTL/Z
-Router(config) #username cliente privilegie 15 secret 123456
+Router(config) #username cliente privilege 15 secret 123456
 Router(config) #line console 0
 Router(config-line) #login local
 Router(config-line) #exit
