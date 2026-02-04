@@ -379,7 +379,7 @@ Esse conjunto de comandos:
 
 
 
-# Exemplo: 
+# Exemplo
 ```
 Would you like to enter the initial configuration dialog? [yes/no]: no
 Press RETURN to get started!
