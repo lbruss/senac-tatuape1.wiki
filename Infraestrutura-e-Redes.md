@@ -425,3 +425,171 @@ ROperadora(dhcp-config) #default-router 192.168.0.2
 ROperadora(dhcp-config) #dns-server 8.8.8.8
 ROperadora(dhcp-config) #
 ```
+
+---
+
+# IPv4 e Comunicação em Rede Local
+
+## IPv4 — Conceito Básico
+
+O **IPv4 (Internet Protocol versão 4)** é o protocolo responsável por identificar dispositivos em uma rede por meio de endereços numéricos.
+
+- Suporta **aproximadamente 4,3 bilhões de endereços IP**.
+- Ainda é **muito utilizado**, especialmente em **redes locais (LAN)**.
+- Amplamente compatível com sistemas como **Windows 10 e Windows 11**.
+
+**Analogia:**  
+O IPv4 funciona como o **número de uma casa**. Sem ele, não é possível entregar cartas (dados) corretamente.
+
+---
+
+## Rede Local com Cabo Cross Over
+
+Uma rede simples pode ser criada ligando **dois computadores diretamente** usando um **cabo cross over**.
+
+- Esse tipo de cabo cruza os sinais de envio e recebimento.
+- Ideal para conexão direta sem roteador ou switch.
+
+**Analogia:**  
+É como ligar dois telefones diretamente por um fio, sem precisar de uma central.
+
+---
+
+## Configurando IPv4 Manualmente no Windows
+
+### Acessar as Configurações de Rede
+- Na **barra de tarefas**, clique em **“Exibir conexões de rede”**.
+- Localize **Ethernet**.
+- Clique com o **botão direito** → **Propriedades**.
+
+---
+
+### Configurar o IPv4
+- Selecione **Protocolo IP versão 4 (IPv4)**.
+- Clique em **Propriedades**.
+- Marque **“Usar o seguinte endereço IP”**.
+
+Preencha da seguinte forma:
+- **Endereço IP:** `192.168.0.X`  
+  (onde **X** pode ser qualquer número entre **1 e 254**, desde que não se repita)
+- **Máscara de sub-rede:** clique no campo → será preenchida automaticamente (`255.255.255.0`)
+- **Gateway:** pode ficar em branco (não há roteador)
+
+Clique em **OK**.
+
+**Analogia:**  
+Você está dizendo manualmente qual será o número da sua casa na rua.
+
+---
+
+### Desativar o IPv6 (opcional para este cenário)
+- Na mesma lista, localize **Protocolo IP versão 6 (IPv6)**.
+- **Desmarque** a opção.
+- Clique em **Fechar**.
+
+> Isso evita conflitos em redes simples e facilita os testes.
+
+---
+
+## Conectando os Computadores
+- Conecte o **cabo cross over** entre os dois computadores.
+- Cada computador deve ter um **IP diferente**, mas na **mesma rede**  
+  Exemplo:
+  - PC 1 → `192.168.0.10`
+  - PC 2 → `192.168.0.20`
+
+---
+
+## Verificando o IP no Prompt de Comando
+- Abra o **Prompt de Comando (CMD)**.
+- Digite:
+```
+ipconfig
+```
+
+- Verifique se o IP configurado aparece corretamente.
+
+---
+
+### Liberando o Ping no Firewall do Windows
+
+1. Para permitir testes de conectividade:
+
+2. Na barra de busca, digite Windows Defender Firewall.
+
+3. Abra e clique em Configurações avançadas.
+
+4. Vá em Regras de Entrada.
+
+Procure por:
+**“Compartilhamento de Arquivos e Impressoras (Solicitação de Eco – ICMPv4-In)”**
+
+5. Clique com o botão direito → Habilitar regra.
+
+**Analogia:**
+É como liberar a campainha da casa para que outras pessoas possam chamar.
+
+---
+
+### Testando a Comunicação (Ping)
+
+No **Prompt de Comando**, digite:
+```
+ping 192.168.0.X
+```
+(use o IP do outro computador)
+
+- Se houver resposta, a rede está funcionando.
+- Faça o teste **nos dois computadores**.
+
+---
+
+### Comandos Básicos de Rede no Windows
+
+- `ipconfig`
+
+Exibe as informações básicas de rede (IP, máscara, gateway).
+
+- `ipconfig /all`
+
+Mostra informações completas:
+
+**Endereço MAC**
+
+**DHCP**
+
+**DNS**
+
+**Estado da placa de rede**
+
+---
+
+- `ipconfig /release`
+
+Libera o endereço IP atual (remove o IP).
+
+**Analogia:**
+
+Devolver o número da casa para o atendente.
+
+- `ipconfig /renew`
+
+Solicita um novo endereço IP ao DHCP.
+
+**Analogia:**
+
+Pedir um novo número de casa automaticamente.
+
+- `ping <endereço IP>`
+
+Testa a comunicação entre dispositivos.
+
+**Analogia:**
+
+Perguntar “você está aí?” e aguardar resposta.
+
+---
+
+**Conclusão**
+
+Com o IPv4 configurado corretamente, o cabo adequado e o firewall ajustado, é possível criar uma rede local simples, funcional e confiável, ideal para estudos, testes e aprendizado de redes.
