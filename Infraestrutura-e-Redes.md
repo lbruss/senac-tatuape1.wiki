@@ -457,14 +457,14 @@ Uma rede simples pode ser criada ligando **dois computadores diretamente** usand
 
 ## Configurando IPv4 Manualmente no Windows
 
-### Acessar as Configurações de Rede
+Acessar as Configurações de Rede
 - Na **barra de tarefas**, clique em **“Exibir conexões de rede”**.
 - Localize **Ethernet**.
 - Clique com o **botão direito** → **Propriedades**.
 
 ---
 
-### Configurar o IPv4
+Configurar o IPv4
 - Selecione **Protocolo IP versão 4 (IPv4)**.
 - Clique em **Propriedades**.
 - Marque **“Usar o seguinte endereço IP”**.
@@ -482,7 +482,7 @@ Você está dizendo manualmente qual será o número da sua casa na rua.
 
 ---
 
-### Desativar o IPv6 (opcional para este cenário)
+Desativar o IPv6 (opcional para este cenário)
 - Na mesma lista, localize **Protocolo IP versão 6 (IPv6)**.
 - **Desmarque** a opção.
 - Clique em **Fechar**.
@@ -544,7 +544,7 @@ ping 192.168.0.X
 
 ---
 
-### Comandos Básicos de Rede no Windows
+# Comandos Básicos de Rede no Windows
 
 - `ipconfig`
 
