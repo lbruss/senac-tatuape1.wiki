@@ -430,7 +430,7 @@ ROperadora(dhcp-config) #
 
 # IPv4 e Comunicação em Rede Local
 
-## IPv4 — Conceito Básico
+IPv4 — Conceito Básico
 
 O **IPv4 (Internet Protocol versão 4)** é o protocolo responsável por identificar dispositivos em uma rede por meio de endereços numéricos.
 
@@ -511,7 +511,7 @@ ipconfig
 
 ---
 
-### Liberando o Ping no Firewall do Windows
+## Liberando o Ping no Firewall do Windows
 
 1. Para permitir testes de conectividade:
 
@@ -531,7 +531,7 @@ Procure por:
 
 ---
 
-### Testando a Comunicação (Ping)
+## Testando a Comunicação (Ping)
 
 No **Prompt de Comando**, digite:
 ```
