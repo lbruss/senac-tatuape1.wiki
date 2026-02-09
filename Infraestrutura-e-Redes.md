@@ -593,3 +593,187 @@ Perguntar “você está aí?” e aguardar resposta.
 **Conclusão**
 
 Com o IPv4 configurado corretamente, o cabo adequado e o firewall ajustado, é possível criar uma rede local simples, funcional e confiável, ideal para estudos, testes e aprendizado de redes.
+
+---
+
+# Switch, IP Privado e DHCP
+
+## Switch (Comutador de Rede)
+
+O **switch** é o equipamento responsável por **interligar vários dispositivos em uma rede local**, permitindo que eles se comuniquem entre si.
+
+- Normalmente possui **portas em múltiplos de 4** (4, 8, 16, 24, etc.).
+- Em muitos **roteadores domésticos**, o switch já vem **embutido**.
+- Essas portas LAN costumam ser **identificadas pela cor amarela**.
+
+**Analogia:**  
+O switch funciona como uma **extensão de tomadas**, permitindo ligar vários aparelhos no mesmo ponto de energia — só que, nesse caso, é para dados.
+
+---
+
+## Cabo de Rede (Padrões 568A e 568B)
+
+Para conectar um **PC ao switch**, utiliza-se um **cabo de rede direto**.
+
+- As **duas pontas do cabo** devem seguir:
+  - **568A em ambas as pontas**, ou
+  - **568B em ambas as pontas**
+- Em switches modernos, o recurso **Auto MDI-X** permite que o cabo funcione mesmo com padrões misturados.
+
+**Analogia:**  
+É como ligar dois aparelhos com tomadas compatíveis — se ambos “falam a mesma língua”, a comunicação acontece.
+
+---
+
+## IP Privado — Classe C
+
+Em redes locais, é comum o uso de **IPs privados de Classe C**.
+
+*Intervalo mais utilizado*
+- **IPs válidos para hosts:**  
+  `192.168.0.2` até `192.168.0.254`
+- **Máscara de sub-rede:**  
+  `255.255.255.0`
+
+*Endereços especiais*
+- `192.168.0.0` → **Endereço da rede**
+- `192.168.0.1` → **Gateway (roteador)**
+- `192.168.0.255` → **Broadcast**
+
+**Analogia:**  
+Pense em uma rua:
+- O nome da rua é a **rede**
+- As casas são os **IPs**
+- O porteiro do condomínio é o **gateway**
+- O alto-falante que fala com todos ao mesmo tempo é o **broadcast**
+
+---
+
+## DHCP — Dynamic Host Configuration Protocol
+
+O **DHCP** é o protocolo que **entrega IPs automaticamente** para os dispositivos da rede.
+
+Onde o DHCP pode estar configurado:
+- **Roteadores domésticos** (Claro, Vivo, etc.)
+- **Windows Server**
+- **Servidores Linux**
+
+---
+
+## Hosts da Rede
+
+São considerados **hosts** todos os dispositivos que recebem IP:
+- PC
+- Notebook
+- Smart TV
+- Celular
+- Impressora de rede
+
+Todos devem estar configurados para **receber IP automaticamente** quando usam DHCP.
+
+---
+
+# Configurando DHCP no Windows (Cliente)
+
+1. Na barra de tarefas, pesquise por **“Exibir conexões de rede”**
+2. Clique com o botão direito em **Ethernet** → **Propriedades**
+3. Selecione **Protocolo IP Versão 4 (TCP/IPv4)** → **Propriedades**
+4. Marque:
+   - **Obter um endereço IP automaticamente**
+   - **Obter o endereço dos servidores DNS automaticamente**
+5. Clique em **OK** e feche todas as janelas
+
+---
+
+## Renovando o IP no Windows
+
+Abra o **Prompt de Comando (CMD)** e digite:
+
+```
+ipconfig /release
+```
+```
+ipconfig /renew
+```
+- O computador libera o IP antigo
+- Solicita um novo IP ao servidor DHCP
+- Após isso, você já terá um novo endereço IP
+
+**Analogia:**
+
+É como devolver uma senha antiga e pegar uma nova na recepção.
+
+---
+
+## Acessando o DHCP no Roteador
+
+- Descobrir o IP do roteador
+
+No CMD, digite:
+```
+ipconfig /all
+```
+> O Gateway Padrão geralmente termina em .1
+
+---
+
+- Acessar o roteador
+- Abra o navegado
+- Digite o IP do roteador na barra de endereços
+- Informe usuário e senha
+- Se não souber, pode ser necessário resetar o roteador para usar os dados de fábrica
+
+---
+
+- Localizar as configurações DHCP
+**Dentro do painel do roteador, procure por:**
+- LAN, 
+- Rede Local, 
+- Configurações de Rede ou
+- DHCP.
+
+---
+
+- Reserva de IP (DHCP Reservation)
+A reserva de IP garante que um dispositivo sempre receba o mesmo IP, mesmo usando DHCP.
+**Para isso, é necessário:**
+
+- MAC Address do dispositivo (host)
+- Um IP reservado para ele
+
+**Funcionamento:**
+O roteador reconhece o dispositivo pelo MAC Address e sempre entrega o mesmo IP.
+
+**Analogia:**
+
+É como reservar uma vaga fixa no estacionamento para um carro específico.
+
+---
+
+**Observação Importante**
+
+- Alguns roteadores antigos ou simples exigem que o IP reservado esteja dentro do intervalo DHCP
+- Se o roteador aceitar a reserva sem erro, a configuração está correta
+
+---
+
+**Verificando se a Reserva Funcionou**
+No computador reservado, abra o CMD:
+```
+ipconfig /all
+```
+Verifique:
+
+- **Endereço IP**
+- **Concessão obtida**
+- **Concessão expirada**
+Se o IP permanecer o mesmo após renovar, a reserva está funcionando corretamente.
+
+---
+
+# Conclusão
+Switch, IP privado e DHCP são a **base de qualquer rede local.** Entender esses conceitos permite:
+
+- Montar redes corretamente
+- Evitar conflitos de IP
+- Gerenciar dispositivos com mais controle e eficiência
