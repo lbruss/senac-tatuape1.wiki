@@ -62,7 +62,7 @@ O curso **Fundamentos de Redes** te dá a base para entender **como as redes fun
 
 ***
 
-## 🧩 Conceito Fundamental
+🧩 Conceito Fundamental
 
 Redes existem para **conectar dispositivos** e permitir **troca de dados** com confiabilidade. Para isso funcionar, é preciso:
 
@@ -117,7 +117,7 @@ O vídeo dá as boas-vindas ao curso e passa a mensagem central de que **redes s
 
 ***
 
-## 4️⃣ Você não está sozinho na jornada
+4️⃣ Você não está sozinho na jornada
 
 *   Ele reforça que há uma equipe apaixonada e dedicada para te ajudar a aprender.
 *   Finaliza convidando você a aproveitar o curso e dizendo que “nos vemos em breve”.
