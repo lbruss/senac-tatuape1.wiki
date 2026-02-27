@@ -2040,7 +2040,7 @@ A Internet funciona como uma **rede de redes**:
 
 **2.3.2** Conexões ISP
 
-## 🎯 Ideia Principal
+🎯 Ideia Principal
 
 A Internet é sustentada por uma grande interconexão entre **ISPs** (uma “teia” de redes). Para o usuário em casa, isso aparece como algo simples (“tenho Internet”), mas por trás existe uma infraestrutura complexa. Na prática, existem dois jeitos comuns de ligar sua casa ao ISP: **(1) modem direto no PC** (não recomendado) e **(2) modem + roteador** (o padrão mais seguro e comum), onde o roteador protege e organiza a rede interna.
 
