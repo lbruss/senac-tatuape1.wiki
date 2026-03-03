@@ -5946,7 +5946,7 @@ No exemplo aparecem 4 hosts: **H1, H2, H3, H4**, cada um com um MAC “abreviado
 
 ***
 
-## 4️⃣ Por que isso melhora a rede
+4️⃣ Por que isso melhora a rede
 
 Quando o switch encaminha só para a porta do destino:
 
