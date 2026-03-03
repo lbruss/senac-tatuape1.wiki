@@ -2368,7 +2368,7 @@ Um smartphone consegue usar **várias redes sem fio diferentes**, cada uma com *
 
 ***
 
-## 3️⃣ Wi‑Fi (rede local sem fio)
+3️⃣ Wi‑Fi (rede local sem fio)
 
 *   É a rede sem fio mais comum dentro de casa, escola ou empresa.
 *   Conecta seu celular a um **roteador/ponto de acesso**, e normalmente essa rede te dá acesso à **Internet** (via o provedor/ISP).
