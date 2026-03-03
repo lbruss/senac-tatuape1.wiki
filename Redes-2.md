@@ -7044,7 +7044,7 @@ Quando um host entra em um grupo multicast:
 
 **9.2.1** Endereços IPv4 públicos e privados
 
-## 🎯 Ideia Principal
+🎯 Ideia Principal
 
 Existem **dois “tipos” principais de endereços IPv4** no dia a dia: **públicos** e **privados**.
 
@@ -7130,7 +7130,7 @@ Esses são os **três blocos privados oficiais**:
 
 Private IPv4 Addresses and Network Address Translation (NAT)
 
-## 🎯 Ideia Principal
+🎯 Ideia Principal
 
 A maioria das redes (casa e empresas) usa **IPv4 privados** dentro da rede interna, mas esses endereços **não podem ser roteados na Internet**. Para que um dispositivo com IP privado consiga acessar sites e serviços online, o roteador “da borda” (o que liga sua rede ao provedor) faz **NAT**: ele **troca o endereço IP privado de origem por um IP público** (e mantém uma tabela para conseguir trazer a resposta de volta para o dispositivo certo).
 
