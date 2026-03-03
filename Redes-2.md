@@ -6241,7 +6241,7 @@ Mesmo com pontos, binário ainda é chato de ler. Por isso, cada octeto é conve
 
 ***
 
-## 🧩 Conceito Fundamental
+🧩 Conceito Fundamental
 
 O IPv4 é um número binário de 32 bits, mas usamos a notação decimal com ponto para ficar fácil de **ler**, **configurar** e **identificar** endereços em redes.
 
@@ -6260,7 +6260,7 @@ O IPv4 é um número binário de 32 bits, mas usamos a notação decimal com pon
 
 **8.2.1** Estrutura do Endereço IPv4
 
-## 🎯 Ideia Principal
+🎯 Ideia Principal
 
 Um endereço **IPv4** tem **duas partes**:
 
