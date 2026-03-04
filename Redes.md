@@ -777,3 +777,149 @@ Switch, IP privado e DHCP são a **base de qualquer rede local.** Entender esses
 - Montar redes corretamente
 - Evitar conflitos de IP
 - Gerenciar dispositivos com mais controle e eficiência
+
+---
+
+# Compartilhamento de Pasta em Rede — Windows 10 e 11
+
+Tudo explicado de forma simples e organizada.
+
+---
+
+## 1. Definir Senha para o Usuário
+
+> Importante: Para compartilhar arquivos com segurança, o usuário precisa ter senha.
+
+Passo a passo
+
+1. Na barra de pesquisa, digite:
+   **Ferramentas Administrativas**
+2. Abra **Gerenciamento do Computador**
+3. Clique em:
+   - **Usuários e Grupos Locais**
+   - Depois em **Usuários**
+4. Clique com o botão direito no seu usuário
+5. Selecione **Definir senha**
+6. Escolha uma senha e confirme
+
+**Analogia:**  
+É como colocar uma chave na porta da sua casa antes de permitir visitas.
+
+---
+
+## 2. Alterar Nome do Computador e Grupo de Trabalho
+
+O nome do computador facilita a identificação na rede.
+
+Passo a passo
+
+1. Na barra de pesquisa, digite:
+   **Painel de Controle**
+2. Vá em:
+   - **Sistema**
+   - **Configurações avançadas do sistema**
+3. Abra a aba **Nome do Computador**
+4. Clique em **Alterar**
+5. Defina:
+   - Um **nome fácil de identificar**
+   - Um **Grupo de Trabalho** (exemplo: WORKGROUP)
+6. Clique em **OK**
+7. Reinicie o computador quando solicitado
+
+**Analogia:**  
+O nome do computador é como o nome da sua casa em um condomínio.  
+O grupo de trabalho é o nome do condomínio.
+
+Para que os computadores se enxerguem facilmente, devem estar no **mesmo grupo de trabalho**.
+
+---
+
+## 3. Criar e Compartilhar uma Pasta
+
+Agora vamos compartilhar uma pasta na rede.
+
+Criar a pasta
+
+1. Acesse a unidade **C:**
+2. Clique com o botão direito
+3. Selecione **Novo > Pasta**
+4. Dê um nome à pasta
+
+---
+
+Compartilhar a pasta
+
+1. Clique com o botão direito na pasta
+2. Selecione **Propriedades**
+3. Vá até a aba **Compartilhamento**
+4. Clique em **Compartilhar**
+5. Adicione o usuário desejado
+6. Defina o nível de permissão:
+   - **Leitura**
+   - **Leitura e Gravação**
+7. Clique em **Compartilhar**
+8. Depois em **Concluir**
+
+A pasta agora está compartilhada na rede.
+
+**Analogia:**  
+Você abriu um cômodo da sua casa para visitas — podendo permitir apenas olhar ou também modificar.
+
+---
+
+## 4. Acessar a Pasta Compartilhada
+
+Opção 1 — Pela Rede
+
+1. Abra o **Explorador de Arquivos**
+2. Clique em **Rede**
+3. Aguarde a descoberta dos computadores
+4. Clique no computador desejado
+5. Abra a pasta compartilhada
+
+---
+
+⌨️ Opção 2 — Pelo IP (Mais Direto)
+
+1. Pressione **Windows + R**
+2. Digite:
+
+```
+\\192.168.0.100
+```
+
+(Substitua pelo IP do outro computador)
+
+3. Pressione Enter
+
+**Analogia:**
+
+É como digitar diretamente o endereço da casa no GPS, sem precisar procurar manualmente na vizinhança.
+
+---
+
+## Mapear Unidade de Rede
+
+Mapear uma unidade faz a pasta aparecer como se fosse um “novo disco” dentro do seu computador.
+
+Passo a passo
+
+1. Abra o **Explorador de Arquivos**
+2. Clique com o botão direito em **Redes**
+3. Selecione **Mapear unidade de rede**
+4. Clique em **Procurar**
+5. Localize o computador desejado
+6. Clique na seta >
+7. Selecione a pasta compartilhada
+8. Clique em **OK**
+9. Depois em **Concluir**
+
+Agora a pasta aparecerá como uma unidade, por exemplo:
+
+```
+Disco Z:
+```
+
+**Analogia:**
+
+É como criar um atalho fixo para a casa do vizinho dentro da sua própria casa.
