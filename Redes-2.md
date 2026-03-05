@@ -11158,7 +11158,7 @@ Na **camada de transporte**, os dados são divididos em partes menores (segmento
 
 2️⃣ UDP: rápido, leve e “sem garantia”
 
-### 2.1) Por que o UDP é usado
+2.1) Por que o UDP é usado
 
 *   Ideal para **tempo real** e **streaming**, onde **atraso** é pior do que perder um pedaço.
 *   Ele tem pouca “conversa extra” (pouca sobrecarga), então costuma ser mais rápido para esse tipo de uso.
@@ -11194,7 +11194,7 @@ Na **camada de transporte**, os dados são divididos em partes menores (segmento
 
 ***
 
-## 5️⃣ TCP: confiável (com confirmação, ordem e reenvio)
+5️⃣ TCP: confiável (com confirmação, ordem e reenvio)
 
 5.1) O que o TCP acrescenta
 
