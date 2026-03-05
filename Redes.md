@@ -879,7 +879,7 @@ Opção 1 — Pela Rede
 
 ---
 
-⌨️ Opção 2 — Pelo IP (Mais Direto)
+Opção 2 — Pelo IP (Mais Direto)
 
 1. Pressione **Windows + R**
 2. Digite:
@@ -923,3 +923,327 @@ Disco Z:
 **Analogia:**
 
 É como criar um atalho fixo para a casa do vizinho dentro da sua própria casa.
+
+---
+
+# Diferença entre Hub e Switch
+
+Em uma rede de computadores, **Hub** e **Switch** são dispositivos usados para conectar vários equipamentos, como computadores, impressoras e servidores.
+
+Apesar de terem funções parecidas, **o funcionamento deles é bem diferente**.
+
+---
+
+# Hub
+
+O **Hub** é um dispositivo antigo usado para conectar vários computadores em uma rede.
+
+### Características
+
+- Envia os dados para **todas as portas ao mesmo tempo**
+- Não sabe **qual dispositivo é o destino**
+- Pode ocorrer **colisão de dados**
+
+### Colisão de Rede
+
+Colisão acontece quando **dois computadores enviam dados ao mesmo tempo**, causando interferência.
+
+**Analogia:**  
+Imagine uma sala onde alguém grita uma mensagem para todos ao mesmo tempo.  
+Mesmo que apenas uma pessoa precise ouvir, **todos recebem a mensagem**.
+
+Isso gera:
+- Tráfego desnecessário
+- Lentidão na rede
+
+Por isso, o Hub é considerado um dispositivo **simples e limitado**.
+
+---
+
+# Switch
+
+O **Switch** é a evolução do Hub e é muito mais eficiente.
+
+### Características
+
+- Identifica **cada dispositivo conectado**
+- Envia dados **somente para o destino correto**
+- Evita colisões na rede
+- Utiliza uma **tabela MAC** para saber onde cada dispositivo está conectado
+
+### Tabela MAC
+
+O switch aprende automaticamente qual dispositivo está conectado em cada porta.
+
+**Analogia:**  
+Imagine um **porteiro de condomínio** que sabe exatamente em qual apartamento cada morador mora.
+
+Assim, quando chega uma encomenda, ele entrega **diretamente no apartamento correto**, sem incomodar os outros.
+
+---
+
+# Comparação Rápida
+
+| Característica | Hub | Switch |
+|---|---|---|
+| Inteligência | Muito baixa | Alta |
+| Envio de dados | Para todas as portas | Apenas para o destino |
+| Colisões | Sim | Muito raras |
+| Uso atualmente | Obsoleto | Amplamente utilizado |
+
+---
+
+# Switch Gerenciável
+
+Alguns switches possuem recursos avançados e são chamados de **Switches Gerenciáveis (Managed Switch)**.
+
+Eles permitem:
+
+- Criar **VLANs**
+- Monitorar a rede
+- Controlar tráfego
+- Aplicar segurança
+
+---
+
+# VLAN (Virtual LAN)
+
+A **VLAN** permite dividir uma rede física em **várias redes lógicas**.
+
+Ou seja, mesmo usando o **mesmo switch**, é possível separar redes diferentes.
+
+### Exemplo
+
+Uma empresa pode ter:
+
+- **VLAN EDU** → Rede dos alunos  
+- **VLAN ADM** → Rede da administração  
+
+Mesmo conectados ao **mesmo switch**, os dispositivos ficam **isolados entre si**.
+
+**Analogia:**  
+Imagine um prédio com vários apartamentos.
+
+Mesmo estando no **mesmo prédio**, cada apartamento é **separado** e tem sua própria privacidade.
+
+---
+
+# Comandos Básicos de Switch (Cisco)
+
+Os comandos abaixo são comuns em switches Cisco para configuração.
+
+---
+
+# Entrar no modo privilegiado (Admin)
+
+```
+host> enable
+````
+
+Resultado:
+
+```
+host#
+```
+
+---
+
+# Entrar no modo de configuração
+
+```
+host# configure terminal
+```
+
+ou
+
+```bash
+host# conf t
+```
+
+Resultado:
+
+```
+host(config)#
+```
+
+---
+
+# Alterar o nome do Switch
+
+```
+host(config)# hostname SW
+```
+
+Resultado:
+
+```
+SW(config)#
+```
+
+---
+
+# Criar uma VLAN
+
+```
+SW(config)# vlan X
+```
+> X = Qualquer número, exceto o 1
+---
+
+# Nomear a VLAN
+
+```
+SW(config-vlan)# name NOMEdaVLAN
+```
+
+---
+
+# Sair do modo VLAN
+
+Existem três formas:
+
+### Comando `end`
+
+```
+SW(config-vlan)# end
+```
+
+---
+
+### Teclas de atalho
+
+```
+CTRL + Z
+```
+
+---
+
+### Comando `exit`
+
+```
+SW(config-vlan)# exit
+```
+
+---
+
+# Ver VLANs configuradas
+
+```
+SW# show vlan brief
+```
+
+Esse comando mostra:
+
+* VLANs existentes
+* Nome da VLAN
+* Portas associadas
+
+---
+
+# Colocar uma porta em uma VLAN
+
+Exemplo usando a porta **FastEthernet 0/1**
+
+```
+SW(config)# interface f0/1
+```
+
+Depois:
+
+```
+SW(config-if)# switchport mode access
+```
+
+```
+SW(config-if)# switchport access vlan X 
+```
+> X = O mesmo número que colocou em "Criar uma VLAN"
+
+Agora essa porta pertence à **VLAN X**.
+
+---
+
+# Configurar várias portas ao mesmo tempo
+
+Exemplo: portas **1 até 12**
+
+```
+SW(config)# interface range fastEthernet 0/1-12
+```
+
+Depois:
+
+```
+SW(config-if-range)# switchport mode access
+```
+
+```
+SW(config-if-range)# switchport access vlan X
+```
+
+> X = O mesmo número que colocou em "Criar uma VLAN"
+
+Isso coloca **12 portas na VLAN X de uma vez**.
+
+---
+
+# Porta Trunk (Comunicação entre VLANs)
+
+Portas **Trunk** permitem transportar **tráfego de várias VLANs ao mesmo tempo**.
+
+Muito usado para conectar:
+
+* Switch com Switch
+* Switch com Roteador
+* Switch com Servidor
+
+### Configuração
+
+```
+SW(config)# interface g0/1
+SW(config-if)# switchport mode trunk
+```
+
+**Analogia:**
+Uma porta trunk funciona como uma **rodovia com várias faixas**, onde cada faixa representa uma VLAN diferente.
+
+---
+
+# Ver Configuração Atual
+
+```
+SW# show running-config
+```
+
+Mostra toda a configuração ativa do switch.
+
+---
+
+# Salvar Configuração
+
+Para salvar a configuração permanentemente:
+
+```
+SW# write memory
+```
+
+ou
+
+```
+SW# copy running-config startup-config
+```
+
+Isso evita perder as configurações após reiniciar o switch.
+
+---
+
+# Conclusão
+
+Os **switches modernos** são fundamentais para redes atuais porque:
+
+* Evitam colisões
+* Melhoram o desempenho
+* Permitem segmentação com VLAN
+* Possuem recursos avançados de gerenciamento
+
+Por isso, o **Hub praticamente não é mais utilizado em redes modernas**.
