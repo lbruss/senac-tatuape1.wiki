@@ -934,17 +934,17 @@ Apesar de terem funções parecidas, **o funcionamento deles é bem diferente**.
 
 ---
 
-# Hub
+## Hub
 
 O **Hub** é um dispositivo antigo usado para conectar vários computadores em uma rede.
 
-### Características
+Características
 
 - Envia os dados para **todas as portas ao mesmo tempo**
 - Não sabe **qual dispositivo é o destino**
 - Pode ocorrer **colisão de dados**
 
-### Colisão de Rede
+Colisão de Rede
 
 Colisão acontece quando **dois computadores enviam dados ao mesmo tempo**, causando interferência.
 
@@ -960,18 +960,18 @@ Por isso, o Hub é considerado um dispositivo **simples e limitado**.
 
 ---
 
-# Switch
+## Switch
 
 O **Switch** é a evolução do Hub e é muito mais eficiente.
 
-### Características
+Características
 
 - Identifica **cada dispositivo conectado**
 - Envia dados **somente para o destino correto**
 - Evita colisões na rede
 - Utiliza uma **tabela MAC** para saber onde cada dispositivo está conectado
 
-### Tabela MAC
+Tabela MAC
 
 O switch aprende automaticamente qual dispositivo está conectado em cada porta.
 
@@ -1034,7 +1034,7 @@ Os comandos abaixo são comuns em switches Cisco para configuração.
 
 ---
 
-# Entrar no modo privilegiado (Admin)
+Entrar no modo privilegiado (Admin)
 
 ```
 host> enable
@@ -1048,7 +1048,7 @@ host#
 
 ---
 
-# Entrar no modo de configuração
+Entrar no modo de configuração
 
 ```
 host# configure terminal
@@ -1056,7 +1056,7 @@ host# configure terminal
 
 ou
 
-```bash
+```
 host# conf t
 ```
 
@@ -1068,7 +1068,7 @@ host(config)#
 
 ---
 
-# Alterar o nome do Switch
+Alterar o nome do Switch
 
 ```
 host(config)# hostname SW
@@ -1082,7 +1082,7 @@ SW(config)#
 
 ---
 
-# Criar uma VLAN
+Criar uma VLAN
 
 ```
 SW(config)# vlan X
@@ -1090,7 +1090,7 @@ SW(config)# vlan X
 > X = Qualquer número, exceto o 1
 ---
 
-# Nomear a VLAN
+Nomear a VLAN
 
 ```
 SW(config-vlan)# name NOMEdaVLAN
@@ -1098,7 +1098,7 @@ SW(config-vlan)# name NOMEdaVLAN
 
 ---
 
-# Sair do modo VLAN
+Sair do modo VLAN
 
 Existem três formas:
 
@@ -1110,7 +1110,7 @@ SW(config-vlan)# end
 
 ---
 
-### Teclas de atalho
+Teclas de atalho
 
 ```
 CTRL + Z
@@ -1118,7 +1118,7 @@ CTRL + Z
 
 ---
 
-### Comando `exit`
+Comando `exit`
 
 ```
 SW(config-vlan)# exit
@@ -1126,7 +1126,7 @@ SW(config-vlan)# exit
 
 ---
 
-# Ver VLANs configuradas
+Ver VLANs configuradas
 
 ```
 SW# show vlan brief
@@ -1163,7 +1163,7 @@ Agora essa porta pertence à **VLAN X**.
 
 ---
 
-# Configurar várias portas ao mesmo tempo
+Configurar várias portas ao mesmo tempo
 
 Exemplo: portas **1 até 12**
 
@@ -1187,7 +1187,7 @@ Isso coloca **12 portas na VLAN X de uma vez**.
 
 ---
 
-# Porta Trunk (Comunicação entre VLANs)
+Porta Trunk (Comunicação entre VLANs)
 
 Portas **Trunk** permitem transportar **tráfego de várias VLANs ao mesmo tempo**.
 
@@ -1197,7 +1197,7 @@ Muito usado para conectar:
 * Switch com Roteador
 * Switch com Servidor
 
-### Configuração
+Configuração
 
 ```
 SW(config)# interface g0/1
@@ -1209,7 +1209,7 @@ Uma porta trunk funciona como uma **rodovia com várias faixas**, onde cada faix
 
 ---
 
-# Ver Configuração Atual
+Ver Configuração Atual
 
 ```
 SW# show running-config
@@ -1219,7 +1219,7 @@ Mostra toda a configuração ativa do switch.
 
 ---
 
-# Salvar Configuração
+Salvar Configuração
 
 Para salvar a configuração permanentemente:
 
