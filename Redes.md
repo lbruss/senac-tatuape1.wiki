@@ -1102,7 +1102,7 @@ Sair do modo VLAN
 
 Existem três formas:
 
-### Comando `end`
+Comando `end`
 
 ```
 SW(config-vlan)# end
