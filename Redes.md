@@ -1012,7 +1012,7 @@ A **VLAN** permite dividir uma rede física em **várias redes lógicas**.
 
 Ou seja, mesmo usando o **mesmo switch**, é possível separar redes diferentes.
 
-### Exemplo
+Exemplo
 
 Uma empresa pode ter:
 
