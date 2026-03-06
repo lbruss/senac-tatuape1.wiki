@@ -1151,10 +1151,6 @@ SW(config)# interface f0/1
 Depois:
 
 ```
-SW(config-if)# switchport mode access
-```
-
-```
 SW(config-if)# switchport access vlan X 
 ```
 > X = O mesmo número que colocou em "Criar uma VLAN"
@@ -1172,10 +1168,6 @@ SW(config)# interface range fastEthernet 0/1-12
 ```
 
 Depois:
-
-```
-SW(config-if-range)# switchport mode access
-```
 
 ```
 SW(config-if-range)# switchport access vlan X
