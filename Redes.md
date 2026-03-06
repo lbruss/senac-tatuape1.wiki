@@ -1250,10 +1250,8 @@ Por isso, o **Hub praticamente não é mais utilizado em redes modernas**.
 
 ---
 
-# Módulo 16
-
 ## Exemplo da execução dos comandos no Cisco Packet Tracer (Mais lento)
-
+* Configurando portas uma por uma
 * VLAN **ADM** 42
 * VLAN **EDU** 56
 
@@ -1389,13 +1387,12 @@ VLAN Name                             Status    Ports
 SW#write memory
 SW#
 ```
-
-> Duas VLANS configuradas uma por uma
-
 ---
 
 ## Exemplo da execução dos comandos no Cisco Packet Tracer (Mais rápido)
-* Comando para configurar várias portas ao mesmo tempo
+* VLAN **ADM** 42
+* VLAN **EDU** 56
+* Comandos para configurar várias portas ao mesmo tempo
 
 ```
 Switch>
