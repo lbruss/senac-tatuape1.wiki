@@ -1037,13 +1037,13 @@ Os comandos abaixo são comuns em switches Cisco para configuração.
 Entrar no modo privilegiado (Admin)
 
 ```
-host> enable
+switch> enable
 ````
 
 Resultado:
 
 ```
-host#
+switch#
 ```
 
 ---
@@ -1051,19 +1051,19 @@ host#
 Entrar no modo de configuração
 
 ```
-host# configure terminal
+switch# configure terminal
 ```
 
 ou
 
 ```
-host# conf t
+switch# conf t
 ```
 
 Resultado:
 
 ```
-host(config)#
+switch(config)#
 ```
 
 ---
@@ -1071,7 +1071,7 @@ host(config)#
 Alterar o nome do Switch
 
 ```
-host(config)# hostname SW
+switch(config)# hostname SW
 ```
 
 Resultado:
@@ -1247,3 +1247,220 @@ Os **switches modernos** são fundamentais para redes atuais porque:
 * Possuem recursos avançados de gerenciamento
 
 Por isso, o **Hub praticamente não é mais utilizado em redes modernas**.
+
+---
+
+# Módulo 16
+
+## Exemplo da execução dos comandos no Cisco Packet Tracer (Mais lento)
+
+* VLAN **ADM** 42
+* VLAN **EDU** 56
+
+```
+Switch>
+Switch>enable
+Switch#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#hostname SW
+SW(config)#vlan 42
+SW(config-vlan)#name ADM
+SW(config-vlan)#end
+SW#
+%SYS-5-CONFIG_I: Configured from console by console
+
+SW#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+SW(config)#vlan 56
+SW(config-vlan)#name EDU
+SW(config-vlan)#end
+SW#
+%SYS-5-CONFIG_I: Configured from console by console
+
+SW#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Fa0/1, Fa0/2, Fa0/3, Fa0/4
+                                                Fa0/5, Fa0/6, Fa0/7, Fa0/8
+                                                Fa0/9, Fa0/10, Fa0/11, Fa0/12
+                                                Fa0/13, Fa0/14, Fa0/15, Fa0/16
+                                                Fa0/17, Fa0/18, Fa0/19, Fa0/20
+                                                Fa0/21, Fa0/22, Fa0/23, Fa0/24
+                                                Gig0/1, Gig0/2
+42   ADM                              active    
+56   EDU                              active    
+1002 fddi-default                     active    
+1003 token-ring-default               active    
+1004 fddinet-default                  active    
+1005 trnet-default                    active    
+SW#Configure terminal
+SW(config)#interface fastEthernet 0/1
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/2
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/3
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/4
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/5
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/6
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/7
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/8
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/9
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/10
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/11
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/12
+SW(config-if)#switchport access vlan 42
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/13
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/14
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/15
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/16
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/17
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/18
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/19
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/20
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/21
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/22
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/23
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#interface fastEthernet 0/24
+SW(config-if)#switchport access vlan 56
+SW(config-if)#exit
+SW(config)#exit
+SW#
+%SYS-5-CONFIG_I: Configured from console by console
+
+SW#show vlan brief 
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Gig0/1, Gig0/2
+42   ADM                              active    Fa0/1, Fa0/2, Fa0/3, Fa0/4
+                                                Fa0/5, Fa0/6, Fa0/7, Fa0/8
+                                                Fa0/9, Fa0/10, Fa0/11, Fa0/12
+56   EDU                              active    Fa0/13, Fa0/14, Fa0/15, Fa0/16
+                                                Fa0/17, Fa0/18, Fa0/19, Fa0/20
+                                                Fa0/21, Fa0/22, Fa0/23, Fa0/24
+1002 fddi-default                     active    
+1003 token-ring-default               active    
+1004 fddinet-default                  active    
+1005 trnet-default                    active    
+SW#write memory
+SW#
+```
+
+> Duas VLANS configuradas uma por uma
+
+---
+
+## Exemplo da execução dos comandos no Cisco Packet Tracer (Mais rápido)
+* Comando para configurar várias portas ao mesmo tempo
+
+```
+Switch>
+Switch>enable
+Switch#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#hostname SW
+SW(config)#vlan 42
+SW(config-vlan)#name ADM
+SW(config-vlan)#end
+SW#
+%SYS-5-CONFIG_I: Configured from console by console
+
+SW#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+SW(config)#vlan 56
+SW(config-vlan)#name EDU
+SW(config-vlan)#end
+SW#
+%SYS-5-CONFIG_I: Configured from console by console
+
+SW#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Fa0/1, Fa0/2, Fa0/3, Fa0/4
+                                                Fa0/5, Fa0/6, Fa0/7, Fa0/8
+                                                Fa0/9, Fa0/10, Fa0/11, Fa0/12
+                                                Fa0/13, Fa0/14, Fa0/15, Fa0/16
+                                                Fa0/17, Fa0/18, Fa0/19, Fa0/20
+                                                Fa0/21, Fa0/22, Fa0/23, Fa0/24
+                                                Gig0/1, Gig0/2
+42   ADM                              active    
+56   EDU                              active    
+1002 fddi-default                     active    
+1003 token-ring-default               active    
+1004 fddinet-default                  active    
+1005 trnet-default                    active  
+SW#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+SW(config)#interface range fastEthernet 0/1-12
+SW(config-if-range)#switchport access vlan 42
+SW(config-if-range)#exit
+SW(config)#interface range fastEthernet 0/13-24
+SW(config-if-range)#switchport access vlan 56
+SW(config-if-range)#exit
+SW(config)#exit
+SW#
+%SYS-5-CONFIG_I: Configured from console by console
+
+SW#show vlan brief 
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Gig0/1, Gig0/2
+42   ADM                              active    Fa0/1, Fa0/2, Fa0/3, Fa0/4
+                                                Fa0/5, Fa0/6, Fa0/7, Fa0/8
+                                                Fa0/9, Fa0/10, Fa0/11, Fa0/12
+56   EDU                              active    Fa0/13, Fa0/14, Fa0/15, Fa0/16
+                                                Fa0/17, Fa0/18, Fa0/19, Fa0/20
+                                                Fa0/21, Fa0/22, Fa0/23, Fa0/24
+1002 fddi-default                     active    
+1003 token-ring-default               active    
+1004 fddinet-default                  active    
+1005 trnet-default                    active
+SW#write memory
+SW#
+```
