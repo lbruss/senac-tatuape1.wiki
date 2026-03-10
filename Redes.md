@@ -1233,6 +1233,12 @@ Para resetar o Switch, zerar ele:
 SW# erase startup-config
 ```
 
+Após esse comando, reinicie:
+
+```
+SW# reload
+```
+
 ---
 
 # Conclusão
