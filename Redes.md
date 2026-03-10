@@ -1227,6 +1227,12 @@ SW# copy running-config startup-config
 
 Isso evita perder as configurações após reiniciar o switch.
 
+Para resetar o Switch, zerar ele:
+
+```
+SW# erase startup-config
+```
+
 ---
 
 # Conclusão
@@ -1455,4 +1461,5 @@ SW#
 ```
 
 ---
+
 
