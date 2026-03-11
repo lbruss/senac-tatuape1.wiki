@@ -6580,3 +6580,304 @@ Quando o servidor responde, ele devolve a resposta com as portas invertidas:
 ***
 
 **16.1.3** URI, URN e URLParts of a URI
+
+## 🎯 Ideia Principal
+
+Na Web, **URI** é o termo “guarda-chuva” para identificar recursos. Dentro dele, existem duas formas principais:
+
+*   **URN**: identifica o **nome** do recurso (o “o que é”), sem dizer onde está nem qual protocolo usar.
+*   **URL**: identifica o **local + como acessar** (o “onde está” e “por qual caminho/protocolo”), por isso é o que usamos mais no navegador.
+
+***
+
+## 1️⃣ URI (Identificador de Recurso Uniforme) — o conceito “maior”
+
+*   **URI** é uma sequência de caracteres que identifica um **recurso** na rede (página, arquivo, API, imagem, etc.).
+*   Ela é o termo geral que engloba formas diferentes de identificação.
+
+💡 **Analogia:** URI é como o termo “**endereço/identificador**” em geral. Pode ser tanto um “nome oficial” quanto um “endereço completo de acesso”.
+
+***
+
+## 2️⃣ URN (Uniform Resource Name) — “o nome do recurso”
+
+*   **URN** identifica o recurso pelo **nome** dentro de um “espaço de nomes”.
+*   Não diz **onde** o recurso está nem **qual protocolo** usar para acessar.
+
+💡 **Analogia:** URN é como o **nome de um livro** e o **ISBN**: você sabe exatamente “qual livro é”, mas isso não diz em qual biblioteca ele está nem como pegar.
+
+***
+
+## 3️⃣ URL (Uniform Resource Locator) — “onde está e como acessar”
+
+*   **URL** descreve o **endereço de acesso** ao recurso: inclui o **protocolo (esquema)** e o **local** (host) e, normalmente, o **caminho** do recurso.
+*   É o que a gente digita no navegador (geralmente **HTTP/HTTPS**), mas também pode existir para outros protocolos (FTP, SFTP, SSH, etc.).
+*   Exemplo citado:
+    *   `sftp://sftp.example.com`
+
+💡 **Analogia:** URL é o **endereço completo com instruções**: “vá por esta estrada (protocolo), até este prédio (host), e pegue este corredor/arquivo (caminho)”.
+
+***
+
+## 4️⃣ Partes de uma URI (como na figura)
+
+Uma URI pode ter várias partes. As principais citadas são:
+
+### 4.1) Protocolo / Esquema (Scheme)
+
+*   Ex.: `https`, `ftp`, `sftp`, `mailto`, `nntp`
+*   Diz **qual “método”** será usado para acessar o recurso.
+
+💡 **Analogia:** é o “tipo de transporte”: carro, trem, avião — cada um tem regras diferentes.
+
+***
+
+### 4.2) Nome do host (Host)
+
+*   Ex.: `www.example.com`
+*   Identifica **qual servidor/host** está oferecendo o recurso (ou o domínio do serviço).
+
+💡 **Analogia:** é o “endereço do prédio” (qual prédio você vai visitar).
+
+***
+
+### 4.3) Caminho e nome do arquivo (Path)
+
+*   Ex.: `/author/book.html`
+*   Indica **onde o recurso está dentro do servidor** (pasta/rota).
+
+💡 **Analogia:** é como “andar 3, corredor B, sala 12” dentro do prédio.
+
+***
+
+### 4.4) Fragmento (Fragment)
+
+*   Ex.: `#page155`
+*   Aponta para uma **parte específica do recurso** (um trecho/posição dentro do documento/página).
+*   Importante: ele é usado para navegação interna no conteúdo.
+
+💡 **Analogia:** é como dizer “vá até a página 155 do livro” — o livro é o mesmo, só muda o ponto exato onde você quer chegar.
+
+***
+
+## 🧩 Conceito Fundamental
+
+*   **URI** é o identificador geral de recursos.
+*   **URN** identifica o recurso pelo **nome** (sem “como chegar”).
+*   **URL** identifica **como chegar** (esquema/protocolo) + **onde está** (host) + **onde dentro** (path) e, se houver, um **ponto interno** (fragment).
+
+***
+
+## 📌 Em resumo
+
+*   **URI** = identificador de recurso (termo geral).
+*   **URN** = “nome do recurso” (sem protocolo/local).
+*   **URL** = “local + protocolo para acessar” (o mais usado no navegador).
+*   Partes comuns: **esquema** (`https`), **host** (`www.example.com`), **path** (`/author/book.html`), **fragmento** (`#page155`).
+
+***
+
+**16.1.4** Tráfego da Web no Packet Tracer
+
+🎯 Ideia Principal
+
+O vídeo usa o **Packet Tracer** para mostrar, na prática, como um **PC (cliente web)** busca uma **página** em um **servidor web**: o PC gera **requisições HTTP**, elas viajam pela “internet simulada”, e o servidor responde trazendo a página de volta. Na captura, dá para enxergar a pilha funcionando em camadas: **HTTP → TCP → IP → (Ethernet no primeiro enlace)**.
+
+***
+
+1️⃣ O cenário do laboratório (quem fala com quem)
+
+*   Existe um **PC (cliente)** conectado a uma **nuvem de Internet simulada**.
+*   Do outro lado está um **servidor web** identificado pelo nome `www.learnip.com` e por um **IP** (no vídeo, `172.33.100.50`).
+*   A ideia é visualizar o tráfego saindo do PC até o servidor e voltando com a resposta.
+
+💡 **Analogia:** é como mandar um pedido para um restaurante do outro lado da cidade: você faz o pedido, ele “viaja” e volta como entrega.
+
+***
+
+2️⃣ Qual aplicativo o PC usa para pedir uma página web
+
+*   Para pedir uma página web, o cliente correto é o **navegador**.
+*   No Packet Tracer, você abre o **Web Browser** do PC e digita a URL do site.
+
+💡 **Analogia:** para conversar com “site”, você usa o “idioma” do navegador (cliente web), não outro app qualquer.
+
+***
+
+3️⃣ O que a captura mostra acontecendo (fluxo geral)
+
+1.  Você inicia o utilitário de **captura/simulação** no Packet Tracer.
+2.  Digita a URL e envia o pedido.
+3.  Você vê pacotes **HTTP** sendo gerados e atravessando a nuvem (internet simulada).
+4.  O servidor web recebe o pedido e envia a **resposta** de volta.
+5.  Esse processo continua até carregar tudo que compõe a página (pode haver vários pacotes).
+
+💡 **Analogia:** uma página web raramente é “um pacote só”; é como uma compra com vários itens — cada item pode vir em uma caixa/pacote diferente.
+
+***
+
+4️⃣ O que aparece quando você “abre” um pacote na simulação (camadas)
+
+Quando você clica para inspecionar um pacote, o vídeo destaca:
+
+4.1) Aplicação: **HTTP**
+
+*   O pacote é identificado como **HTTP**, ou seja, é uma **requisição web** (pedido) ou uma **resposta web** (conteúdo voltando).
+
+💡 **Analogia:** HTTP é o “pedido do balcão”: “me entrega essa página”.
+
+4.2) Transporte: **TCP**
+
+*   O HTTP está usando **TCP** como protocolo de transporte.
+*   Isso faz sentido porque TCP prioriza **entrega correta** (reenvio e ordem), algo importante para páginas e arquivos.
+
+💡 **Analogia:** TCP é “entrega com conferência”: se faltar uma parte, o sistema pede de novo.
+
+4.3) Rede: **IP (origem e destino)**
+
+*   Dá para ver:
+    *   **IP de origem** = o IP do PC
+    *   **IP de destino** = o IP do servidor web
+*   Isso mostra que o encaminhamento pela rede ocorre usando **endereços IP**.
+
+💡 **Analogia:** IP é o endereço de rua (origem/destino) para a entrega atravessar “a cidade/Internet”.
+
+4.4) Acesso à rede: **Ethernet (no primeiro trecho)**
+
+*   O vídeo lembra que, ao sair do PC, a comunicação é inicialmente um **quadro Ethernet** no enlace local (PC ↔ primeiro dispositivo da rede).
+*   Depois, ao atravessar a nuvem, o “meio” pode mudar, mas o conceito é o mesmo: cada trecho usa seu **envelope do enlace**.
+
+💡 **Analogia:** é como fazer uma viagem com trechos diferentes (rua → rodovia → avenida). O destino final é o mesmo, mas o “tipo de caminho” muda conforme o trecho.
+
+***
+
+5️⃣ A resposta do servidor (o caminho de volta)
+
+*   O servidor recebe a requisição HTTP e gera uma **resposta** destinada ao **PC**.
+*   A resposta volta pela internet simulada e chega ao PC.
+*   Como uma página pode ter vários elementos, esse vai-e-volta se repete até completar tudo.
+
+💡 **Analogia:** você pede um “combo”: chega a bebida, depois o lanche, depois a sobremesa — várias entregas formam a experiência completa.
+
+***
+
+🧩 Conceito Fundamental
+
+O Packet Tracer permite enxergar, de um jeito bem claro, o que normalmente fica “invisível” no uso real da Internet: a página web não “aparece do nada” — ela é resultado de um conjunto de mensagens em camadas (**HTTP/TCP/IP/Ethernet**) indo e voltando entre **cliente** e **servidor**.
+
+***
+
+📌 Em resumo
+
+*   O PC usa o **navegador** para pedir a página (cliente web).
+*   O pedido vira tráfego **HTTP**, transportado por **TCP**, endereçado por **IP**.
+*   No enlace local, isso aparece como **quadro Ethernet** antes de atravessar a nuvem.
+*   O servidor responde e o conteúdo volta ao PC, em vários pacotes se necessário.
+
+***
+
+**16.2** Serviços de Aplicação de Rede
+
+**16.2.1** Serviços comuns de Rede para Aplicativos
+
+## 🎯 Ideia Principal
+
+Os serviços que você usa todos os dias (pesquisa, redes sociais, streaming, compras, e-mail, mensagens) funcionam porque existem **protocolos de aplicação** (na camada de aplicação do modelo TCP/IP) que definem **regras padrão** para cliente e servidor trocarem dados. A tabela da imagem lista alguns dos mais comuns: **DNS, SSH, SMTP, POP, IMAP, DHCP, HTTP e FTP**.
+
+***
+
+## 1️⃣ O que a imagem mostra (tabela “Protocolo × Descrição”)
+
+A imagem é uma tabela com duas colunas: **“Protocolo”** e **“Descrição”**, listando serviços comuns usados em redes:
+
+*   **DNS (Domain Name System)** — resolve nomes para endereços IP.
+*   **SSH (Secure Shell)** — acesso remoto seguro a servidores/dispositivos de rede.
+*   **SMTP** — envio de e-mails (cliente → servidor e servidor → servidor).
+*   **POP** — recebimento de e-mails (normalmente baixa para o dispositivo).
+*   **IMAP** — recebimento/sincronização de e-mails (mantém e sincroniza no servidor).
+*   **DHCP** — configuração automática de IP (IP, máscara, gateway, DNS).
+*   **HTTP** — navegação web e transferência de conteúdo de páginas.
+*   **FTP** — transferência de arquivos entre sistemas (uso tradicional, sem criptografia).
+
+💡 **Analogia geral:** pense nesses protocolos como “regras de atendimento” diferentes:
+
+*   DNS = lista telefônica (nome → número)
+*   HTTP = pedir e receber páginas
+*   SMTP/IMAP/POP = enviar e receber cartas (e-mail)
+*   DHCP = portaria distribuindo “crachás de rede” (IP)
+*   SSH = acesso remoto com chave/segurança
+*   FTP = entrega de arquivos “sem cadeado” (antigo)
+
+***
+
+## 2️⃣ Para que cada protocolo serve (bem direto)
+
+### 2.1) **DNS** — “nome → IP”
+
+*   Quando você digita `www.site.com`, o DNS converte esse nome no **IP** do servidor.  
+    💡 **Analogia:** agenda do celular: você procura “João” e ela te devolve o número.
+
+***
+
+### 2.2) **HTTP** — páginas e recursos da Web
+
+*   É o protocolo usado por navegadores para **solicitar** páginas e por servidores para **entregar** o conteúdo (HTML, imagens, etc.).  
+    💡 **Analogia:** você faz o pedido no balcão e o servidor entrega o “prato” (a página).
+
+***
+
+### 2.3) **DHCP** — “IP automático”
+
+*   Entrega automaticamente: **IP**, **máscara**, **gateway** e geralmente **DNS**.  
+    💡 **Analogia:** a portaria do prédio te dá um crachá com seu número de apartamento e as regras de acesso.
+
+***
+
+### 2.4) **SMTP / POP / IMAP** — e-mail (enviar e receber)
+
+*   **SMTP**: usado para **enviar** e-mail (do cliente para o servidor e entre servidores).
+*   **POP**: usado para **receber** e-mail, normalmente **baixando** as mensagens para o dispositivo (focado em “pegar e levar”).
+*   **IMAP**: usado para **receber e sincronizar** e-mail, mantendo as mensagens no servidor (focado em “espelho/sincronização”).  
+    💡 **Analogia:**
+*   SMTP = colocar a carta no correio (envio)
+*   POP = você pega as cartas da caixa postal e leva para casa (baixa)
+*   IMAP = você lê e organiza as cartas na própria caixa postal, e seus dispositivos ficam sincronizados
+
+***
+
+### 2.5) **SSH** — acesso remoto seguro
+
+*   Permite acessar e administrar servidores e equipamentos de rede à distância com segurança (criptografia).  
+    💡 **Analogia:** entrar em uma sala trancada com uma chave segura e um canal protegido.
+
+***
+
+### 2.6) **FTP** — transferência de arquivos (tradicional)
+
+*   Serve para transferir arquivos entre sistemas, mas o FTP clássico **não criptografa** (hoje, quando se quer segurança, costuma-se preferir alternativas seguras, como SFTP/FTPS).  
+    💡 **Analogia:** mandar arquivos em uma caixa sem cadeado: funciona, mas não é o ideal para dados sensíveis.
+
+***
+
+## 🧩 Conceito Fundamental
+
+Esses protocolos são “padrões de conversa” cliente-servidor:
+
+*   o **cliente** pede um serviço (resolver nome, pegar página, enviar e-mail…)
+*   o **servidor** responde seguindo regras bem definidas  
+    Sem essas regras, dispositivos e programas diferentes não conseguiriam “se entender” na Internet.
+
+***
+
+## 📌 Em resumo
+
+*   Serviços de Internet dependem de protocolos TCP/IP na camada de aplicação.
+*   A tabela lista protocolos comuns e o papel de cada um:
+    *   **DNS** (nome → IP)
+    *   **HTTP** (web)
+    *   **DHCP** (IP automático)
+    *   **SMTP/POP/IMAP** (e-mail)
+    *   **SSH** (acesso remoto seguro)
+    *   **FTP** (transferência de arquivos)
+
+***
