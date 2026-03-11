@@ -6532,7 +6532,7 @@ Então a conexão fica assim:
 *   A conversa web é identificada pelo **par de sockets**:
     *   `192.168.10.15:5507` ↔ `172.16.10.50:80`
 
-✅ Esse par permite que vários roteadores/firewalls e o próprio host reconheçam que todos aqueles pacotes pertencem à **mesma conversa**.
+Esse par permite que vários roteadores/firewalls e o próprio host reconheçam que todos aqueles pacotes pertencem à **mesma conversa**.
 
 💡 **Analogia:** é como um “protocolo de atendimento” com remetente + destinatário. Mesmo passando por várias etapas, dá para saber que é o mesmo atendimento.
 
@@ -6565,4 +6565,18 @@ Quando o servidor responde, ele devolve a resposta com as portas invertidas:
 
 *   **Nome (URL)** não é usado para encaminhar pacotes: primeiro vira **IP** via **DNS**.
 *   **TCP + portas** identificam a conversa entre cliente e servidor.
-*   **Socket (IP:porta)** e **par de sockets** garantem que requisição e resposta pertencem à mesma comunicação, mesmo atravessan
+*   **Socket (IP:porta)** e **par de sockets** garantem que requisição e resposta pertencem à mesma comunicação, mesmo atravessando vários dispositivos no caminho.
+
+***
+
+📌 Em resumo
+
+1.  Cliente digita `www.learnip.com`
+2.  Cliente consulta DNS → recebe o IP do servidor (`172.16.10.50`)
+3.  Cliente abre TCP com porta efêmera (ex.: `5507`) para `172.16.10.50:80`
+4.  Isso forma o par de sockets `192.168.10.15:5507 ↔ 172.16.10.50:80`
+5.  Servidor recebe na porta 80, processa, responde invertendo as portas (`80 → 5507`)
+
+***
+
+**16.1.3** URI, URN e URLParts of a URI
