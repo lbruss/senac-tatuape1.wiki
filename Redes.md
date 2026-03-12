@@ -1006,7 +1006,7 @@ Eles **não funcionam diretamente na internet pública**.
 
 ---
 
-# Exemplo de Rede Local
+## Exemplo de Rede Local
 
 Uma rede doméstica comum pode utilizar:
 
@@ -1078,7 +1078,7 @@ O NAT funciona como a **portaria do prédio**, que recebe as encomendas e entreg
 
 ---
 
-# Gateway
+## Gateway
 
 O **gateway** é o dispositivo responsável por conectar a rede local com outras redes, geralmente a **internet**.
 
