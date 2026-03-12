@@ -926,17 +926,6 @@ Disco Z:
 
 ---
 
-
-
-
-
-
-
-
-
-
-
-
 # IPv4 — Endereços Privados e NAT
 
 O **IPv4 (Internet Protocol versão 4)** é o sistema de endereçamento utilizado para identificar dispositivos em uma rede.  
@@ -1137,65 +1126,8 @@ O IPv4 continua sendo amplamente utilizado e funciona graças a tecnologias como
 - **Gateway**
 
 Esses recursos permitem que **milhões de redes locais funcionem usando poucos endereços públicos**, mantendo a internet operando de forma eficiente.
-```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
 
 # Diferença entre Hub e Switch
 
