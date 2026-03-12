@@ -1385,7 +1385,8 @@ Isso coloca **12 portas na VLAN X de uma vez**.
 Porta Trunk (Comunicação entre VLANs)
 
 Portas **Trunk** permitem transportar **tráfego de várias VLANs ao mesmo tempo**.
-Usado tambem em **cascateamento** (daisy-chaining)
+
+Usado tambem em **cascateamento** (daisy-chaining).
 
 Muito usado para conectar:
 
