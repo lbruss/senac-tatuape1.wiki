@@ -726,7 +726,7 @@ O pacote **linuxlogo** exibe:
 
 Exemplo de execução:
 
-```bash
+```
 linuxlogo
 ```
 
@@ -773,7 +773,7 @@ Ele é usado por ferramentas de verificação do sistema de arquivos.
 
 ---
 
-# Exemplo: Configurando o `linuxlogo`
+# Instalação do `linuxlogo` e configuração
 
 Instalar o pacote:
 
