@@ -1614,7 +1614,7 @@ FLUSH PRIVILEGES;
 **Verificar**
 
 ```
-SELECT User, Host FROM mysql.user;
+select User,Db,Host from mysql.db;
 ```
 
 ---
