@@ -1222,15 +1222,9 @@ iface enp0s3 inet static
 
 ---
 
-Agora comente a linha automática:
+Agora comente a linha:
 
-auto enp0s3
-
-Ficando assim:
-
-```
-#auto enp0s3
-```
+A linha automatica ipv6, com o sinal '#'
 
 ---
 
