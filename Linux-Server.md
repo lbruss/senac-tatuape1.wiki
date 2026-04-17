@@ -2165,7 +2165,7 @@ Senha: definida anteriormente
 
 ---
 
-**Passo 5 — Instalar MySQL (Oracle)**
+# Instalar MySQL (Oracle)
 
 O **MySQL** é um banco de dados usado para armazenar informações da aplicação.
 
