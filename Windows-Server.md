@@ -885,15 +885,6 @@ Em redes modernas, o padrão é usar:
 
 # AD - Unidade Organizacional (OU) e Usuários
 
-Este guia mostra como:
-
-- Criar uma **Unidade Organizacional (OU)**  
-- Criar e gerenciar usuários  
-- Conectar um computador ao domínio  
-- Aplicar regras de acesso  
-
----
-
 ## O que é uma Unidade Organizacional (OU)?
 
 A **OU (Organizational Unit)** é como uma pasta dentro do Active Directory usada para:
