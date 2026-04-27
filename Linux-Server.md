@@ -2419,7 +2419,7 @@ mysql_secure_installation
 
 ---
 
-# Conclusão
+# Conclusão 1
 
 Agora você tem um ambiente completo com:
 
@@ -2463,9 +2463,9 @@ Em produção, recomenda-se limitar acesso por IP
 
 ---
 
-# Conclusão
+# Conclusão 2
 
-Você configurou:
+Foi configurado:
 
 - Debian (sistema base)
 - Rede (IP + DNS)
