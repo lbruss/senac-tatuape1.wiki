@@ -2256,3 +2256,452 @@ Bloquear CMD e PowerShell:
 - Muito usado em ambientes corporativos  
 
 ---
+
+# Web Server com Windows Server (IIS)
+
+**Visão Geral**
+
+O **IIS (Internet Information Services)** é o servidor web da Microsoft.
+
+Com ele, o Windows Server pode:
+
+- Hospedar sites
+- Exibir páginas HTML
+- Publicar aplicações web
+- Trabalhar integrado ao Active Directory e DNS
+
+---
+
+> **Analogia:**  
+O IIS funciona como um “garçom” da web:
+- o navegador faz o pedido
+- o IIS entrega a página ao usuário
+
+---
+
+## Instalando o IIS
+
+* Caminho
+
+1. Abrir:
+   - **Gerenciador do Servidor**
+
+2. Ir em:
+   - **Gerenciar**
+   - **Adicionar Funções e Recursos**
+
+---
+
+**Instalação**
+
+1. Avançar até:
+   - **Funções do Servidor**
+
+2. Marcar:
+   - **Servidor Web (IIS)**
+
+---
+
+## Serviços de Função
+
+Na parte de serviços:
+
+- No exemplo foi marcado tudo
+- Em ambiente real:
+  - o desenvolvedor informa quais tecnologias serão usadas
+
+Exemplos:
+- ASP.NET
+- PHP
+- CGI
+- WebSocket
+- FTP
+
+---
+
+# Testando o IIS
+
+Após instalar:
+
+No navegador, acessar:
+
+```
+http://IP_DO_SERVIDOR
+```
+
+Exemplo:
+
+```
+http://192.168.32.10
+``` 
+
+---
+
+**Resultado**
+
+Se aparecer a página padrão do IIS:
+- instalação funcionou
+
+---
+
+# Estrutura do Site
+
+**Pasta padrão do IIS**
+
+```
+C:\inetpub\wwwroot
+```
+
+---
+
+**O que fica nessa pasta?**
+
+Arquivos do site:
+
+- index.html
+- imagens
+- CSS
+- JavaScript
+
+---
+
+## Publicando um Site
+
+**Passos**
+
+1. Pegar:
+   - HTML
+   - imagens
+   - arquivos do projeto
+
+---
+
+2. Ir em:
+
+```
+C:\inetpub\wwwroot
+```
+
+---
+
+3. Remover arquivos padrão do IIS
+
+4. Colocar:
+   - index.html
+   - imagens
+   - restante do projeto
+
+---
+
+**Teste**
+
+No navegador:
+
+```
+http://IP_DO_SERVIDOR
+```
+
+* O site já deve abrir
+
+---
+
+**Entendimento Importante**
+
+**Por que funciona?**
+
+Porque:
+
+- IIS escuta requisições HTTP
+- A pasta `wwwroot` é a raiz do site
+- O arquivo `index.html` é carregado automaticamente
+
+---
+
+> **Analogia:**  
+A pasta `wwwroot` é como a vitrine principal do site.
+
+---
+
+# Configurar DNS para o Site
+
+**Problema**
+
+Sem DNS:
+- precisa acessar usando IP
+
+Exemplo:
+```
+http://192.168.32.10
+```
+
+---
+
+**Solução**
+
+Criar um nome amigável:
+
+```
+www.janelinha.tec
+```
+
+---
+
+## Criar Zona DNS
+
+**Caminho**
+
+1. Gerenciador do Servidor
+2. DNS
+3. Botão direito no servidor
+4. **Gerenciar DNS**
+
+---
+
+**Criar Zona**
+
+1. Botão direito:
+   - **Zona de Pesquisa Direta**
+
+2. Selecionar:
+   - **Nova Zona**
+
+---
+
+## Configuração
+
+- Zona Primária
+- Integrada ao Active Directory
+- Nome da zona:
+
+Exemplo:
+```
+janelinha.tec
+```
+
+---
+
+# Criar Registro Host (A)
+
+**Dentro da zona criada**
+
+1. Área branca → botão direito
+2. **Novo Host (A ou AAAA)**
+
+---
+
+**Configurar**
+
+* Nome:
+
+```
+www
+```
+
+---
+
+* Endereço IP:
+
+```
+192.168.32.10
+```
+
+---
+
+* Adicionar Host
+
+---
+
+**Testar DNS**
+
+No CMD:
+
+```
+ping www.janelinha.tec
+```
+
+* Deve responder com IP do servidor
+
+---
+
+**Testar Site**
+
+No navegador:
+
+```
+http://www.janelinha.tec
+```
+
+* Site deve abrir normalmente
+
+---
+
+# Hospedar Mais de Um Site
+
+**Conceito**
+
+O IIS consegue hospedar vários sites no mesmo servidor.
+
+Isso acontece usando:
+- Hostname
+- DNS
+- Binding
+
+---
+
+> **Analogia:**  
+O servidor é como um prédio com vários apartamentos:
+- cada domínio aponta para um site diferente
+
+---
+
+## Criar Novo Site
+
+**Criar pasta**
+
+Exemplo:
+
+```
+C:\inetpub\Tabuadinha
+```
+
+---
+
+**Colocar arquivos HTML**
+
+- index.html
+- imagens
+- CSS
+- JS
+
+---
+
+## Adicionar Site no IIS
+
+* Caminho
+
+1. Gerenciador do Servidor
+2. Ferramentas
+3. **Gerenciador dos Serviços de Informações da Internet (IIS)**
+
+---
+
+## Adicionar site
+
+1. Expandir servidor
+2. Botão direito em:
+   - **Sites**
+3. **Adicionar Site**
+
+---
+
+## Configuração
+
+* Nome do site
+
+Exemplo:
+```
+Tabuadinha
+``` 
+
+---
+
+* Caminho físico
+
+Selecionar:
+```
+C:\inetpub\Tabuadinha
+```
+
+---
+
+## Nome do Host
+
+Exemplo:
+```
+www.tabuadinha.tec
+```
+
+---
+
+* OK
+
+---
+
+## Criar DNS do Novo Site
+
+**Repetir processo DNS**
+
+Criar nova zona:
+
+```
+tabuadinha.tec
+```
+
+---
+
+**Criar Host A**
+
+* Nome:
+```
+www
+```
+
+* IP:
+```text
+192.168.32.10
+``` 
+
+---
+
+**Teste Final**
+
+No navegador:
+
+```
+http://www.tabuadinha.tec
+```
+
+* Novo site deve abrir
+
+---
+
+**Como o IIS diferencia os sites?**
+
+O IIS verifica:
+
+- Nome digitado no navegador
+- Binding configurado
+
+Exemplo:
+
+| Nome | Site aberto |
+|---|---|
+| www.janelinha.tec | Site 1 |
+| www.tabuadinha.tec | Site 2 |
+
+---
+
+**Resumo Relâmpago**
+
+- IIS é o servidor web da Microsoft  
+- Sites ficam em `wwwroot`  
+- HTML é exibido automaticamente  
+- DNS evita acessar por IP  
+- Zona DNS cria domínio interno  
+- Registro A aponta nome para IP  
+- IIS suporta múltiplos sites  
+- Cada site possui pasta própria  
+- Hostname diferencia os sites  
+- Navegador acessa pelo domínio criado  
+
+---
+
+# Resumo Final
+
+- IIS hospeda sites no Windows Server  
+- `wwwroot` é a pasta padrão  
+- DNS cria nomes amigáveis  
+- Registro A liga domínio ao IP  
+- IIS consegue servir vários sites simultaneamente  
+
+---
