@@ -302,31 +302,6 @@ ping 192.168.32.1
 
 ---
 
-**Resumo Relâmpago**
-
-- Segurança envolve disponibilidade, desempenho e proteção  
-- Firewall controla tráfego da rede  
-- Debian pode substituir roteador  
-- Usa duas interfaces: WAN e LAN  
-- LAN recebe IP fixo  
-- Cliente usa gateway do Debian  
-- Redes precisam estar na mesma faixa  
-- Configuração feita no arquivo interfaces  
-- Reiniciar rede aplica mudanças  
-- Teste é feito com ping  
-
----
-
-# Resumo Final
-
-- Firewall = controle de acesso à rede  
-- Debian = solução robusta para firewall  
-- IP fixo define gateway da rede  
-- Mesma rede = comunicação funciona  
-- Testar sempre com ping  
-
----
-
 # NAT, DNSMasq e Bloqueio de Sites
 
 **Visão Geral**
@@ -823,31 +798,3 @@ Tentar acessar:
 - Facebook
 
 * Se bloquear → configuração funcionando
-
----
-
-**Resumo Relâmpago**
-
-- Debian virou gateway da rede  
-- DNSMasq fornece DNS  
-- NAT compartilha internet  
-- ip_forward ativa roteamento  
-- NFTables faz firewall/NAT  
-- Windows usa Debian como gateway  
-- DNS pode bloquear sites  
-- Blacklist usa 0.0.0.0  
-- Windows Server encaminha DNS ao Debian  
-- Teste final é acessar sites bloqueados  
-
----
-
-# Resumo Final
-
-- Debian = firewall + gateway + DNS  
-- DNSMasq resolve nomes e bloqueia sites  
-- NAT compartilha internet  
-- NFTables controla tráfego  
-- Blacklist bloqueia domínios  
-- Windows Server encaminha consultas ao Debian  
-
----
