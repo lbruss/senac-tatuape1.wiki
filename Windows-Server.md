@@ -1403,7 +1403,7 @@ Pasta: `Projetos`
 
 # Testar acesso
 
-*(Em outro computador**
+**Em outro computador**
 
 1. Pressione:
 
@@ -1411,7 +1411,7 @@ Windows + R
 
 2. Digite:
 
-\NOME-DO-SERVIDOR
+\\NOME-DO-SERVIDOR
 
 3. Acesse a pasta compartilhada
 
@@ -1849,7 +1849,7 @@ Garantir que:
 
 6. Caminho:
 
-\NOMEDODOMINIO\home$%USERNAME%
+\\NOMEDODOMINIO\home$%USERNAME%
 
 ---
 
