@@ -1,4 +1,4 @@
-# Servidores no Mundo Corporativo
+**Servidores no Mundo Corporativo**
 
 No ambiente corporativo, **servidores** são computadores especializados que fornecem serviços para outros dispositivos da rede (clientes).
 
@@ -11,13 +11,13 @@ Esses serviços podem incluir:
 - Aplicações empresariais
 - E-mail corporativo
 
-**Analogia:**  
+> **Analogia:**  
 Um servidor funciona como **uma central de serviços**.  
 Assim como um restaurante atende vários clientes ao mesmo tempo, o servidor atende vários computadores na rede.
 
 ---
 
-# Servidores de Rede
+**Servidores de Rede**
 
 Um **servidor de rede** é responsável por disponibilizar recursos para outros dispositivos conectados.
 
@@ -33,7 +33,7 @@ Quando um funcionário abre um arquivo compartilhado da empresa, ele está acess
 
 ---
 
-# Data Center
+**Data Center**
 
 Um **data center** é um local projetado para armazenar e operar grandes quantidades de servidores.
 
@@ -63,11 +63,11 @@ Isso acontece porque ele é:
 
 ---
 
-## O que é Linux?
+**O que é Linux?**
 
 O **Linux** é baseado em um **kernel**.
 
-* Kernel
+- Kernel
 
 O **kernel** é o núcleo do sistema operacional.  
 Ele é responsável por:
@@ -77,14 +77,14 @@ Ele é responsável por:
 - Gerenciar processos
 - Controlar dispositivos
 
-**Analogia:**  
+> **Analogia:**  
 Se o sistema operacional fosse um carro, o **kernel seria o motor** que faz tudo funcionar.
 
 O Linux possui **código aberto (open source)**, ou seja, qualquer pessoa pode estudar, modificar e distribuir o sistema.
 
 ---
 
-* Sobre as distribuições Linux
+**Sobre as distribuições Linux**
 
 Uma **distribuição Linux** é um sistema operacional completo construído em cima do kernel Linux.
 
@@ -99,9 +99,9 @@ Cada distribuição possui características próprias.
 
 ---
 
-# Distribuições Linux populares para servidores
+**Distribuições Linux populares para servidores**
 
-* Red Hat Enterprise Linux (RHEL)
+**Red Hat Enterprise Linux (RHEL)**
 
 - Distribuição corporativa
 - Suporte profissional
@@ -111,7 +111,7 @@ Cada distribuição possui características próprias.
 
 ---
 
-* Ubuntu Server
+**Ubuntu Server**
 
 Possui duas versões principais:
 
@@ -126,7 +126,7 @@ Características:
 
 ---
 
-* Debian
+**Debian**
 
 Uma das distribuições mais antigas e estáveis.
 
@@ -143,7 +143,7 @@ O Ubuntu foi originalmente baseado no **Debian**.
 
 ---
 
-* Android
+**Android**
 
 O **Android**, sistema usado em celulares, também utiliza o **kernel Linux**.
 
@@ -151,7 +151,7 @@ Isso significa que ele compartilha a mesma base tecnológica, embora tenha sido 
 
 ---
 
-# Linux no Mercado Corporativo
+## Linux no Mercado Corporativo
 
 Linux é extremamente forte no mercado corporativo porque:
 
@@ -175,21 +175,18 @@ A seguir está um exemplo de instalação do **Debian Server**.
 
 ---
 
-* Passo 1 — Iniciar a instalação
+- Passo 1 — Iniciar a instalação
 
 Selecione:
 
-```
+`Graphical Install`
 
-Graphical Install
-
-```
 
 Isso inicia o instalador com interface gráfica.
 
 ---
 
-* Passo 2 — Configurações iniciais
+- Passo 2 — Configurações iniciais
 
 Durante a instalação você irá configurar:
 
@@ -202,7 +199,7 @@ Na parte de **nome de domínio**, você pode deixar em branco e configurar depoi
 
 ---
 
-* Passo 3 — Senha do administrador
+- Passo 3 — Senha do administrador
 
 Durante a instalação será definida a senha do **usuário root**.
 
@@ -212,34 +209,26 @@ O **root** é o administrador do sistema e possui acesso total ao servidor.
 
 ---
 
-* Passo 4 — Particionamento de disco
+- Passo 4 — Particionamento de disco
 
 Selecione:
 
-```
-
-Assistido - usar disco inteiro e configurar LVM
-
-```
+`Assistido - usar disco inteiro e configurar LVM`
 
 **O que é LVM?**
 
 **LVM (Logical Volume Manager)** permite gerenciar discos de forma mais flexível.
 
-**Analogia:**  
+> **Analogia:**  
 É como dividir um grande armário em várias gavetas que podem ser aumentadas ou diminuídas quando necessário.
 
 ---
 
-* Passo 5 — Esquema de Partições
+- Passo 5 — Esquema de Partições
 
 Selecione:
 
-```
-
-Partições /home, /var e /tmp separadas
-
-```
+`Partições /home, /var e /tmp separadas`
 
 Isso melhora a organização e segurança do sistema.
 
@@ -251,23 +240,19 @@ Isso melhora a organização e segurança do sistema.
 
 ---
 
-* Passo 6 — Gerenciador de Pacotes
+- Passo 6 — Gerenciador de Pacotes
 
 Quando aparecer:
 
-```
-Ler mídia de instalação adicional
-```
+`Ler mídia de instalação adicional`
 
 Selecione:
 
-```
-Não
-```
+`Não`
 
 ---
 
-* Repositório Debian
+- Repositório Debian
 
 Selecione um **espelho (mirror)** do Debian para baixar atualizações.
 
@@ -275,25 +260,23 @@ Normalmente a primeira opção funciona bem.
 
 ---
 
-* Proxy HTTP
+- Proxy HTTP
 
 Se aparecer a configuração de **proxy HTTP**, deixe em branco caso não utilize proxy na rede.
 
 ---
 
-* Participação no concurso de utilização de pacotes
+- Participação no concurso de utilização de pacotes
 
 Pergunta:
 
-```
-Participar do concurso de utilização de pacotes?
-```
+`Participar do concurso de utilização de pacotes?`
 
 Você pode selecionar **Não** se não quiser enviar estatísticas de uso.
 
 ---
 
-* Seleção de Software
+**Seleção de Software**
 
 Selecione apenas:
 
@@ -312,12 +295,12 @@ Exemplo:
 
 Um administrador pode controlar o servidor **de outro computador pela rede**.
 
-**Analogia:**  
+> **Analogia:**  
 É como ter um **controle remoto seguro** para administrar o servidor.
 
 ---
 
-* Finalizando a instalação
+- Finalizando a instalação
 
 Durante a instalação aparecerão algumas telas pedindo confirmação.
 
@@ -327,29 +310,25 @@ Após isso, o sistema terminará a instalação e reiniciará.
 
 ---
 
-# Login no sistema
+## Login no sistema
 
 Após iniciar o sistema:
 
 ```
-
 login: root
-
 ```
 
 Digite o usuário:
 
 ```
-
 root
-
 ````
 
 Depois digite a senha definida na instalação.
 
 ---
 
-* Desligar o servidor
+- Desligar o servidor
 
 Para desligar o sistema de forma segura:
 
@@ -375,21 +354,6 @@ para manter os servidores sempre ativos.
 
 ---
 
-# Conclusão
-
-Servidores são fundamentais para a infraestrutura de tecnologia das empresas.
-
-Eles permitem:
-
-* armazenar dados
-* executar sistemas corporativos
-* manter serviços online
-* conectar milhares de usuários
-
-E o **Linux**, especialmente distribuições como **Debian, Ubuntu e Red Hat**, é uma das principais bases dessa infraestrutura no mundo moderno.
-
----
-
 # Tipos de Usuário no Linux (Debian)
 
 No Linux existem diferentes níveis de usuário.
@@ -398,9 +362,7 @@ No Linux existem diferentes níveis de usuário.
 
 Representado pelo símbolo:
 
-```
-$
-```
+`$`
 
 Esse usuário possui **permissões limitadas**.
 
@@ -418,9 +380,7 @@ Mas **não pode alterar configurações importantes do sistema**.
 
 Representado pelo símbolo:
 
-```
-#
-```
+`#`
 
 O **root** é o administrador do sistema.
 
@@ -439,21 +399,15 @@ Ele pode:
 
 O símbolo:
 
-```
-~
-```
+`~`
 
 representa o **diretório pessoal do usuário**.
 
 **Exemplo:**
 
-```
+`/home/usuario`
 
-/home/usuario
-
-````
-
-**Analogia:**  
+> **Analogia:**  
 É como **a pasta pessoal do usuário dentro de um computador compartilhado**.
 
 ---
@@ -468,23 +422,19 @@ exit
 
 ---
 
-# Atalhos Úteis do Terminal
+# Atalhos e comandos úteis do Terminal
 
 **Autocompletar comandos**
 
 Pressione:
 
-```
-TAB
-```
+`TAB`
 
 O terminal tenta **completar automaticamente o comando ou nome do arquivo**.
 
 **Exemplo:**
 
-```
-cd Doc + TAB
-```
+`cd Doc + TAB`
 
 Pode completar para:
 
@@ -519,22 +469,16 @@ Mostra o **MAC Address** da interface de rede.
 
 O MAC Address é um **identificador físico único da placa de rede**.
 
-**Analogia:**
+> **Analogia:**
 É como o **CPF da placa de rede**.
 
 ---
 
- `inet` 
+`inet` 
 
 Mostra o **endereço IP** atribuído à interface.
 
 O IP permite que o computador **se comunique com outros dispositivos da rede**.
-
----
-
-# Comandos Básicos do Linux
-
- `pwd`
 
 ```
 pwd
@@ -550,22 +494,18 @@ Exemplo de saída:
 
 ---
 
-`ls`
-
 ```
 ls
 ```
 
 Lista:
 
-* arquivos
-* diretórios
+- arquivos
+- diretórios
 
 presentes na pasta atual.
 
 ---
-
-`cd`
 
 O comando **cd** significa *change directory* (mudar diretório).
 
@@ -609,8 +549,6 @@ cd ~
 
 ---
 
- `clear`
-
 ```
 clear
 ```
@@ -618,8 +556,6 @@ clear
 Limpa a tela do terminal.
 
 ---
-
-`history`
 
 ```
 history
@@ -629,16 +565,14 @@ Mostra o **histórico de comandos executados** no terminal.
 
 Isso é útil para:
 
-* repetir comandos
-* revisar atividades
-* automatizar tarefas
+- repetir comandos
+- revisar atividades
+- automatizar tarefas
 
 ---
 
-`cat`
-
 ```
-cat arquivo
+cat
 ```
 
 Mostra o **conteúdo de um arquivo** diretamente no terminal.
@@ -650,8 +584,6 @@ cat arquivo.txt
 ```
 
 ---
-
-`ip a`
 
 ```
 ip a
@@ -665,29 +597,7 @@ Mostra:
 
 ---
 
-# Comandos de Sistema
-
-**Desligar o servidor**
-
-```
-shutdown -h now
-```
-
-Encerra o sistema **de forma segura**.
-
----
-
-**Reiniciar o servidor**
-
-```
-reboot
-```
-
-Reinicia o sistema.
-
----
-
-# Gerenciamento de Pacotes (APT)
+**Gerenciamento de Pacotes (APT)**
 
 O Debian utiliza o **APT** para gerenciar programas.
 
@@ -734,7 +644,9 @@ linuxlogo
 
 # Diretórios Importantes do Linux
 
-`/etc`
+```
+/etc
+```
 
 Diretório que guarda **arquivos de configuração do sistema**.
 
@@ -746,7 +658,9 @@ Diretório que guarda **arquivos de configuração do sistema**.
 
 ---
 
-`/home`
+```
+/home
+```
 
 Contém as **pastas dos usuários do sistema**.
 
@@ -754,12 +668,17 @@ Exemplo:
 
 ```
 /home/joao
+```
+
+```
 /home/maria
 ```
 
 ---
 
- `/root`
+```
+/root
+```
 
 Diretório pessoal do **usuário root**.
 
@@ -799,45 +718,11 @@ Configurar o banner do sistema:
 cat issue.linuxlogo > issue
 ```
 
+```
+exit
+```
+
 Isso faz com que o **logo do Linux apareça na tela de login do sistema**.
-
----
-
-# Windows no Ambiente Corporativo
-
-No ambiente empresarial também existem versões específicas do Windows.
-
-Uma delas é:
-
-**Windows 11 Enterprise LTSC**
-
-Características:
-
-* suporte de longo prazo
-* estabilidade
-* menos atualizações frequentes
-* foco em empresas e infraestruturas críticas
-
-O suporte pode chegar a **aproximadamente 10 anos**, dependendo da versão.
-
-Esse tipo de sistema é comum em:
-
-* servidores corporativos
-* equipamentos industriais
-* sistemas críticos
-
----
-
-# Conclusão
-
-Aprender os comandos básicos do Linux é essencial para quem trabalha com:
-
-* servidores
-* redes
-* infraestrutura de TI
-* segurança da informação
-
-O terminal Linux oferece **controle total do sistema**, permitindo administrar servidores de forma eficiente e profissional.
 
 ---
 
@@ -848,7 +733,7 @@ Eles são usados para **identificar o sistema, gerenciar serviços e acessar ser
 
 ---
 
-# Informações do Sistema
+**Informações do Sistema**
 
 `hostname`
 
@@ -864,7 +749,7 @@ Exemplo de saída:
 server01
 ```
 
-**Analogia:**
+> **Analogia:**
 O hostname é como **o nome de uma pessoa em uma empresa**, usado para identificar o computador dentro da rede.
 
 ---
@@ -895,7 +780,7 @@ Esse comando também permite **alterar o nome do computador**.
 
 ---
 
-# Gerenciamento de Serviços no Linux
+**Gerenciamento de Serviços no Linux**
 
 Nos sistemas Linux modernos, o gerenciamento de serviços é feito pelo **systemd**, usando o comando:
 
@@ -912,12 +797,12 @@ Exemplos de serviços:
 * banco de dados
 * servidor de arquivos
 
-**Analogia:**
+> **Analogia:**
 Pense nesses serviços como **funcionários trabalhando nos bastidores do sistema**.
 
 ---
 
-# Verificar Status de um Serviço
+**Verificar Status de um Serviço**
 
 ```
 systemctl status nome-do-servico
@@ -937,7 +822,7 @@ Mostra informações como:
 
 ---
 
-# Parar um Serviço
+**Parar um Serviço**
 
 ```
 systemctl stop nome-do-servico
@@ -953,7 +838,7 @@ Isso **interrompe o funcionamento do serviço**.
 
 ---
 
-# Iniciar um Serviço
+**Iniciar um Serviço**
 
 ```
 systemctl start nome-do-servico
@@ -969,7 +854,7 @@ Inicia o serviço novamente.
 
 ---
 
-# Reiniciar um Serviço
+**Reiniciar um Serviço**
 
 ```
 systemctl restart nome-do-servico
@@ -993,9 +878,7 @@ Ele utiliza criptografia para proteger a comunicação.
 
 ### Estrutura básica
 
-```
-Cliente  ----->  Servidor SSH (Debian)
-```
+`Cliente  ----->  Servidor SSH (Debian)`
 
 Ou seja:
 
@@ -1029,9 +912,7 @@ Passos básicos:
 2. Inserir o **endereço IP do servidor Debian**
 3. Usar a **porta padrão do SSH**
 
-```
-22
-```
+`22`
 
 4. Clicar em **Open**
 
@@ -1075,7 +956,7 @@ Se estiver correta, o usuário ganha **permissões administrativas**.
 
 ---
 
-# Por que o SSH é importante?
+## Por que o SSH é importante?
 
 O SSH é essencial para administrar servidores porque permite:
 
@@ -1089,7 +970,7 @@ Tudo isso **sem precisar estar fisicamente perto do servidor**.
 
 ---
 
-## Informação Adicional Importante
+**Informação Adicional Importante**
 
 O serviço SSH precisa estar **instalado e ativo no servidor**.
 
@@ -1113,20 +994,6 @@ systemctl start ssh
 
 ---
 
-# Conclusão
-
-Comandos como:
-
-* `hostname`
-* `hostnamectl`
-* `systemctl`
-
-são fundamentais para **administrar servidores Linux**.
-
-Já o **SSH** permite que administradores controlem servidores **de qualquer lugar da rede ou da internet**, tornando a gestão de sistemas muito mais prática e eficiente.
-
----
-
 # Instalação Debian — Servidor Web
 
 **Instalação do Debian (Modo Servidor Web)**
@@ -1141,13 +1008,15 @@ Nome de domínio
 
 Digite:
 
+```
 domain.com.br
+```
 
 > Você pode alterar isso depois, se quiser.
 
 ---
 
-## Outras opções
+**Outras opções**
 
 - **Ler mídia adicional:** NÃO  
 - **Proxy:** deixe em branco  
@@ -1155,7 +1024,7 @@ domain.com.br
 
 ---
 
-## Seleção de Software
+**Seleção de Software**
 
 Selecione apenas:
 
@@ -1167,15 +1036,16 @@ Selecione apenas:
 
 ---
 
-# Definir IP Fixo no Debian
+## Definir IP Fixo no Debian
 
 Exemplo usado:
 
-IP: 10.26.44.222/24 Gateway: 10.26.44.1
+- IP: 10.26.44.222/24
+- Gateway: 10.26.44.1
 
 ---
 
-Passo 1 — Acessar diretório de rede
+- Passo 1 — Acessar diretório de rede
 
 ```
 cd /etc/network
@@ -1183,19 +1053,18 @@ cd /etc/network
 
 ---
 
-Passo 2 — Criar backup do arquivo
+- Passo 2 — Criar backup do arquivo
 
 ```
 cp interfaces interfaces.bkp
 ```
 
-Analogia:
+> Analogia:
 É como fazer uma cópia de segurança antes de editar um documento importante.
-
 
 ---
 
-Passo 3 — Editar o arquivo de rede
+- Passo 3 — Editar o arquivo de rede
 
 ```
 nano interfaces
@@ -1224,21 +1093,21 @@ iface enp0s3 inet static
 
 Agora comente a linha:
 
-A linha automatica ipv6, com o sinal `#`
+**A linha automatica ipv6, com o sinal `#`**
 
 ---
 
-## Salvar alterações
+**Salvar alterações**
 
-Ctrl + O → salvar
+`Ctrl + O` → salvar
 
-Enter → confirmar
+`Enter` → confirmar
 
-Ctrl + X → sair
+`Ctrl + X` → sair
 
 ---
 
-# Configurar DNS
+## Configurar DNS
 
 **Instalar serviço DNS local**
 
@@ -1254,7 +1123,7 @@ systemctl status systemd-resolved
 
 Se travar:
 
-Pressione Q ou Ctrl + C
+Pressione `Q` ou `Ctrl + C`
 
 ---
 
@@ -1285,11 +1154,11 @@ DNS=8.8.8.8 8.8.4.4
 
 **Salvar**
 
-Ctrl + O
+`Ctrl + O`
 
-Enter
+`Enter`
 
-Ctrl + X
+`Ctrl + X`
 
 ---
 
@@ -1317,7 +1186,7 @@ reboot
 
 ---
 
-# Testes de Funcionamento
+## Testes de Funcionamento
 
 **Verificar IP**
 
@@ -1327,7 +1196,7 @@ ip a
 
 Se aparecer:
 
-10.26.44.222
+`10.26.44.222`
 
 **Está correto**
 
@@ -1393,7 +1262,7 @@ cd /var/www/html
 
 ---
 
-Remover página padrão
+**Remover página padrão**
 
 ```
 rm index.html
@@ -1401,7 +1270,7 @@ rm index.html
 
 ---
 
-Criar nova página
+**Criar nova página**
 
 ```
 nano index.html
@@ -1446,44 +1315,9 @@ Você verá sua página personalizada.
 
 ---
 
-**Resumo**
-
-Foi configurou:
-
-- Servidor Debian
-
-- IP fixo
-
-- DNS
-
-- Servidor Web (Apache)
-
-- Página HTML
-
----
-
-# Conclusão
-
-Com esses passos, foi criado um servidor web completo.
-
-Analogia final:
-Você basicamente:
-
-- Montou um computador (servidor)
-
-- Deu um endereço fixo (IP)
-
-- Configurou a internet (DNS)
-
-- E abriu um site (Apache + HTML)
-
----
-
 # WordPress + LAMP
 
----
-
-# O que é WordPress?
+**O que é WordPress?**
 
 O **WordPress** é uma plataforma usada para criar:
 
@@ -1498,7 +1332,7 @@ O WordPress é como um **“construtor de sites pronto”**, onde você monta tu
 
 ---
 
-# O que é LAMP?
+**O que é LAMP?**
 
 LAMP é um conjunto de tecnologias usadas para rodar sites:
 
@@ -1507,7 +1341,7 @@ LAMP é um conjunto de tecnologias usadas para rodar sites:
 - **M** → MariaDB / MySQL (Banco de dados)
 - **P** → PHP (Linguagem do servidor)
 
-**Analogia:**  
+> **Analogia:**  
 É como montar uma casa:
 
 - Linux → terreno  
@@ -1517,7 +1351,7 @@ LAMP é um conjunto de tecnologias usadas para rodar sites:
 
 ---
 
-# Etapas para montar o WordPress
+# Montar o WordPress
 
 ---
 
@@ -1537,7 +1371,7 @@ systemctl status apache2
 
 **2. Instalar o Banco de Dados (MariaDB)**
 
-* Instalação
+- Instalação
 
 ```
 apt install mariadb-server
@@ -1545,7 +1379,7 @@ apt install mariadb-server
 
 ---
 
-* Verificar se está ativo
+- Verificar se está ativo
 
 ```
 systemctl status mariadb
@@ -1561,10 +1395,8 @@ mariadb-secure-installation
 
 **Durante o processo:**
 
-* Defina senha do root
-
-Responda Y (sim) para as opções de segurança
-
+- Defina senha do root
+- Responda Y (sim) para as opções de segurança
 
 Isso protege o banco contra acessos indevidos.
 
@@ -1627,9 +1459,9 @@ quit
 apt install php phpmyadmin
 ```
 
-* Durante a instalação:
+- Durante a instalação:
 
-Selecione apache2
+Selecione `apache2`
 
 Configure senha do banco
 
@@ -1655,9 +1487,9 @@ php -v
 
 No navegador:
 
-http://IP_DO_SERVIDOR/phpmyadmin
+`http://IP_DO_SERVIDOR/phpmyadmin`
 
-Login:
+*Login:**
 
 Usuário: admin
 
@@ -1687,7 +1519,7 @@ cd /etc/php/8.x/apache2/
 
 ---
 
-* Backup
+- Backup
 
 ```
 cp php.ini php.ini.bkp
@@ -1701,13 +1533,13 @@ cp php.ini php.ini.bkp
 nano php.ini
 ```
 
-Procure:
+**Procure:**
 
 ```
 memory_limit = 128M
 ```
 
-Altere para:
+**Altere para:**
 
 ```
 memory_limit = 512M
@@ -1717,11 +1549,11 @@ memory_limit = 512M
 
 **Salvar**
 
-- Ctrl + O
+- `Ctrl + O`
 
-- Enter
+- `Enter`
 
-- Ctrl + X
+- `Ctrl + X`
 
 ---
 
@@ -1801,7 +1633,7 @@ http://IP_DO_SERVIDOR
 
 - Clique em “Vamos lá”
 
-Configure:
+**Configure:**
 
 - Nome do banco → wordpress
 
@@ -1838,102 +1670,9 @@ No painel do WordPress:
 
 ---
 
-# Hospedagem gratuita (Front-end)
-
-Você pode hospedar sites simples (HTML, CSS, JS) gratuitamente usando o GitHub Pages da Microsoft.
-
-**WordPress NÃO funciona no GitHub Pages (precisa de servidor PHP).**
-
----
-
-**Criar página HTML simples**
-
-```html
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hello World</title>
-</head>
-<body>
-<h1>Hello World</h1>
-<p>Seu Nome</p>
-</body>
-</html>
-```
-
----
-
-**Publicar no GitHub Pages**
-
-1. Criar repositório
-
-
-2. Enviar index.html
-
-
-3. Ir em Settings → Pages
-
-
-4. Selecionar branch main
-
-
-5. Salvar
-
-Após alguns minutos, o site estará online.
-
-
----
-
-**Domínio próprio**
-
-Você pode comprar domínio em:
-
-* Registro.br
-
-
-Exemplo:
-
-seusite.com.br
-
-Depois, pode conectar ao GitHub Pages ou ao seu servidor.
-
----
-
-# Conclusão
-
-Você montou um ambiente completo com:
-
-- Linux (Debian)
-
-- Apache
-
-- MariaDB
-
-- PHP
-
-- WordPress
-
-Analogia final:
-Você construiu:
-
-- o terreno (Linux)
-
-- a casa (Apache + PHP)
-
-- o banco de dados (MariaDB)
-
-- e decorou tudo (WordPress)
-
-
-Isso é exatamente como a maioria dos sites profissionais funciona hoje.
-
----
-
 # Apache Tomcat
 
-## O que é o Tomcat?
+**O que é o Tomcat?**
 
 O **Apache Tomcat** é um servidor que executa aplicações Java na web.
 
@@ -1945,13 +1684,13 @@ Ele é muito usado para rodar:
 
 ---
 
-**Analogia**
+> **Analogia**
 
 Se o **Apache (web server)** entrega páginas HTML, o **Tomcat** é como um **motor inteligente**, que executa código Java e gera páginas dinâmicas.
 
 ---
 
-# Etapas Gerais
+**Etapas Gerais**
 
 1. Instalar Debian  
 2. Configurar rede  
@@ -1961,7 +1700,7 @@ Se o **Apache (web server)** entrega páginas HTML, o **Tomcat** é como um **mo
 
 ---
 
-**Instalar Debian**
+## Instalar Debian
 
 Durante a instalação:
 
@@ -2003,13 +1742,13 @@ root
 
 ---
 
-**Passo 2 — Configurar Rede**
+## Configurar Rede
 
 - Configurar IP fixo e DNS
 
 Depois de configurar:
 
-## Testes
+**Testes**
 
 ```
 ping google.com
@@ -2039,7 +1778,7 @@ ping IP_DO_SERVIDOR
 
 O Tomcat precisa do Java para funcionar.
 
--Instalar
+- Instalar
 
 ```
 apt install default-jdk
@@ -2119,9 +1858,10 @@ nano tomcat-users.xml
 
 **Adicionar usuário**
 
-Dentro do arquivo, adicione:
+Delete o <-- inicial e coloque ele da seguinte maneira:
 
 ```
+<--
 <user username="admin" password="SUA_SENHA" roles="manager-gui,admin-gui"/>
 ```
 
@@ -2129,11 +1869,11 @@ Dentro do arquivo, adicione:
 
 **Salvar**
 
-Ctrl + O
+`Ctrl + O`
 
-Enter
+`Enter`
 
-Ctrl + X
+`Ctrl + X`
 
 ---
 
@@ -2154,7 +1894,7 @@ http://IP_DO_SERVIDOR:8080
 
 2. Clique em:
 
-Manager App
+`Manager App`
 
 
 3. Faça login com:
@@ -2171,13 +1911,12 @@ O **MySQL** é um banco de dados usado para armazenar informações da aplicaç�
 
 ---
 
-**Analogia**
-
+> **Analogia**
 Se o Tomcat é o “motor” da aplicação, o banco de dados é o **arquivo onde tudo é guardado** (usuários, dados, registros, etc).
 
 ---
 
-## Instalar dependência (chaves)
+**Instalar dependência (chaves)**
 
 ```
 apt install gnupg
@@ -2195,7 +1934,7 @@ https://mysql.com
 
 2. Vá em:
 
-Downloads → MySQL Community Edition → MySQL APT Repository
+`Downloads` → `MySQL Community Edition` → `MySQL APT Repository`
 
 3. Copie o link do download
 
@@ -2203,7 +1942,9 @@ Downloads → MySQL Community Edition → MySQL APT Repository
 
 **Baixar no Debian**
 
+```
 wget LINK_COPIADO
+```
 
 Exemplo:
 
@@ -2265,7 +2006,7 @@ Digite a senha configurada.
 
 - Limpar tela
 
-Ctrl + L
+`Ctrl + L`
 
 ---
 
@@ -2282,6 +2023,8 @@ SHOW DATABASES;
 ```
 CREATE DATABASE agenda;
 ```
+
+- De exemplo foi criado com o nome "agenda"
 
 ---
 
@@ -2324,7 +2067,7 @@ DESCRIBE contatos;
 
 **Sair do MySQL**
 
-Ctrl + D
+`Ctrl + D`
 
 ---
 
@@ -2332,16 +2075,14 @@ Ctrl + D
 
 **O que é um arquivo WAR?**
 
-É um pacote de aplicação Java
-
-Contém tudo que o sistema precisa para rodar
+- É um pacote de aplicação Java
+- Contém tudo que o sistema precisa para rodar
 
 ---
 
-**Analogia**
+> **Analogia**
 
 Um arquivo .war é como um arquivo compactado (.zip) com um sistema pronto dentro.
-
 
 ---
 
@@ -2353,7 +2094,7 @@ http://IP_DO_SERVIDOR:8080
 
 2. Clique em:
 
-Manager App
+`Manager App`
 
 3. Faça login com usuário admin
 
@@ -2361,17 +2102,17 @@ Manager App
 
 **Fazer upload do WAR**
 
-Na seção:
+- Na seção:
 
-WAR file to deploy
+`WAR file to deploy`
 
-Clique em Escolher arquivo
+- Clique em Escolher arquivo
 
-Selecione seu arquivo .war
+Selecione seu arquivo `.war`
 
-Clique em:
+- Clique em:
 
-Deploy
+`Deploy`
 
 ---
 
@@ -2379,7 +2120,7 @@ Deploy
 
 Após o deploy, aparecerá algo como:
 
-/agenda
+`/agenda`
 
 ---
 
@@ -2401,13 +2142,11 @@ Tomcat → executa o sistema
 
 MySQL → armazena dados
 
-
 **Eles trabalham juntos o tempo todo.**
-
 
 ---
 
-- Segurança básica
+**Segurança básica**
 
 Após instalar o MySQL, é recomendado:
 
@@ -2418,28 +2157,6 @@ mysql_secure_installation
 **Isso melhora a segurança do banco.**
 
 ---
-
-# Conclusão 1
-
-Agora você tem um ambiente completo com:
-
-- Servidor Linux (Debian)
-- Tomcat (aplicações Java)
-- MySQL (banco de dados)
-- Aplicação rodando (.WAR)
-
----
-
-**Resumo Final**
-
-MySQL → guarda dados
-
-Tomcat → executa aplicação
-
-WAR → sistema pronto
-
-
-**Isso é a base de sistemas web Java usados em empresas**
 
 **Informação Adicional**
 
@@ -2457,44 +2174,16 @@ Diferente do Apache (porta 80)
 
 Por padrão:
 
-O acesso administrativo pode ser restrito
-
-Em produção, recomenda-se limitar acesso por IP
-
----
-
-# Conclusão 2
-
-Foi configurado:
-
-- Debian (sistema base)
-- Rede (IP + DNS)
-- Java (necessário para rodar aplicações)
-- Tomcat (servidor de aplicações)
+- O acesso administrativo pode ser restrito
+- Em produção, recomenda-se limitar acesso por IP
 
 ---
 
-**Analogia Final**
-
-Você montou:
-
-O terreno → Debian
-
-Energia → Java
-
-Máquina → Tomcat
-
-**Agora você tem um servidor pronto para rodar aplicações Java na web**
-
----
-
-# Continuação Tomcat - MySQL (Usuários, Workbench e Backup)
-
----
+## Tomcat - MySQL (Usuários, Workbench e Backup)
 
 # Criar usuário administrador no MySQL
 
-## Acessar o MySQL
+**Acessar o MySQL**
 
 No Debian:
 
@@ -2516,7 +2205,7 @@ CREATE USER 'dba'@'%' IDENTIFIED BY '123@senac';
 
 ---
 
-* Dar permissões
+- Dar permissões
 
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'dba'@'%';
@@ -2528,7 +2217,7 @@ FLUSH PRIVILEGES;
 
 ---
 
-**Analogia**
+> **Analogia**
 
 Esse usuário é como um administrador geral do banco, com acesso total a tudo.
 
@@ -2548,11 +2237,9 @@ O MySQL Workbench é uma ferramenta gráfica para gerenciar bancos de dados.
 
 2. Preencha:
 
-* Nome da conexão: qualquer (ex: ServidorDB)
-
-* Host: IP do servidor
-
-* Usuário: dba
+- Nome da conexão: qualquer (ex: ServidorDB)
+- Host: IP do servidor
+- Usuário: dba
 
 
 3. Clique em OK
@@ -2561,25 +2248,24 @@ O MySQL Workbench é uma ferramenta gráfica para gerenciar bancos de dados.
 
 **Conectar**
 
-Clique na conexão criada
-
-Digite a senha
+- Clique na conexão criada
+- Digite a senha
 
 ---
 
 **Executar comandos**
 
-* Diferente do terminal:
+- Diferente do terminal:
 
 Use:
 
-Ctrl + Enter
+`Ctrl + Enter`
 
 Para executar comandos
 
 ---
 
-## Exemplos de comandos
+**Exemplos de comandos**
 
 ```
 SHOW DATABASES;
@@ -2601,22 +2287,21 @@ SELECT * FROM contatos;
 
 1. Vá em:
 
-Administration → Data Export
+`Administration` → `Data Export`
 
 2. Selecione o banco (ex: agenda)
 
 3. Escolha:
 
-* Dump Structure and Data
+`Dump Structure and Data`
 
 4. Clique em:
 
-Start Export
+`Start Export`
 
 ---
 
-**Analogia**
-
+> **Analogia**
 Backup é como tirar uma foto do banco de dados para guardar caso algo dê errado.
 
 ---
@@ -2633,9 +2318,9 @@ DROP DATABASE agenda;
 
 ## Restaurar Backup (Importar)
 
-* Importante
+- Importante
 
-** Você precisa criar o banco antes de restaurar.
+**Você precisa criar o banco antes de restaurar.**
 
 ---
 
@@ -2651,22 +2336,21 @@ CREATE DATABASE agenda;
 
 1. Vá em:
 
-Administration → Data Import/Restore
+`Administration` → `Data Import/Restore`
 
 2. Clique nos 3 pontinhos e selecione o backup
 
 3. Escolha o banco (agenda)
 
-
 4. Clique em:
 
-Start Import
+`Start Import`
 
 ---
 
 **Informação Adicional**
 
-* Segurança
+- Segurança
 
 Permitir acesso com '%' é prático, mas:
 
@@ -2680,42 +2364,12 @@ Em produção, o ideal é limitar por IP:
 
 ---
 
-* Uso real
+- Uso real
 
 Esse tipo de configuração é comum em:
 
-* Sistemas web (Tomcat + MySQL)
-
-* Aplicações empresariais
-
-* APIs
-
----
-
-# Conclusão
-
-Agora você consegue:
-
-Criar usuários no MySQL
-
-Acessar remotamente
-
-Gerenciar banco com interface gráfica
-
-Fazer backup e restore
-
----
-
-**Resumo final**
-
-Usuário dba → administrador do banco
-
-Workbench → interface visual
-
-Backup → segurança dos dados
-
-Restore → recuperação
-
-**Isso completa o ambiente profissional com Tomcat + Banco de Dados.**
+- Sistemas web (Tomcat + MySQL)
+- Aplicações empresariais
+- APIs
 
 ---
