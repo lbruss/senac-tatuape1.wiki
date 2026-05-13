@@ -2376,21 +2376,28 @@ Esse tipo de configuração é comum em:
 
 # Resumo Geral
 
-O texto explica o funcionamento de **servidores Linux no ambiente corporativo**, mostrando como eles fornecem serviços para outros computadores da rede, como hospedagem de sites, armazenamento de arquivos, bancos de dados e acesso remoto. Esses servidores normalmente ficam em **data centers**, locais preparados com segurança, refrigeração e energia redundante.
+Os servidores são a base da infraestrutura de TI das empresas, responsáveis por armazenar dados, executar sistemas corporativos, hospedar sites, bancos de dados e conectar usuários e serviços na rede. Nesse cenário, o Linux, principalmente distribuições como Debian, Ubuntu e Red Hat Enterprise Linux, é amplamente utilizado por oferecer estabilidade, segurança e desempenho. 🐧
 
-O conteúdo destaca o uso do **Linux**, principalmente distribuições como **Debian**, **Ubuntu Server** e **RHEL**, por serem sistemas estáveis, seguros e muito usados em empresas. Também explica o papel do **kernel Linux**, responsável por controlar o hardware e os processos do sistema.
+O aprendizado dos comandos Linux e da administração via terminal é essencial para profissionais de infraestrutura, redes, servidores e segurança da informação. Ferramentas como `hostname`, `hostnamectl` e `systemctl` permitem controlar e administrar serviços do sistema, enquanto o SSH possibilita o acesso remoto seguro aos servidores de qualquer lugar da rede ou internet.
 
-Além disso, o texto apresenta:
+Durante as configurações realizadas, foram montados ambientes completos utilizando:
 
-* instalação e configuração do Debian Server
-* comandos básicos do terminal Linux
-* gerenciamento de usuários e permissões
-* configuração de rede e IP fixo
-* uso do SSH para acesso remoto
-* gerenciamento de serviços com `systemctl`
+* Linux Debian
+* IP fixo e DNS
+* Apache
+* PHP
+* MariaDB/MySQL
+* WordPress
+* Tomcat
+* Aplicações Java (.WAR)
 
-Na parte de servidores web, mostra a instalação do **Apache**, criação de páginas HTML e configuração do **WordPress** usando a pilha **LAMP** (Linux, Apache, MariaDB/MySQL e PHP).
+Esses componentes formam a base da maioria dos sistemas web profissionais modernos. O Apache atua como servidor web, o PHP processa aplicações dinâmicas, o MariaDB/MySQL armazena os dados e o WordPress facilita a criação de sites. Já no ambiente Java, o Tomcat executa aplicações `.WAR`, enquanto o MySQL gerencia os bancos de dados.
 
-O conteúdo também aborda o **Apache Tomcat**, utilizado para aplicações Java, além da instalação e administração do **MySQL**, incluindo criação de bancos, usuários, tabelas e backups.
+Também foram realizadas tarefas importantes de administração de banco de dados, como:
 
-Por fim, reforça conceitos importantes de administração e segurança de servidores, como controle de acesso, backups e manutenção contínua dos serviços. 
+* criação de usuários
+* acesso remoto
+* backup e restore
+* gerenciamento gráfico com Workbench
+
+Em resumo, foi construído um ambiente corporativo completo de servidores Linux, capaz de hospedar aplicações web, sites profissionais, sistemas Java e bancos de dados, exatamente como acontece em muitas empresas atualmente. 🚀
