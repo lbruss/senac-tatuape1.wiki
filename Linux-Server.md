@@ -2376,7 +2376,7 @@ Esse tipo de configuração é comum em:
 
 # Resumo Geral
 
-Os servidores são a base da infraestrutura de TI das empresas, responsáveis por armazenar dados, executar sistemas corporativos, hospedar sites, bancos de dados e conectar usuários e serviços na rede. Nesse cenário, o Linux, principalmente distribuições como Debian, Ubuntu e Red Hat Enterprise Linux, é amplamente utilizado por oferecer estabilidade, segurança e desempenho. 🐧
+Os servidores são a base da infraestrutura de TI das empresas, responsáveis por armazenar dados, executar sistemas corporativos, hospedar sites, bancos de dados e conectar usuários e serviços na rede. Nesse cenário, o Linux, principalmente distribuições como Debian, Ubuntu e Red Hat Enterprise Linux, é amplamente utilizado por oferecer estabilidade, segurança e desempenho.
 
 O aprendizado dos comandos Linux e da administração via terminal é essencial para profissionais de infraestrutura, redes, servidores e segurança da informação. Ferramentas como `hostname`, `hostnamectl` e `systemctl` permitem controlar e administrar serviços do sistema, enquanto o SSH possibilita o acesso remoto seguro aos servidores de qualquer lugar da rede ou internet.
 
@@ -2400,4 +2400,4 @@ Também foram realizadas tarefas importantes de administração de banco de dado
 * backup e restore
 * gerenciamento gráfico com Workbench
 
-Em resumo, foi construído um ambiente corporativo completo de servidores Linux, capaz de hospedar aplicações web, sites profissionais, sistemas Java e bancos de dados, exatamente como acontece em muitas empresas atualmente. 🚀
+Em resumo, foi construído um ambiente corporativo completo de servidores Linux, capaz de hospedar aplicações web, sites profissionais, sistemas Java e bancos de dados, exatamente como acontece em muitas empresas atualmente. 
