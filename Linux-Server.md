@@ -2373,3 +2373,24 @@ Esse tipo de configuração é comum em:
 - APIs
 
 ---
+
+# Resumo Geral
+
+O texto explica o funcionamento de **servidores Linux no ambiente corporativo**, mostrando como eles fornecem serviços para outros computadores da rede, como hospedagem de sites, armazenamento de arquivos, bancos de dados e acesso remoto. Esses servidores normalmente ficam em **data centers**, locais preparados com segurança, refrigeração e energia redundante.
+
+O conteúdo destaca o uso do **Linux**, principalmente distribuições como **Debian**, **Ubuntu Server** e **RHEL**, por serem sistemas estáveis, seguros e muito usados em empresas. Também explica o papel do **kernel Linux**, responsável por controlar o hardware e os processos do sistema.
+
+Além disso, o texto apresenta:
+
+* instalação e configuração do Debian Server
+* comandos básicos do terminal Linux
+* gerenciamento de usuários e permissões
+* configuração de rede e IP fixo
+* uso do SSH para acesso remoto
+* gerenciamento de serviços com `systemctl`
+
+Na parte de servidores web, mostra a instalação do **Apache**, criação de páginas HTML e configuração do **WordPress** usando a pilha **LAMP** (Linux, Apache, MariaDB/MySQL e PHP).
+
+O conteúdo também aborda o **Apache Tomcat**, utilizado para aplicações Java, além da instalação e administração do **MySQL**, incluindo criação de bancos, usuários, tabelas e backups.
+
+Por fim, reforça conceitos importantes de administração e segurança de servidores, como controle de acesso, backups e manutenção contínua dos serviços. 
