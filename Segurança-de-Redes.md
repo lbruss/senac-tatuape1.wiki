@@ -798,3 +798,25 @@ Tentar acessar:
 - Facebook
 
 * Se bloquear → configuração funcionando
+
+---
+
+# Resumo Geral
+
+A segurança de redes tem como objetivo garantir disponibilidade, desempenho e confidencialidade das informações trafegadas na rede. Para isso, foi utilizado o Debian como firewall corporativo, responsável por controlar o tráfego entre a rede interna (LAN) e a rede externa/internet (WAN).
+
+O Debian foi configurado com duas interfaces de rede: uma conectada à internet (WAN) e outra à rede interna (LAN). A interface LAN recebeu IP fixo, as configurações foram armazenadas no arquivo `/etc/network/interfaces`, e os serviços de rede puderam ser reiniciados com `systemctl restart networking`. Os dispositivos clientes, incluindo o Windows Server, passaram a utilizar o Debian como gateway principal.
+
+Na integração com o Windows Server, ambos os sistemas foram configurados na mesma rede, utilizando o gateway `192.168.32.1`. Assim, o servidor Windows conseguiu comunicação com o Debian via ping, permitindo que o firewall Linux passasse a integrar a infraestrutura corporativa.
+
+Foi utilizado o DNSMasq para fornecer serviços de DNS, cache DNS e DHCP opcional. O parâmetro `listen-address` define o IP do servidor DNS, `server=` configura os DNS externos e `cache-size` melhora o desempenho das consultas. O DNSMasq realiza a tradução de nomes da internet para endereços IP.
+
+O compartilhamento de internet foi realizado através do NAT (Network Address Translation), ativando o roteamento com `net.ipv4.ip_forward=1`. Dessa forma, o Debian passou a encaminhar o tráfego da rede interna para a internet, traduzindo IPs privados em IP público.
+
+Para o controle e proteção do tráfego, foi utilizado o NFTables, firewall moderno do Linux que substitui o iptables. Recursos como `masquerade` permitiram realizar NAT automático, enquanto `oif` definiu as interfaces de saída da rede.
+
+Também foi implementada uma blacklist DNS, onde sites específicos, como Netflix e Facebook, foram bloqueados através do DNSMasq. Os domínios bloqueados passaram a apontar para `0.0.0.0`, impedindo o acesso dos usuários aos conteúdos filtrados.
+
+Na integração entre Active Directory e Debian, o Windows Server passou a utilizar o Debian como encaminhador DNS (`192.168.32.1`). O DHCP distribuiu automaticamente gateway `.1` e DNS `.10`, mantendo o funcionamento do Active Directory enquanto o Debian controlava o acesso externo da rede.
+
+No resultado final, toda a infraestrutura passou a acessar a internet através do firewall Debian, que ficou responsável pelo roteamento, NAT, proteção da rede, controle de acesso e resolução DNS.
