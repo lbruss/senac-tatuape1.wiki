@@ -1351,7 +1351,7 @@ LAMP é um conjunto de tecnologias usadas para rodar sites:
 
 ---
 
-# Montar o WordPress
+## Montar o WordPress
 
 ---
 
