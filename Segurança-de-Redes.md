@@ -767,7 +767,9 @@ Exemplo:
 
 - Adicionar:
 
+```
 192.168.32.1
+```
 
 * Debian vira saída DNS da rede
 
