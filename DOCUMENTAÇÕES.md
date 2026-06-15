@@ -1,4 +1,4 @@
-# Wiki do Curso Técnico em Informática SENAC Tatuapé
+# Wiki do Curso Técnico em Informática - SENAC Tatuapé
 
 Esta aba Wiki foi criada para organizar minhas anotações, documentações e conteúdos estudados durante as aulas do Curso Técnico em Informática.
 
